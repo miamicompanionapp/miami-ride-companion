@@ -1,45 +1,32 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-06T19:50:05.038Z",
+    "lastUpdated": "2026-12-08T01:10:00.973Z",
     "publishedBy": "daily-refresh[bot]",
     "version": "1.0.0"
   },
   "weather": {
-    "fetchedAt": "2026-12-06T19:50:01.767Z",
+    "fetchedAt": "2026-12-08T01:10:00.013Z",
     "current": {
-      "temp_f": 81,
-      "feels_f": 87,
+      "temp_f": 77,
+      "feels_f": 83,
       "description": {
         "en": "Current conditions",
         "es": "Condiciones actuales",
         "pt": "Condições atuais",
         "fr": "Conditions actuelles"
       },
-      "humidity": 77,
-      "wind_mph": 8,
-      "rain_chance": 1,
-      "weathercode": 1
+      "humidity": 83,
+      "wind_mph": 7,
+      "rain_chance": 7,
+      "weathercode": 0
     },
     "forecast": [
       {
-        "date": "2026-12-06",
+        "date": "2026-12-07",
         "high_f": 82,
         "low_f": 74,
-        "weathercode": 1,
-        "rain_chance": 1,
-        "description": {
-          "en": "Mainly clear",
-          "es": "Mayormente despejado",
-          "pt": "Principalmente limpo",
-          "fr": "Principalement dégagé"
-        }
-      },
-      {
-        "date": "2026-12-07",
-        "high_f": 81,
-        "low_f": 70,
         "weathercode": 3,
-        "rain_chance": 14,
+        "rain_chance": 7,
         "description": {
           "en": "Overcast",
           "es": "Nublado",
@@ -50,20 +37,46 @@
       {
         "date": "2026-12-08",
         "high_f": 81,
-        "low_f": 70,
-        "weathercode": 3,
-        "rain_chance": 1,
+        "low_f": 72,
+        "weathercode": 2,
+        "rain_chance": 2,
         "description": {
-          "en": "Overcast",
-          "es": "Nublado",
-          "pt": "Encoberto",
-          "fr": "Couvert"
+          "en": "Partly cloudy",
+          "es": "Parcialmente nublado",
+          "pt": "Parcialmente nublado",
+          "fr": "Partiellement nuageux"
         }
       },
       {
         "date": "2026-12-09",
         "high_f": 81,
-        "low_f": 77,
+        "low_f": 68,
+        "weathercode": 45,
+        "rain_chance": 4,
+        "description": {
+          "en": "Foggy",
+          "es": "Neblina",
+          "pt": "Nevoeiro",
+          "fr": "Brumeux"
+        }
+      },
+      {
+        "date": "2026-12-10",
+        "high_f": 86,
+        "low_f": 71,
+        "weathercode": 2,
+        "rain_chance": 5,
+        "description": {
+          "en": "Partly cloudy",
+          "es": "Parcialmente nublado",
+          "pt": "Parcialmente nublado",
+          "fr": "Partiellement nuageux"
+        }
+      },
+      {
+        "date": "2026-12-11",
+        "high_f": 72,
+        "low_f": 64,
         "weathercode": 3,
         "rain_chance": 5,
         "description": {
@@ -72,165 +85,152 @@
           "pt": "Encoberto",
           "fr": "Couvert"
         }
-      },
-      {
-        "date": "2026-12-10",
-        "high_f": 86,
-        "low_f": 71,
-        "weathercode": 51,
-        "rain_chance": 10,
-        "description": {
-          "en": "Light drizzle",
-          "es": "Llovizna ligera",
-          "pt": "Chuvisco leve",
-          "fr": "Bruine légère"
-        }
       }
     ],
     "hourly": [
       {
-        "hour": "14:00",
-        "temp_f": 81,
-        "weathercode": 0,
-        "rain_chance": 0
-      },
-      {
-        "hour": "15:00",
-        "temp_f": 81,
-        "weathercode": 1,
-        "rain_chance": 0
-      },
-      {
-        "hour": "16:00",
-        "temp_f": 80,
-        "weathercode": 0,
-        "rain_chance": 0
-      },
-      {
-        "hour": "17:00",
-        "temp_f": 78,
-        "weathercode": 0,
-        "rain_chance": 0
-      },
-      {
-        "hour": "18:00",
-        "temp_f": 76,
-        "weathercode": 0,
-        "rain_chance": 0
-      },
-      {
-        "hour": "19:00",
-        "temp_f": 76,
-        "weathercode": 0,
-        "rain_chance": 1
-      },
-      {
         "hour": "20:00",
-        "temp_f": 75,
+        "temp_f": 77,
         "weathercode": 0,
-        "rain_chance": 1
-      },
-      {
-        "hour": "21:00",
-        "temp_f": 75,
-        "weathercode": 0,
-        "rain_chance": 1
-      },
-      {
-        "hour": "22:00",
-        "temp_f": 75,
-        "weathercode": 0,
-        "rain_chance": 1
-      },
-      {
-        "hour": "23:00",
-        "temp_f": 74,
-        "weathercode": 1,
-        "rain_chance": 1
-      },
-      {
-        "hour": "00:00",
-        "temp_f": 74,
-        "weathercode": 0,
-        "rain_chance": 1
-      },
-      {
-        "hour": "01:00",
-        "temp_f": 74,
-        "weathercode": 0,
-        "rain_chance": 1
-      },
-      {
-        "hour": "02:00",
-        "temp_f": 74,
-        "weathercode": 0,
-        "rain_chance": 1
-      },
-      {
-        "hour": "03:00",
-        "temp_f": 74,
-        "weathercode": 3,
         "rain_chance": 2
       },
       {
+        "hour": "21:00",
+        "temp_f": 77,
+        "weathercode": 0,
+        "rain_chance": 3
+      },
+      {
+        "hour": "22:00",
+        "temp_f": 77,
+        "weathercode": 1,
+        "rain_chance": 3
+      },
+      {
+        "hour": "23:00",
+        "temp_f": 76,
+        "weathercode": 1,
+        "rain_chance": 2
+      },
+      {
+        "hour": "00:00",
+        "temp_f": 76,
+        "weathercode": 0,
+        "rain_chance": 0
+      },
+      {
+        "hour": "01:00",
+        "temp_f": 76,
+        "weathercode": 0,
+        "rain_chance": 0
+      },
+      {
+        "hour": "02:00",
+        "temp_f": 76,
+        "weathercode": 0,
+        "rain_chance": 0
+      },
+      {
+        "hour": "03:00",
+        "temp_f": 75,
+        "weathercode": 0,
+        "rain_chance": 0
+      },
+      {
         "hour": "04:00",
-        "temp_f": 73,
-        "weathercode": 3,
+        "temp_f": 75,
+        "weathercode": 0,
         "rain_chance": 1
       },
       {
         "hour": "05:00",
         "temp_f": 74,
-        "weathercode": 3,
+        "weathercode": 0,
         "rain_chance": 1
       },
       {
         "hour": "06:00",
         "temp_f": 73,
-        "weathercode": 3,
-        "rain_chance": 2
+        "weathercode": 1,
+        "rain_chance": 1
       },
       {
         "hour": "07:00",
-        "temp_f": 71,
-        "weathercode": 3,
-        "rain_chance": 6
+        "temp_f": 72,
+        "weathercode": 0,
+        "rain_chance": 1
       },
       {
         "hour": "08:00",
-        "temp_f": 72,
-        "weathercode": 3,
-        "rain_chance": 14
+        "temp_f": 74,
+        "weathercode": 0,
+        "rain_chance": 0
       },
       {
         "hour": "09:00",
         "temp_f": 77,
-        "weathercode": 3,
-        "rain_chance": 14
+        "weathercode": 1,
+        "rain_chance": 1
       },
       {
         "hour": "10:00",
-        "temp_f": 80,
-        "weathercode": 3,
-        "rain_chance": 11
+        "temp_f": 79,
+        "weathercode": 1,
+        "rain_chance": 1
       },
       {
         "hour": "11:00",
-        "temp_f": 81,
-        "weathercode": 3,
-        "rain_chance": 5
+        "temp_f": 80,
+        "weathercode": 1,
+        "rain_chance": 1
       },
       {
         "hour": "12:00",
         "temp_f": 81,
-        "weathercode": 3,
-        "rain_chance": 4
+        "weathercode": 0,
+        "rain_chance": 1
       },
       {
         "hour": "13:00",
         "temp_f": 81,
-        "weathercode": 3,
-        "rain_chance": 3
+        "weathercode": 1,
+        "rain_chance": 1
+      },
+      {
+        "hour": "14:00",
+        "temp_f": 81,
+        "weathercode": 2,
+        "rain_chance": 1
+      },
+      {
+        "hour": "15:00",
+        "temp_f": 81,
+        "weathercode": 1,
+        "rain_chance": 1
+      },
+      {
+        "hour": "16:00",
+        "temp_f": 79,
+        "weathercode": 1,
+        "rain_chance": 1
+      },
+      {
+        "hour": "17:00",
+        "temp_f": 78,
+        "weathercode": 1,
+        "rain_chance": 1
+      },
+      {
+        "hour": "18:00",
+        "temp_f": 76,
+        "weathercode": 1,
+        "rain_chance": 2
+      },
+      {
+        "hour": "19:00",
+        "temp_f": 75,
+        "weathercode": 0,
+        "rain_chance": 2
       }
     ]
   },
@@ -2204,56 +2204,6 @@
         "category": "community"
       },
       {
-        "id": "rss_1795726309592_c5b1",
-        "title": {
-          "en": "Runway & Rosé: An ATINRA Brunch with Marcus Blake at The Goodtime Hotel 12/6/26",
-          "es": "Runway & Rosé: Un Brunch ATINRA con Marcus Blake en The Goodtime Hotel 12/6/26",
-          "pt": "Runway & Rosé: Um Brunch ATINRA com Marcus Blake no The Goodtime Hotel 12/6/26",
-          "fr": "Runway & Rosé: Un Brunch ATINRA avec Marcus Blake au The Goodtime Hotel 12/6/26"
-        },
-        "date": "2026-12-06",
-        "venue": "The Goodtime Hotel",
-        "address": "601 Washington Ave., Miami Beach, FL 33139",
-        "url": "https://www.soulofmiami.org/2026/11/26/runway-rose-an-atinra-brunch-with-marcus-blake-at-the-goodtime-hotel-12-6-26/",
-        "free": false,
-        "price": "",
-        "image": "https://www.soulofmiami.org/wp-content/uploads/2026/11/Bikini-Atoll-350x334.jpg",
-        "description": {
-          "en": "On Sunday, December 6, at",
-          "es": "El domingo, 6 de diciembre, en",
-          "pt": "No domingo, 6 de dezembro, em",
-          "fr": "Le dimanche 6 décembre, à"
-        },
-        "source": "Soul of Miami",
-        "lat": 25.7763327,
-        "lng": -80.1334166,
-        "category": "food-drink"
-      },
-      {
-        "id": "rss_1795726309592_5so6",
-        "title": {
-          "en": "Art & Tech @ The House Vol 2 12/6/26",
-          "es": "Art & Tech @ The House Vol 2 12/6/26",
-          "pt": "Art & Tech @ The House Vol 2 12/6/26",
-          "fr": "Art & Tech @ The House Vol 2 12/6/26"
-        },
-        "date": "2026-12-06",
-        "venue": "The House",
-        "address": "1410 Northwest 33rd Street, Miami, FL, USA, Miami, Florida, 33142",
-        "url": "https://www.soulofmiami.org/2026/11/26/art-tech-the-house-vol-2-12-6-26/",
-        "free": true,
-        "price": "",
-        "image": "https://www.soulofmiami.org/wp-content/uploads/2026/11/2189-350x383.png",
-        "description": {
-          "en": "Where Art, Technology, and Culture Meet. ​Art Basel brings creativity to Miami,",
-          "es": "Donde el Arte, la Tecnología y la Cultura se Encuentran. Art Basel trae creatividad a Miami,",
-          "pt": "Onde Arte, Tecnologia e Cultura se Encontram. Art Basel traz criatividade para Miami,",
-          "fr": "Où l'Art, la Technologie et la Culture se Rencontrent. Art Basel apporte la créativité à Miami,"
-        },
-        "source": "Soul of Miami",
-        "category": "community"
-      },
-      {
         "id": "rss_1795726309592_i7r2",
         "title": {
           "en": "Arts Alive! Frozen Royal Ball 12/12/26-12/13/26",
@@ -2538,188 +2488,6 @@
         "category": "community"
       },
       {
-        "id": "tm_1796415297821_4zg1",
-        "title": {
-          "en": "PPL Miami - The Finals - Championship Day",
-          "es": "PPL Miami - Las Finales - Día del Campeonato",
-          "pt": "PPL Miami - As Finais - Dia do Campeonato",
-          "fr": "PPL Miami - Les Finales - Jour du Championnat"
-        },
-        "date": "2026-12-06",
-        "venue": "James L Knight Center",
-        "address": "400 SE 2nd Ave, Miami, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fppl-miami-the-finals-championship-day-miami-florida-12-06-2026%2Fevent%2F0D006548C4B7EFAE&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/e/c8a/ac45d2c0-338d-4509-8118-bec24fc2bc8a_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "How The Finals Work: The top six franchises in the PPL Overall Standings qualify directly. During Thursday's Preliminary Round, the No. 7 and No. 8 PPL franchises compete alongside the top two PPL II teams for the final two places in the eight-team field. The competition then moves to a single-elimination bracket, with quarterfinals on Friday, semifinals on Saturday and championship matches on Sun",
-          "es": "Cómo funcionan Las Finales: Las seis mejores franquicias en la Clasificación General de PPL califican directamente. Durante la Ronda Preliminar del jueves, las franquicias PPL No. 7 y No. 8 compiten junto con los dos mejores equipos de PPL II por los dos últimos lugares en el campo de ocho equipos. La competencia se mueve a un bracket de eliminación simple, con cuartos de final el viernes, semifinales el sábado y partidos de campeonato el domingo.",
-          "pt": "Como as Finais Funcionam: As seis principais franquias no Ranking Geral da PPL se qualificam diretamente. Durante a Rodada Preliminar de quinta-feira, as franquias PPL nº 7 e nº 8 competem ao lado dos dois melhores times da PPL II pelos dois últimos lugares no campo de oito times. A competição segue para um mata-mata, com quartas de final na sexta-feira, semifinais no sábado e partidas de campeonato no domingo.",
-          "fr": "Comment fonctionnent les Finales : Les six meilleures franchises du Classement général de la PPL se qualifient directement. Lors des Préliminaires de jeudi, les franchises PPL n° 7 et n° 8 s'affrontent aux côtés des deux meilleures équipes de PPL II pour les deux dernières places du tableau à huit équipes. La compétition passe à un tableau à élimination directe, avec des quarts de finale vendredi, des demi-finales samedi et des matchs de championnat dimanche."
-        },
-        "source": "Ticketmaster",
-        "category": "sports",
-        "lat": 25.7707756,
-        "lng": -80.1901174
-      },
-      {
-        "id": "tm_1796415297821_z0bn",
-        "title": {
-          "en": "Stacy Dance Studio Christmas Show",
-          "es": "Espectáculo Navideño del Estudio de Danza Stacy",
-          "pt": "Show de Natal do Estúdio de Dança Stacy",
-          "fr": "Spectacle de Noël du Studio de Danse Stacy"
-        },
-        "date": "2026-12-06",
-        "venue": "Rose & Alfred Miniaci Performing Arts Center",
-        "address": "3100 Ray Ferrero Jr. Blvd., Ft Lauderdale, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fstacy-dance-studio-christmas-show-ft-lauderdale-florida-12-06-2026%2Fevent%2F0D006570A8314B81&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/e/f9e/e5f70c10-3c46-48c7-97a5-edba1fc45f9e_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "Celebrate the magic of Christmas with Stacy Dance Studio! Join us for a heartwarming holiday celebration filled with music, dance, joy, and unforgettable memories. Our talented young dancers will take the stage to showcase their creativity, confidence, and everything they have learned throughout the season. Featuring delightful ballet performances, energetic hip-hop routines, and festive holiday m",
-          "es": "¡Celebra la magia de la Navidad con el Estudio de Danza Stacy! Únete a nosotros para una celebración navideña reconfortante llena de música, danza, alegría y recuerdos inolvidables. Nuestros talentosos bailarines jóvenes subirán al escenario para mostrar su creatividad, confianza y todo lo que han aprendido durante la temporada. Presentando deliciosas actuaciones de ballet, dinámicas rutinas de hip-hop y espectáculos navideños festivos.",
-          "pt": "Celebre a magia do Natal com o Estúdio de Dança Stacy! Junte-se a nós para uma celebração de feriado calorosa repleta de música, dança, alegria e memórias inesquecíveis. Nossos talentosos jovens dançarinos sobem ao palco para mostrar sua criatividade, confiança e tudo o que aprenderam ao longo da temporada. Apresentando deliciosas apresentações de ballet, rotinas energéticas de hip-hop e espetáculos festivos de férias.",
-          "fr": "Célébrez la magie de Noël avec le Studio de Danse Stacy ! Rejoignez-nous pour une célébration des fêtes chaleureuse remplie de musique, de danse, de joie et de souvenirs inoubliables. Nos jeunes danseurs talentueux monteront sur scène pour montrer leur créativité, leur confiance et tout ce qu'ils ont appris tout au long de la saison. Présentant de délicieuses performances de ballet, des routines énergiques de hip-hop et des spectacles festifs des fêtes."
-        },
-        "source": "Ticketmaster",
-        "category": "arts",
-        "lat": 26.0884017,
-        "lng": -80.2461624
-      },
-      {
-        "id": "tm_1796415297821_3t34",
-        "title": {
-          "en": "Miami Hurricanes Women's Basketball vs. Stony Brook Seawolves",
-          "es": "Baloncesto Femenino de Miami Hurricanes vs. Stony Brook Seawolves",
-          "pt": "Miami Hurricanes Basquete Feminino vs. Stony Brook Seawolves",
-          "fr": "Miami Hurricanes Basket-ball Féminin vs. Stony Brook Seawolves"
-        },
-        "date": "2026-12-06",
-        "venue": "Watsco Center at the University of Miami",
-        "address": "1245 Dauer Dr, Coral Gables, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fmiami-hurricanes-womens-basketball-vs-stony-coral-gables-florida-12-06-2026%2Fevent%2F0D0065376D482A14&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/a/ac1/0b146ca2-088e-4219-b0b4-27e7dc09dac1_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "Sports · Basketball · Starts 14:00 · Watsco Center at the University of Miami",
-          "es": "Deportes · Baloncesto · Comienza 14:00 · Centro Watsco en la Universidad de Miami",
-          "pt": "Esportes · Basquete · Começa 14:00 · Centro Watsco na Universidade de Miami",
-          "fr": "Sports · Basket-ball · Commence 14:00 · Centre Watsco à l'Université de Miami"
-        },
-        "source": "Ticketmaster",
-        "category": "sports",
-        "lat": 25.7150805,
-        "lng": -80.2791777
-      },
-      {
-        "id": "tm_1796415297821_td60",
-        "title": {
-          "en": "The Dean Martin Story - Christmas Special",
-          "es": "La Historia de Dean Martin - Especial de Navidad",
-          "pt": "A História de Dean Martin - Especial de Natal",
-          "fr": "L'Histoire de Dean Martin - Spécial Noël"
-        },
-        "date": "2026-12-06",
-        "venue": "Aventura Arts & Cultural Center",
-        "address": "3385 NE 188th Street, Aventura, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fthe-dean-martin-story-christmas-special-aventura-florida-12-06-2026%2Fevent%2F0D0064CC93FE791A&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/e/e32/8214bd17-5754-49e9-8051-125152436e32_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "A theatrical musical journey celebrating Dean Martin's legendary career along with iconic guest appearances with Jerry Lewis, Marilyn Monroe, Johnny Carson and Peggy Lee. VIP Tickets are available for this performance. VIP Tickets includes Premium Seating and a Pre-Show Meet-and-Greet. · Starts 15:00 · Aventura Arts & Cultural Center",
-          "es": "Un viaje musical teatral celebrando la legendaria carrera de Dean Martin junto con apariciones especiales icónicas con Jerry Lewis, Marilyn Monroe, Johnny Carson y Peggy Lee. Las entradas VIP están disponibles para esta presentación. Las entradas VIP incluyen asientos premium y un encuentro previo al espectáculo. · Comienza 15:00 · Centro de Artes y Cultura Aventura",
-          "pt": "Uma jornada musical teatral celebrando a lendária carreira de Dean Martin com aparições especiais icônicas com Jerry Lewis, Marilyn Monroe, Johnny Carson e Peggy Lee. Ingressos VIP estão disponíveis para este show. Os ingressos VIP incluem assentos premium e um encontro pré-show. · Começa 15:00 · Centro de Artes e Cultura Aventura",
-          "fr": "Un voyage musical théâtral célébrant la carrière légendaire de Dean Martin avec des apparitions d'invités emblématiques avec Jerry Lewis, Marilyn Monroe, Johnny Carson et Peggy Lee. Des billets VIP sont disponibles pour cette représentation. Les billets VIP incluent des places premium et une rencontre avant le spectacle. · Commence 15:00 · Centre des Arts et de la Culture d'Aventura"
-        },
-        "source": "Ticketmaster",
-        "category": "music",
-        "lat": 25.94960232,
-        "lng": -80.13458177
-      },
-      {
-        "id": "tm_1796415297821_vhu3",
-        "title": {
-          "en": "Dovi Neuburger's & Ami Kozak's Hanukkah Show (18+ Event)",
-          "es": "Show de Hanukkah de Dovi Neuburger y Ami Kozak (Evento 18+)",
-          "pt": "Show de Hanukkah de Dovi Neuburger e Ami Kozak (Evento 18+)",
-          "fr": "Spectacle de Hanoukka de Dovi Neuburger et Ami Kozak (Événement 18+)"
-        },
-        "date": "2026-12-06",
-        "venue": "Boca Black Box",
-        "address": "8221 Glades Rd #10, Boca Raton, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fevent%2FZ7r9jZ1AAeFf7&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/c/8cf/a6653880-7899-4f67-8067-1f95f4d158cf_124761_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "Starts 17:00 · Boca Black Box",
-          "es": "Comienza 17:00 · Boca Black Box",
-          "pt": "Começa 17:00 · Boca Black Box",
-          "fr": "Commence 17:00 · Boca Black Box"
-        },
-        "source": "Ticketmaster",
-        "lat": 26.381201,
-        "lng": -80.1707,
-        "category": "music"
-      },
-      {
-        "id": "tm_1796415297821_xl9e",
-        "title": {
-          "en": "Max Amini: Live in Fort Lauderdale!",
-          "es": "¡Max Amini: En Vivo en Fort Lauderdale!",
-          "pt": "Max Amini: Ao Vivo em Fort Lauderdale!",
-          "fr": "Max Amini: En Direct à Fort Lauderdale!"
-        },
-        "date": "2026-12-06",
-        "venue": "Au-Rene Theater at the Broward Center",
-        "address": "201 SW 5th Avenue, Ft Lauderdale, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fmax-amini-live-in-fort-lauderdale-ft-lauderdale-florida-12-06-2026%2Fevent%2F0D006514963F5B01&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/a/960/ab8e2d71-4b2e-4d4c-b9c3-542f2a73b960_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "Step into the electric world of comedy sensation Max Amini! Since bursting onto the scene in Los Angeles in 2002, he's captured the hearts of millions of fans worldwide. Thrilling audiences as a headline act, Max is armed with a fresh array of comedy delights for this extraordinary Fort Lauderdale event that will leave you in stitches and rolling in the aisles! Join us in a hilarious evening as Ma",
-          "es": "¡Entra al mundo electrizante de la sensación de la comedia Max Amini! Desde que irrumpió en escena en Los Ángeles en 2002, ha cautivado el corazón de millones de fans en todo el mundo. Emocionando al público como acto principal, Max llega armado con una nueva variedad de delicias cómicas para este extraordinario evento de Fort Lauderdale que te hará reír a carcajadas y rodar en los pasillos. ¡Únete a nosotros en una noche hilarante mientras Ma",
-          "pt": "Entre no mundo eletrizante da sensação de comédia Max Amini! Desde que começou em Los Angeles em 2002, ele conquistou o coração de milhões de fãs em todo o mundo. Emocionando públicos como ato principal, Max vem armado com uma nova variedade de delícias cômicas para este extraordinário evento de Fort Lauderdale que te deixará gargalhando e rolando pelos corredores! Junte-se a nós em uma noite hilariante enquanto Ma",
-          "fr": "Entrez dans le monde électrisant de la sensation comique Max Amini! Depuis son arrivée spectaculaire à Los Angeles en 2002, il a captivé le cœur de millions de fans à travers le monde. Émerveillant les audiences en tant que vedette principale, Max arrive armé d'une nouvelle gamme de délices comiques pour cet événement extraordinaire de Fort Lauderdale qui vous fera rire aux larmes et rouler dans les allées! Rejoignez-nous pour une soirée hilarante tandis que Ma"
-        },
-        "source": "Ticketmaster",
-        "category": "comedy",
-        "lat": 26.1193,
-        "lng": -80.149426
-      },
-      {
-        "id": "tm_1796415297821_lchy",
-        "title": {
-          "en": "THE MUSICAL BOX proudly presents ...AND THEN THERE WAS...PHIL",
-          "es": "THE MUSICAL BOX presenta con orgullo ...Y ENTONCES HUBO...PHIL",
-          "pt": "THE MUSICAL BOX apresenta com orgulho ...E ENTÃO HAVIA...PHIL",
-          "fr": "THE MUSICAL BOX présente fièrement ...ET PUIS IL Y AVAIT...PHIL"
-        },
-        "date": "2026-12-06",
-        "venue": "Wells Hall at The Parker",
-        "address": "707 NE 8th Street, Ft Lauderdale, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fthe-musical-box-proudly-presents-and-ft-lauderdale-florida-12-06-2026%2Fevent%2F0D0064A8C2D4C974&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/a/b86/6cb045b6-dfb4-437d-a81e-47036f96fb86_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "The Musical Box proudly presents ... And Then There was Phil...Finally, the fitting show to one of the most impactful artist and performer of our times, through Genesis' incredible prog rock repertoire - including some of the band's early hits such as Follow You Follow me and classic tracks from A Trick of the Tail, Wind & Wuthering, And Then there were Three and Duke albums. And a few surprises..",
-          "es": "The Musical Box presenta con orgullo... Y Entonces Hubo Phil... Finalmente, el espectáculo que se merece uno de los artistas e intérpretes más influyentes de nuestro tiempo, a través del increíble repertorio de rock progresivo de Genesis, incluyendo algunos de los primeros éxitos de la banda como Follow You Follow Me y temas clásicos de los álbumes A Trick of the Tail, Wind & Wuthering, And Then There Were Three y Duke. Y algunas sorpresas más.",
-          "pt": "The Musical Box apresenta com orgulho... E Então Havia Phil... Finalmente, o show que merece um dos artistas e intérpretes mais impactantes do nosso tempo, através do incrível repertório de rock progressivo do Genesis, incluindo alguns dos primeiros sucessos da banda como Follow You Follow Me e faixas clássicas dos álbuns A Trick of the Tail, Wind & Wuthering, And Then There Were Three e Duke. E algumas surpresas.",
-          "fr": "The Musical Box présente fièrement... Et Puis Il Y Avait Phil... Enfin, le spectacle digne d'un des artistes et interprètes les plus impactants de notre époque, à travers l'incroyable répertoire de rock progressif de Genesis, incluant certains des premiers succès du groupe comme Follow You Follow Me et des morceaux classiques des albums A Trick of the Tail, Wind & Wuthering, And Then There Were Three et Duke. Et quelques surprises."
-        },
-        "source": "Ticketmaster",
-        "category": "music",
-        "lat": 26.134246,
-        "lng": -80.136172
-      },
-      {
         "id": "rss_1796500109308_qn1f",
         "title": {
           "en": "Mistletoe and Martinis at Deering Estate 12/11/26",
@@ -2770,58 +2538,6 @@
         "lat": 25.732893,
         "lng": -80.319927,
         "category": "community"
-      },
-      {
-        "id": "tm_1796500109800_f235",
-        "title": {
-          "en": "Russell Peters: Live",
-          "es": "Russell Peters: En Vivo",
-          "pt": "Russell Peters: Ao Vivo",
-          "fr": "Russell Peters: En Direct"
-        },
-        "date": "2026-12-06",
-        "venue": "Hard Rock Live",
-        "address": "1 Seminole Way, Hollywood, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Frussell-peters-live-hollywood-florida-12-06-2026%2Fevent%2F0D006521AD1A7995&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/a/7cc/5822d04f-2a7b-4279-a63a-1fe32c3107cc_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "Arts & Theatre · Comedy · Starts 20:00 · Hard Rock Live",
-          "es": "Artes y Teatro · Comedia · Comienza 20:00 · Hard Rock Live",
-          "pt": "Artes e Teatro · Comédia · Começa 20:00 · Hard Rock Live",
-          "fr": "Arts et Théâtre · Comédie · Commence 20:00 · Hard Rock Live"
-        },
-        "source": "Ticketmaster",
-        "category": "comedy",
-        "lat": 26.0503384,
-        "lng": -80.2109577
-      },
-      {
-        "id": "tm_1796500109800_zywf",
-        "title": {
-          "en": "Chris Brown",
-          "es": "Chris Brown",
-          "pt": "Chris Brown",
-          "fr": "Chris Brown"
-        },
-        "date": "2026-12-06",
-        "venue": "LIV Nightclub Miami",
-        "address": "4441 Collins Ave, Miami Beach, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fchris-brown-liv-nightclub-miami-tickets%2F15066313&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/a/dfd/011bcd4b-c7c4-4871-abc1-0342045eddfd_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "This event is 21 and over. Any ticket holder unable to present valid identification indicating that they are at least 21 years of age will not be admitted to this event, and will not be eligible for a refund. · Starts 23:30 · LIV Nightclub Miami",
-          "es": "Este evento es solo para mayores de 21 años. Cualquier titular de entrada que no pueda presentar identificación válida que indique que tiene al menos 21 años no será admitido a este evento y no será elegible para reembolso. · Comienza 23:30 · LIV Nightclub Miami",
-          "pt": "Este evento é apenas para maiores de 21 anos. Qualquer portador de ingresso que não puder apresentar identificação válida indicando que tem pelo menos 21 anos não será admitido neste evento e não será elegível para reembolso. · Começa 23:30 · LIV Nightclub Miami",
-          "fr": "Cet événement est réservé aux 21 ans et plus. Tout titulaire de billet incapable de présenter une pièce d'identité valide indiquant qu'il a au moins 21 ans ne sera pas admis à cet événement et ne sera pas admissible à un remboursement. · Commence 23:30 · LIV Nightclub Miami"
-        },
-        "source": "Ticketmaster",
-        "category": "music",
-        "lat": 25.817805,
-        "lng": -80.122143
       },
       {
         "id": "tm_1796500109800_epb8",
@@ -3186,58 +2902,6 @@
         "lat": 26.1380999,
         "lng": -80.1135489,
         "category": "community"
-      },
-      {
-        "id": "tm_1796586480169_8gy7",
-        "title": {
-          "en": "The R&B Tour - Starring Usher Raymond & Chris Brown",
-          "es": "The R&B Tour - Protagonizado por Usher Raymond y Chris Brown",
-          "pt": "The R&B Tour - Estrelando Usher Raymond e Chris Brown",
-          "fr": "The R&B Tour - Mettant en vedette Usher Raymond et Chris Brown"
-        },
-        "date": "2026-12-06",
-        "venue": "Hard Rock Stadium",
-        "address": "347 Don Shula Drive, Miami, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fthe-rb-tour-starring-usher-raymond-miami-florida-12-06-2026%2Fevent%2F0D00648DDDC3CC13&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/a/67a/76f9a65d-a143-45df-b4c1-0a175847a67a_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "Unfortunately, the Event Organizer has had to cancel your event. You don't need to do a thing. We'll issue a refund to the [original method of payment](https://help.ticketmaster.com/hc/en-us/articles/9614074869009) used at time of purchase, as soon as funds are received from the Event Organizer. It should appear on your account within 14-21 days. Please Note: If the tickets were transferred to you",
-          "es": "Desafortunadamente, el Organizador del Evento ha tenido que cancelar su evento. No necesita hacer nada. Emitiremos un reembolso al [método de pago original](https://help.ticketmaster.com/hc/en-us/articles/9614074869009) utilizado en el momento de la compra, tan pronto como recibamos los fondos del Organizador del Evento. Debería aparecer en su cuenta dentro de 14-21 días. Tenga en cuenta: Si los boletos fueron transferidos a usted",
-          "pt": "Infelizmente, o Organizador do Evento teve que cancelar seu evento. Você não precisa fazer nada. Emitiremos um reembolso para o [método de pagamento original](https://help.ticketmaster.com/hc/en-us/articles/9614074869009) usado no momento da compra, assim que recebermos os fundos do Organizador do Evento. Deve aparecer em sua conta dentro de 14-21 dias. Observe: Se os ingressos foram transferidos para você",
-          "fr": "Malheureusement, l'organisateur de l'événement a dû annuler votre événement. Vous n'avez rien à faire. Nous émettrons un remboursement à la [méthode de paiement d'origine](https://help.ticketmaster.com/hc/en-us/articles/9614074869009) utilisée au moment de l'achat, dès réception des fonds de l'organisateur de l'événement. Il devrait apparaître sur votre compte dans 14-21 jours. Veuillez noter : Si les billets vous ont été transférés"
-        },
-        "source": "Ticketmaster",
-        "category": "music",
-        "lat": 25.957928,
-        "lng": -80.238866
-      },
-      {
-        "id": "tm_1796586480169_lv09",
-        "title": {
-          "en": "RAWAYANA - ¿Dónde es el after? World Tour",
-          "es": "RAWAYANA - ¿Dónde es el after? Gira Mundial",
-          "pt": "RAWAYANA - ¿Dónde es el after? Turnê Mundial",
-          "fr": "RAWAYANA - ¿Dónde es el after? Tournée Mondiale"
-        },
-        "date": "2026-12-06",
-        "venue": "Kaseya Center",
-        "address": "601 Biscayne Blvd, Miami, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Frawayana-donde-es-el-after-world-miami-florida-12-06-2026%2Fevent%2F0D006471A8AEA4EB&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/a/316/525f0ed8-7730-4797-90a5-01b1c4c21316_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "Music · Pop · Starts 20:00 · Kaseya Center",
-          "es": "Música · Pop · Comienza a las 20:00 · Kaseya Center",
-          "pt": "Música · Pop · Começa às 20:00 · Kaseya Center",
-          "fr": "Musique · Pop · Commence à 20:00 · Kaseya Center"
-        },
-        "source": "Ticketmaster",
-        "category": "music",
-        "lat": 25.781232,
-        "lng": -80.187805
       },
       {
         "id": "tm_1796586480169_oggs",
@@ -3834,6 +3498,212 @@
         },
         "source": "Boca Raton",
         "category": "community"
+      },
+      {
+        "id": "rss_1796692165739_jbz3",
+        "title": {
+          "en": "Pop Star Party GeoRace at South Beach 12/10/26, 12/11/26, 12/12/26, 12/13/26",
+          "es": "Pop Star Party GeoRace en South Beach 12/10/26, 12/11/26, 12/12/26, 12/13/26",
+          "pt": "Pop Star Party GeoRace em South Beach 12/10/26, 12/11/26, 12/12/26, 12/13/26",
+          "fr": "Pop Star Party GeoRace à South Beach 12/10/26, 12/11/26, 12/12/26, 12/13/26"
+        },
+        "date": "2026-12-10",
+        "venue": "Lummus Park / South Beach",
+        "address": "1130 Ocean Dr, Miami Beach, Florida, 33139",
+        "url": "https://www.soulofmiami.org/2026/12/07/pop-star-party-georace-at-south-beach-12-10-26-12-11-26-12-12-26-12-13-26/",
+        "free": true,
+        "price": "",
+        "image": "https://www.soulofmiami.org/wp-content/uploads/2026/12/cover-350x184.jpg",
+        "description": {
+          "en": "Hit the beach like it’s a music video: race between GPS checkpoints along",
+          "es": "Corre por la playa como si fuera un videoclip musical: compite entre puntos de control GPS a lo largo de",
+          "pt": "Corra pela praia como se fosse um videoclipe: compita entre pontos de verificação GPS ao longo de",
+          "fr": "Courez sur la plage comme dans un clip musical : faites la course entre des points de contrôle GPS le long de"
+        },
+        "source": "Soul of Miami",
+        "lat": 25.7823481,
+        "lng": -80.1305196,
+        "category": "community"
+      },
+      {
+        "id": "rss_1796692165739_5kei",
+        "title": {
+          "en": "Free book fair 'Picnic de Libros' in Miami",
+          "es": "Feria de libros gratuita 'Picnic de Libros' en Miami",
+          "pt": "Feira de livros gratuita 'Picnic de Libros' em Miami",
+          "fr": "Foire du livre gratuite 'Picnic de Libros' à Miami"
+        },
+        "date": "2026-12-07",
+        "venue": "Miami on the Cheap",
+        "address": "",
+        "url": "https://miamionthecheap.com/free-picnic-de-libros-at-koubek-center-in-miami/",
+        "free": false,
+        "price": "",
+        "image": "https://miamionthecheap.com/lotc-cms/wp-content/uploads/2023/04/Picnic-de-Libros-Iris-Fundora-2023-499x728.jpg",
+        "description": {
+          "en": "South Florida on the Cheap Picnic de Libros is a bilingual, family day program featuring storytelling, theatre, music, arts and crafts, dance, and picnic baskets full of books for families to enjoy together. The free... Copyright South Florida on the Cheap. The post Free book fair 'Picnic de Libros' in Miami appeared first on South Florida on the Cheap.",
+          "es": "Picnic de Libros es un programa familiar bilingüe que presenta cuentacuentos, teatro, música, artes y manualidades, danza y cestas de picnic llenas de libros para que las familias disfruten juntas.",
+          "pt": "Picnic de Libros é um programa familiar bilíngue apresentando contação de histórias, teatro, música, artes e artesanatos, dança e cestas de piquenique cheias de livros para as famílias desfrutarem juntas.",
+          "fr": "Picnic de Libros est un programme familial bilingue présentant des contes, du théâtre, de la musique, des arts et des métiers, de la danse et des paniers de pique-nique remplis de livres pour que les familles en jouissent ensemble."
+        },
+        "source": "Miami on the Cheap",
+        "category": "community"
+      },
+      {
+        "id": "tm_1796692166510_34th",
+        "title": {
+          "en": "Three Dog Night",
+          "es": "Three Dog Night",
+          "pt": "Three Dog Night",
+          "fr": "Three Dog Night"
+        },
+        "date": "2026-12-12",
+        "venue": "Wells Hall at The Parker",
+        "address": "707 NE 8th Street, Ft Lauderdale, FL",
+        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fthree-dog-night-ft-lauderdale-florida-12-12-2026%2Fevent%2F0D0064EE93E660F7&utm_medium=affiliate",
+        "free": false,
+        "price": "",
+        "image": "https://s1.ticketm.net/dam/a/0bc/4679fff2-ad49-4758-b6ba-c683f6e090bc_RETINA_PORTRAIT_16_9.jpg",
+        "description": {
+          "en": "To become a member of the Broward Center, including The Parker, and receive access to great seats and presales, visit BrowardCenter.org/Entourage today. Visit ParkerPlayhouse.com/visit before you go to the show for info on parking, dining, concessions and premium experiences The Haller Club and The Place To Be. Everyone must have a ticket to enter the venue. For group discounts visit BrowardCenter",
+          "es": "Para convertirse en miembro del Broward Center, incluyendo The Parker, y recibir acceso a excelentes asientos y preventas, visite BrowardCenter.org/Entourage hoy. Visite ParkerPlayhouse.com/visit antes del espectáculo para información sobre estacionamiento, comida, concesiones y experiencias premium.",
+          "pt": "Para se tornar membro do Broward Center, incluindo The Parker, e receber acesso a ótimos assentos e pré-vendas, visite BrowardCenter.org/Entourage hoje. Visite ParkerPlayhouse.com/visit antes do show para informações sobre estacionamento, restauração, concessões e experiências premium.",
+          "fr": "Pour devenir membre du Broward Center, y compris The Parker, et avoir accès aux meilleures places et préventes, visitez BrowardCenter.org/Entourage aujourd'hui. Visitez ParkerPlayhouse.com/visit avant le spectacle pour des informations sur le stationnement, la restauration, les concessions et les expériences premium."
+        },
+        "source": "Ticketmaster",
+        "category": "music",
+        "lat": 26.134246,
+        "lng": -80.136172
+      },
+      {
+        "id": "tm_1796692166510_3ha5",
+        "title": {
+          "en": "Rabbi Bob Alper",
+          "es": "Rabino Bob Alper",
+          "pt": "Rabino Bob Alper",
+          "fr": "Rabbin Bob Alper"
+        },
+        "date": "2026-12-12",
+        "venue": "The Studio at Mizner Park",
+        "address": "201 W Plaza Real, Boca Raton, FL",
+        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Frabbi-bob-alper-boca-raton-florida-12-12-2026%2Fevent%2F0D00652EA7E86F14&utm_medium=affiliate",
+        "free": false,
+        "price": "",
+        "image": "https://s1.ticketm.net/dam/e/19f/c106281b-9022-4cef-a992-3ff2e237919f_RETINA_PORTRAIT_16_9.jpg",
+        "description": {
+          "en": "The Ninth Night of Hanukkah with Rabbi Bob Alper. A hilarious evening of unique, clean and uplifting stand-up comedy. PERFORMER BIO: Bob Alper, a unique figure in the world of comedy, has built an extraordinary career that combines both spirituality and humor in ways that resonate deeply and captivates audiences with his witty, sophisticated and clean material. His 38 years of experience in stand-",
+          "es": "La novena noche de Hanukkah con el Rabino Bob Alper. Una velada hilarante de comedia de pie única, limpia e inspiradora. Bob Alper, una figura única en el mundo de la comedia, ha construido una carrera extraordinaria que combina espiritualidad y humor de maneras que resuenan profundamente con 38 años de experiencia.",
+          "pt": "A nona noite de Hanukkah com o Rabino Bob Alper. Uma noite hilariante de stand-up comedy única, limpa e inspiradora. Bob Alper, uma figura única no mundo da comédia, construiu uma carreira extraordinária que combina espiritualidade e humor de maneiras que ressoam profundamente com 38 anos de experiência.",
+          "fr": "La neuvième nuit de Hanukkah avec le Rabbin Bob Alper. Une soirée hilarante de stand-up comedy unique, propre et édifiante. Bob Alper, une figure unique dans le monde de la comédie, a construit une carrière extraordinaire qui combine la spiritualité et l'humour de manière profonde avec 38 ans d'expérience."
+        },
+        "source": "Ticketmaster",
+        "category": "comedy",
+        "lat": 26.35289,
+        "lng": -80.08569
+      },
+      {
+        "id": "tm_1796692166510_zi1b",
+        "title": {
+          "en": "HAVASI SYMPHONIC: Journey of Wonders: Finding the Holiday Spirit",
+          "es": "HAVASI SYMPHONIC: Viaje de Maravillas: Encontrando el Espíritu Navideño",
+          "pt": "HAVASI SYMPHONIC: Jornada de Maravilhas: Encontrando o Espírito Natalino",
+          "fr": "HAVASI SYMPHONIC: Voyage des Merveilles: Trouver l'Esprit Festif"
+        },
+        "date": "2026-12-12",
+        "venue": "Hard Rock Live",
+        "address": "1 Seminole Way, Hollywood, FL",
+        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fhavasi-symphonic-journey-of-wonders-finding-hollywood-florida-12-12-2026%2Fevent%2F0D006530CFE8F383&utm_medium=affiliate",
+        "free": false,
+        "price": "",
+        "image": "https://s1.ticketm.net/dam/e/256/1575d9bf-6574-4dac-8d82-6255ee581256_RETINA_PORTRAIT_16_9.jpg",
+        "description": {
+          "en": "Music · Classical · Starts 20:00 · Hard Rock Live",
+          "es": "Música · Clásica · Comienza 20:00 · Hard Rock Live",
+          "pt": "Música · Clássica · Começa 20:00 · Hard Rock Live",
+          "fr": "Musique · Classique · Commence 20:00 · Hard Rock Live"
+        },
+        "source": "Ticketmaster",
+        "category": "music",
+        "lat": 26.0503384,
+        "lng": -80.2109577
+      },
+      {
+        "id": "tm_1796692166510_qr00",
+        "title": {
+          "en": "Miami Heat vs. New York Knicks",
+          "es": "Miami Heat vs. New York Knicks",
+          "pt": "Miami Heat vs. New York Knicks",
+          "fr": "Miami Heat vs. New York Knicks"
+        },
+        "date": "2026-12-12",
+        "venue": "Kaseya Center",
+        "address": "601 Biscayne Blvd, Miami, FL",
+        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fmiami-heat-vs-new-york-knicks-miami-florida-12-12-2026%2Fevent%2F0D00650C881532B0&utm_medium=affiliate",
+        "free": false,
+        "price": "",
+        "image": "https://s1.ticketm.net/dam/a/599/f9331497-7667-4f9d-9d26-d144cb25a599_1339911_RETINA_PORTRAIT_16_9.jpg",
+        "description": {
+          "en": "Sports · Basketball · Starts 20:00 · Kaseya Center",
+          "es": "Deportes · Baloncesto · Comienza 20:00 · Kaseya Center",
+          "pt": "Esportes · Basquete · Começa 20:00 · Kaseya Center",
+          "fr": "Sports · Basketball · Débute 20:00 · Kaseya Center"
+        },
+        "source": "Ticketmaster",
+        "category": "sports",
+        "lat": 25.781232,
+        "lng": -80.187805
+      },
+      {
+        "id": "tm_1796692166510_jifx",
+        "title": {
+          "en": "Janet Jackson",
+          "es": "Janet Jackson",
+          "pt": "Janet Jackson",
+          "fr": "Janet Jackson"
+        },
+        "date": "2026-12-12",
+        "venue": "Amerant Bank Arena",
+        "address": "1 Panther Parkway, Sunrise, FL",
+        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fevent%2FZ7r9jZ1AAZz43&utm_medium=affiliate",
+        "free": false,
+        "price": "",
+        "image": "https://s1.ticketm.net/dam/a/1ef/2ceb91a6-b6a2-4d0d-a9aa-8c1d0c8461ef_RETINA_PORTRAIT_16_9.jpg",
+        "description": {
+          "en": "Music · Pop · Starts 20:00 · Amerant Bank Arena",
+          "es": "Música · Pop · Comienza 20:00 · Amerant Bank Arena",
+          "pt": "Música · Pop · Começa 20:00 · Amerant Bank Arena",
+          "fr": "Musique · Pop · Débute 20:00 · Amerant Bank Arena"
+        },
+        "source": "Ticketmaster",
+        "category": "music",
+        "lat": 26.238701,
+        "lng": -80.370499
+      },
+      {
+        "id": "tm_1796692166510_he9n",
+        "title": {
+          "en": "The BIG Show Improv Comedy Miami",
+          "es": "The BIG Show Improvisación Cómica Miami",
+          "pt": "The BIG Show Comédia de Improvisação Miami",
+          "fr": "The BIG Show Comédie d'Improvisation Miami"
+        },
+        "date": "2026-12-12",
+        "venue": "Just the Funny",
+        "address": "3119 Coral Way, Miami, FL",
+        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fthe-big-show-improv-comedy-just-the-funny-tickets%2F14327694&utm_medium=affiliate",
+        "free": false,
+        "price": "$29",
+        "image": "https://s1.ticketm.net/dam/c/50a/fa9caa1f-73a1-411e-b507-ec56fa59650a_106061_RETINA_PORTRAIT_16_9.jpg",
+        "description": {
+          "en": "The Big Show - Improv Comedy in Miami It's our signature show: Live, fast-paced improvised comedy at its best. Think of it as Whose Line is It Anyway meets SNL! The Big Show is interactive improv comedy, featuring our talented and award-winning cast. Come be a part of the fun! Tickets are PER PERSON for this show. We will seat parties together in tables. We will do our best to sit larger groups as",
+          "es": "The Big Show - Comedia improvisada en Miami Es nuestro espectáculo insignia: comedia improvisada en vivo, rápida y de primer nivel. ¡Imagínalo como Whose Line is It Anyway conoce SNL! The Big Show es comedia improvisada interactiva, con nuestro talentoso y galardonado elenco. ¡Ven y sé parte de la diversión! Las entradas son POR PERSONA para este espectáculo. Sentaremos a los grupos juntos en mesas. Haremos nuestro mejor esfuerzo para sentar a grupos más grandes",
+          "pt": "The Big Show - Comédia de Improvisação em Miami É nosso show assinatura: comédia improvisada ao vivo, rápida e de primeira qualidade. Pense nisso como Whose Line is It Anyway encontra SNL! The Big Show é comédia improvisada interativa, com nosso elenco talentoso e premiado. Venha fazer parte da diversão! Os ingressos são POR PESSOA para este show. Sentaremos os grupos juntos em mesas. Faremos o nosso melhor para sentar grupos maiores",
+          "fr": "The Big Show - Comédie d'Improvisation à Miami C'est notre spectacle signature : comédie improvisée en direct, rapide et de haut niveau. Pensez-y comme Whose Line is It Anyway rencontre SNL! The Big Show est de la comédie improvisée interactive, mettant en vedette notre cast talentueux et primé. Venez faire partie du plaisir! Les billets sont PAR PERSONNE pour ce spectacle. Nous assiérons les groupes ensemble à des tables. Nous ferons de notre mieux pour asseoir les plus grands groupes"
+        },
+        "source": "Ticketmaster",
+        "category": "comedy",
+        "lat": 25.750417,
+        "lng": -80.244412
       }
     ]
   },
@@ -4737,7 +4607,7 @@
     ]
   },
   "advisories": {
-    "fetchedAt": "2026-12-06T19:50:01.767Z",
+    "fetchedAt": "2026-12-08T01:10:00.013Z",
     "items": []
   }
 }
