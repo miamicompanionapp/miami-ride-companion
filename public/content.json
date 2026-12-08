@@ -1,32 +1,32 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-08T01:10:00.973Z",
+    "lastUpdated": "2026-12-08T23:00:04.726Z",
     "publishedBy": "daily-refresh[bot]",
     "version": "1.0.0"
   },
   "weather": {
-    "fetchedAt": "2026-12-08T01:10:00.013Z",
+    "fetchedAt": "2026-12-08T23:00:02.791Z",
     "current": {
       "temp_f": 77,
-      "feels_f": 83,
+      "feels_f": 84,
       "description": {
         "en": "Current conditions",
         "es": "Condiciones actuales",
         "pt": "Condições atuais",
         "fr": "Conditions actuelles"
       },
-      "humidity": 83,
-      "wind_mph": 7,
-      "rain_chance": 7,
+      "humidity": 88,
+      "wind_mph": 4,
+      "rain_chance": 5,
       "weathercode": 0
     },
     "forecast": [
       {
-        "date": "2026-12-07",
+        "date": "2026-12-08",
         "high_f": 82,
-        "low_f": 74,
+        "low_f": 71,
         "weathercode": 3,
-        "rain_chance": 7,
+        "rain_chance": 5,
         "description": {
           "en": "Overcast",
           "es": "Nublado",
@@ -35,50 +35,50 @@
         }
       },
       {
-        "date": "2026-12-08",
-        "high_f": 81,
-        "low_f": 72,
-        "weathercode": 2,
-        "rain_chance": 2,
-        "description": {
-          "en": "Partly cloudy",
-          "es": "Parcialmente nublado",
-          "pt": "Parcialmente nublado",
-          "fr": "Partiellement nuageux"
-        }
-      },
-      {
         "date": "2026-12-09",
-        "high_f": 81,
-        "low_f": 68,
-        "weathercode": 45,
+        "high_f": 80,
+        "low_f": 71,
+        "weathercode": 3,
         "rain_chance": 4,
         "description": {
-          "en": "Foggy",
-          "es": "Neblina",
-          "pt": "Nevoeiro",
-          "fr": "Brumeux"
+          "en": "Overcast",
+          "es": "Nublado",
+          "pt": "Encoberto",
+          "fr": "Couvert"
         }
       },
       {
         "date": "2026-12-10",
         "high_f": 86,
         "low_f": 71,
-        "weathercode": 2,
-        "rain_chance": 5,
+        "weathercode": 51,
+        "rain_chance": 9,
         "description": {
-          "en": "Partly cloudy",
-          "es": "Parcialmente nublado",
-          "pt": "Parcialmente nublado",
-          "fr": "Partiellement nuageux"
+          "en": "Light drizzle",
+          "es": "Llovizna ligera",
+          "pt": "Chuvisco leve",
+          "fr": "Bruine légère"
         }
       },
       {
         "date": "2026-12-11",
-        "high_f": 72,
-        "low_f": 64,
+        "high_f": 71,
+        "low_f": 65,
         "weathercode": 3,
-        "rain_chance": 5,
+        "rain_chance": 9,
+        "description": {
+          "en": "Overcast",
+          "es": "Nublado",
+          "pt": "Encoberto",
+          "fr": "Couvert"
+        }
+      },
+      {
+        "date": "2026-12-12",
+        "high_f": 75,
+        "low_f": 68,
+        "weathercode": 3,
+        "rain_chance": 0,
         "description": {
           "en": "Overcast",
           "es": "Nublado",
@@ -89,88 +89,100 @@
     ],
     "hourly": [
       {
+        "hour": "18:00",
+        "temp_f": 77,
+        "weathercode": 0,
+        "rain_chance": 1
+      },
+      {
+        "hour": "19:00",
+        "temp_f": 76,
+        "weathercode": 0,
+        "rain_chance": 1
+      },
+      {
         "hour": "20:00",
-        "temp_f": 77,
-        "weathercode": 0,
-        "rain_chance": 2
-      },
-      {
-        "hour": "21:00",
-        "temp_f": 77,
-        "weathercode": 0,
-        "rain_chance": 3
-      },
-      {
-        "hour": "22:00",
-        "temp_f": 77,
-        "weathercode": 1,
-        "rain_chance": 3
-      },
-      {
-        "hour": "23:00",
-        "temp_f": 76,
-        "weathercode": 1,
-        "rain_chance": 2
-      },
-      {
-        "hour": "00:00",
-        "temp_f": 76,
-        "weathercode": 0,
-        "rain_chance": 0
-      },
-      {
-        "hour": "01:00",
-        "temp_f": 76,
-        "weathercode": 0,
-        "rain_chance": 0
-      },
-      {
-        "hour": "02:00",
-        "temp_f": 76,
-        "weathercode": 0,
-        "rain_chance": 0
-      },
-      {
-        "hour": "03:00",
-        "temp_f": 75,
-        "weathercode": 0,
-        "rain_chance": 0
-      },
-      {
-        "hour": "04:00",
         "temp_f": 75,
         "weathercode": 0,
         "rain_chance": 1
       },
       {
-        "hour": "05:00",
+        "hour": "21:00",
+        "temp_f": 75,
+        "weathercode": 0,
+        "rain_chance": 1
+      },
+      {
+        "hour": "22:00",
+        "temp_f": 75,
+        "weathercode": 0,
+        "rain_chance": 1
+      },
+      {
+        "hour": "23:00",
         "temp_f": 74,
         "weathercode": 0,
         "rain_chance": 1
       },
       {
-        "hour": "06:00",
+        "hour": "00:00",
+        "temp_f": 74,
+        "weathercode": 0,
+        "rain_chance": 1
+      },
+      {
+        "hour": "01:00",
         "temp_f": 73,
+        "weathercode": 0,
+        "rain_chance": 1
+      },
+      {
+        "hour": "02:00",
+        "temp_f": 73,
+        "weathercode": 3,
+        "rain_chance": 1
+      },
+      {
+        "hour": "03:00",
+        "temp_f": 73,
+        "weathercode": 2,
+        "rain_chance": 1
+      },
+      {
+        "hour": "04:00",
+        "temp_f": 72,
+        "weathercode": 2,
+        "rain_chance": 1
+      },
+      {
+        "hour": "05:00",
+        "temp_f": 72,
         "weathercode": 1,
         "rain_chance": 1
       },
       {
-        "hour": "07:00",
+        "hour": "06:00",
         "temp_f": 72,
+        "weathercode": 1,
+        "rain_chance": 3
+      },
+      {
+        "hour": "07:00",
+        "temp_f": 71,
         "weathercode": 0,
-        "rain_chance": 1
+        "rain_chance": 4
       },
       {
         "hour": "08:00",
         "temp_f": 74,
         "weathercode": 0,
-        "rain_chance": 0
+        "rain_chance": 4
       },
       {
         "hour": "09:00",
         "temp_f": 77,
-        "weathercode": 1,
-        "rain_chance": 1
+        "weathercode": 0,
+        "rain_chance": 2
       },
       {
         "hour": "10:00",
@@ -186,51 +198,39 @@
       },
       {
         "hour": "12:00",
-        "temp_f": 81,
+        "temp_f": 80,
         "weathercode": 0,
         "rain_chance": 1
       },
       {
         "hour": "13:00",
-        "temp_f": 81,
-        "weathercode": 1,
-        "rain_chance": 1
+        "temp_f": 80,
+        "weathercode": 0,
+        "rain_chance": 2
       },
       {
         "hour": "14:00",
-        "temp_f": 81,
-        "weathercode": 2,
-        "rain_chance": 1
+        "temp_f": 80,
+        "weathercode": 0,
+        "rain_chance": 2
       },
       {
         "hour": "15:00",
-        "temp_f": 81,
-        "weathercode": 1,
-        "rain_chance": 1
+        "temp_f": 79,
+        "weathercode": 0,
+        "rain_chance": 2
       },
       {
         "hour": "16:00",
         "temp_f": 79,
-        "weathercode": 1,
-        "rain_chance": 1
+        "weathercode": 0,
+        "rain_chance": 2
       },
       {
         "hour": "17:00",
-        "temp_f": 78,
-        "weathercode": 1,
-        "rain_chance": 1
-      },
-      {
-        "hour": "18:00",
-        "temp_f": 76,
-        "weathercode": 1,
-        "rain_chance": 2
-      },
-      {
-        "hour": "19:00",
-        "temp_f": 75,
+        "temp_f": 77,
         "weathercode": 0,
-        "rain_chance": 2
+        "rain_chance": 3
       }
     ]
   },
@@ -1776,30 +1776,6 @@
         "category": "community"
       },
       {
-        "id": "cp_1792686687884_ersx",
-        "title": {
-          "en": "NMB Menorah Lighting Ceremony",
-          "es": "Ceremonia de Encendido de la Menorá NMB",
-          "pt": "Cerimônia de Acendimento da Menorá NMB",
-          "fr": "Cérémonie d'Allumage de la Menorah NMB"
-        },
-        "date": "2026-12-07",
-        "venue": "-   North Miami Beach FL 33162",
-        "address": "",
-        "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14",
-        "free": false,
-        "price": "",
-        "image": "",
-        "description": {
-          "en": "https://www.citynmb.com/calendar.aspx?EID=8984",
-          "es": "https://www.citynmb.com/calendar.aspx?EID=8984",
-          "pt": "https://www.citynmb.com/calendar.aspx?EID=8984",
-          "fr": "https://www.citynmb.com/calendar.aspx?EID=8984"
-        },
-        "source": "North Miami Beach",
-        "category": "community"
-      },
-      {
         "id": "rss_1792855065094_9vo1",
         "title": {
           "en": "Cirque du Soleil’s ECHO 1/26/27 – 3/14/27",
@@ -2100,32 +2076,6 @@
         "lat": 25.9969757,
         "lng": -80.1427544,
         "category": "community"
-      },
-      {
-        "id": "rss_1795557115334_atm5",
-        "title": {
-          "en": "Live Jazz at Betsy – Monday (December) 12/7/26",
-          "es": "Jazz en vivo en Betsy – Lunes (Diciembre) 12/7/26",
-          "pt": "Jazz ao vivo em Betsy – Segunda-feira (Dezembro) 12/7/26",
-          "fr": "Jazz en direct à Betsy – Lundi (Décembre) 12/7/26"
-        },
-        "date": "2026-12-07",
-        "venue": "The Betsy Hotel",
-        "address": "1440 Ocean Drive, Miami Beach, Florida, 33139",
-        "url": "https://www.soulofmiami.org/2026/11/24/live-jazz-at-betsy-monday-december-12-7-26/",
-        "free": true,
-        "price": "",
-        "image": "https://www.soulofmiami.org/wp-content/uploads/2026/11/174442-Live-Jazz-at-Betsy-Monday-December-350x175.jpg",
-        "description": {
-          "en": "The Betsy’s legendary arts program – live jazz, poetry readings, art exhibits, and more –",
-          "es": "El legendario programa de artes de Betsy – jazz en vivo, lecturas de poesía, exhibiciones de arte y más –",
-          "pt": "O lendário programa de artes de Betsy – jazz ao vivo, leituras de poesia, exposições de arte e muito mais –",
-          "fr": "Le légendaire programme artistique de Betsy – jazz en direct, lectures de poésie, expositions d'art et bien plus –"
-        },
-        "source": "Soul of Miami",
-        "lat": 25.7864648,
-        "lng": -80.129768,
-        "category": "arts"
       },
       {
         "id": "rss_1795557115334_3t30",
@@ -2459,32 +2409,6 @@
         "source": "Soul of Miami",
         "lat": 25.9405799,
         "lng": -80.1479935,
-        "category": "community"
-      },
-      {
-        "id": "rss_1796415297361_jprz",
-        "title": {
-          "en": "American Heritage Schools Palm Beach Campus Open House Showcase 12/7/26",
-          "es": "Jornada de Puertas Abiertas de American Heritage Schools Campus Palm Beach 12/7/26",
-          "pt": "Dia de Portas Abertas da American Heritage Schools Campus Palm Beach 12/7/26",
-          "fr": "Journée Portes Ouvertes American Heritage Schools Campus Palm Beach 12/7/26"
-        },
-        "date": "2026-12-07",
-        "venue": "American Heritage Schools Palm Beach Campus",
-        "address": "6200 Linton Blvd., Delray Beach, Florida, 33484",
-        "url": "https://www.soulofmiami.org/2026/12/04/american-heritage-schools-palm-beach-campus-open-house-showcase-12-7-26/",
-        "free": true,
-        "price": "",
-        "image": "https://www.soulofmiami.org/wp-content/uploads/2026/12/DUREE-2026-Pre-Pro-Webinar-Google-Ad-2200x1144-Ver1-3-350x182.jpg",
-        "description": {
-          "en": "American Heritage Schools, named No. 1 Private K-12 School in",
-          "es": "American Heritage Schools, nombrada Escuela Privada K-12 No. 1 en",
-          "pt": "American Heritage Schools, classificada como Escola Privada K-12 No. 1 em",
-          "fr": "American Heritage Schools, classée Meilleure École Privée K-12 No. 1 à"
-        },
-        "source": "Soul of Miami",
-        "lat": 26.4394981,
-        "lng": -80.0950885,
         "category": "community"
       },
       {
@@ -3526,30 +3450,6 @@
         "category": "community"
       },
       {
-        "id": "rss_1796692165739_5kei",
-        "title": {
-          "en": "Free book fair 'Picnic de Libros' in Miami",
-          "es": "Feria de libros gratuita 'Picnic de Libros' en Miami",
-          "pt": "Feira de livros gratuita 'Picnic de Libros' em Miami",
-          "fr": "Foire du livre gratuite 'Picnic de Libros' à Miami"
-        },
-        "date": "2026-12-07",
-        "venue": "Miami on the Cheap",
-        "address": "",
-        "url": "https://miamionthecheap.com/free-picnic-de-libros-at-koubek-center-in-miami/",
-        "free": false,
-        "price": "",
-        "image": "https://miamionthecheap.com/lotc-cms/wp-content/uploads/2023/04/Picnic-de-Libros-Iris-Fundora-2023-499x728.jpg",
-        "description": {
-          "en": "South Florida on the Cheap Picnic de Libros is a bilingual, family day program featuring storytelling, theatre, music, arts and crafts, dance, and picnic baskets full of books for families to enjoy together. The free... Copyright South Florida on the Cheap. The post Free book fair 'Picnic de Libros' in Miami appeared first on South Florida on the Cheap.",
-          "es": "Picnic de Libros es un programa familiar bilingüe que presenta cuentacuentos, teatro, música, artes y manualidades, danza y cestas de picnic llenas de libros para que las familias disfruten juntas.",
-          "pt": "Picnic de Libros é um programa familiar bilíngue apresentando contação de histórias, teatro, música, artes e artesanatos, dança e cestas de piquenique cheias de livros para as famílias desfrutarem juntas.",
-          "fr": "Picnic de Libros est un programme familial bilingue présentant des contes, du théâtre, de la musique, des arts et des métiers, de la danse et des paniers de pique-nique remplis de livres pour que les familles en jouissent ensemble."
-        },
-        "source": "Miami on the Cheap",
-        "category": "community"
-      },
-      {
         "id": "tm_1796692166510_34th",
         "title": {
           "en": "Three Dog Night",
@@ -3704,6 +3604,158 @@
         "category": "comedy",
         "lat": 25.750417,
         "lng": -80.244412
+      },
+      {
+        "id": "rss_1796770769167_ov0h",
+        "title": {
+          "en": "Free live bands at TY Park in Hollywood",
+          "es": "Bandas en vivo gratis en TY Park en Hollywood",
+          "pt": "Bandas ao vivo grátis no TY Park em Hollywood",
+          "fr": "Groupes en direct gratuits au TY Park à Hollywood"
+        },
+        "date": "2026-12-08",
+        "venue": "Miami on the Cheap",
+        "address": "",
+        "url": "https://miamionthecheap.com/live-music-ty-park-hollywood/",
+        "free": false,
+        "price": "",
+        "image": "https://miamionthecheap.com/lotc-cms/wp-content/uploads/2021/11/Topeekeegee-Yugnee-Park-1.jpg",
+        "description": {
+          "en": "South Florida on the Cheap T-Y Park in Hollywood, featuring a lake and lots of shady trees, presents free live performances. Often food trucks are on site for the music events. Entry to T-Y Park... Copyright South Florida on the Cheap. The post Free live bands at TY Park in Hollywood appeared first on South Florida on the Cheap.",
+          "es": "South Florida on the Cheap TY Park en Hollywood, que cuenta con un lago y muchos árboles frondosos, presenta actuaciones en vivo gratuitas. A menudo hay food trucks en el lugar durante los eventos musicales. Entrada a TY Park... Copyright South Florida on the Cheap. El artículo Bandas en vivo gratis en TY Park en Hollywood apareció primero en South Florida on the Cheap.",
+          "pt": "South Florida on the Cheap TY Park em Hollywood, com um lago e muitas árvores frondosas, apresenta apresentações ao vivo gratuitas. Geralmente há food trucks no local durante os eventos musicais. Entrada para TY Park... Copyright South Florida on the Cheap. O artigo Bandas ao vivo grátis no TY Park em Hollywood apareceu primeiro em South Florida on the Cheap.",
+          "fr": "South Florida on the Cheap TY Park à Hollywood, avec un lac et de nombreux arbres ombragés, propose des performances en direct gratuites. Des food trucks sont souvent présents sur le site lors des événements musicaux. Entrée au TY Park... Copyright South Florida on the Cheap. L'article Groupes en direct gratuits au TY Park à Hollywood est apparu en premier sur South Florida on the Cheap."
+        },
+        "source": "Miami on the Cheap",
+        "category": "music"
+      },
+      {
+        "id": "rss_1796770769167_8jnt",
+        "title": {
+          "en": "New World Symphony WALLCAST Sounds of the Season 12/19/26",
+          "es": "New World Symphony WALLCAST Sonidos de la Temporada 12/19/26",
+          "pt": "New World Symphony WALLCAST Sons da Estação 12/19/26",
+          "fr": "New World Symphony WALLCAST Sons de la Saison 12/19/26"
+        },
+        "date": "2026-12-19",
+        "venue": "SoundScape Park",
+        "address": "400 17th Street, Miami Beach, Florida, 33139",
+        "url": "https://www.soulofmiami.org/2026/12/08/new-world-symphony-wallcast-sounds-of-the-season-12-19-26/",
+        "free": true,
+        "price": "",
+        "image": "",
+        "description": {
+          "en": "The New World Symphony’s Sounds of the Season concert is broadcast live onto the 7,000-square-foot WALLCAST",
+          "es": "El concierto Sonidos de la Temporada de la New World Symphony se transmite en vivo en el WALLCAST de 7,000 pies cuadrados",
+          "pt": "O concerto Sons da Estação da New World Symphony é transmitido ao vivo no WALLCAST de 7.000 pés quadrados",
+          "fr": "Le concert Sons de la Saison du New World Symphony est diffusé en direct sur le WALLCAST de 7 000 pieds carrés"
+        },
+        "source": "Soul of Miami",
+        "lat": 25.7922597,
+        "lng": -80.1330316,
+        "category": "music"
+      },
+      {
+        "id": "rss_1796770769167_heob",
+        "title": {
+          "en": "Las Olas Wine & Food Festival 4/23/27",
+          "es": "Festival de Vino y Comida Las Olas 4/23/27",
+          "pt": "Festival de Vinho e Comida Las Olas 4/23/27",
+          "fr": "Festival du Vin et de la Gastronomie Las Olas 4/23/27"
+        },
+        "date": "2027-04-23",
+        "venue": "Las Olas Boulevard Las Olas Boulevard, Fort Lauderdale, Florida, 33301",
+        "address": "",
+        "url": "https://www.soulofmiami.org/2026/12/08/las-olas-wine-food-festival-4-23-27/",
+        "free": false,
+        "price": "$175",
+        "image": "https://www.soulofmiami.org/wp-content/uploads/2026/12/Las-Olas-Wine-and-Food-Festival-Photos-Provided-by-the-American-Lung-Association-1-350x233.png",
+        "description": {
+          "en": "– $300 The Las Olas Wine & Food Festival returns Friday, April 23, 2027 celebrating more",
+          "es": "– $300 El Festival de Vino y Comida Las Olas regresa el viernes, 23 de abril de 2027 celebrando más",
+          "pt": "– $300 O Festival de Vinho e Comida Las Olas retorna sexta-feira, 23 de abril de 2027 celebrando mais",
+          "fr": "– $300 Le Festival du Vin et de la Gastronomie Las Olas revient vendredi, 23 avril 2027 en célébrant plus"
+        },
+        "source": "Soul of Miami",
+        "category": "community"
+      },
+      {
+        "id": "rss_1796770769167_p0s4",
+        "title": {
+          "en": "Ladies Who Lunch: Tuesday Afternoon Drag Show 12/8/26",
+          "es": "Ladies Who Lunch: Espectáculo de Drag Vespertino del Martes 12/8/26",
+          "pt": "Ladies Who Lunch: Show de Drag à Tarde de Terça-feira 12/8/26",
+          "fr": "Ladies Who Lunch: Spectacle de Drag Mardi Après-midi 12/8/26"
+        },
+        "date": "2026-12-08",
+        "venue": "Palace Bar & Restaurant",
+        "address": "1052 Ocean Drive, Miami Beach, Florida, 33139",
+        "url": "https://www.soulofmiami.org/2026/12/08/ladies-who-lunch-tuesday-afternoon-drag-show-12-8-26/",
+        "free": true,
+        "price": "",
+        "image": "",
+        "description": {
+          "en": "Tuesdays are for the boys who brunch beautifully at Palace South Beach. Join us",
+          "es": "Los martes son para los chicos que desayunan bellamente en Palace South Beach. Únete a nosotros",
+          "pt": "Terças-feiras são para os rapazes que tomam café da manhã lindamente no Palace South Beach. Junte-se a nós",
+          "fr": "Les mardis sont pour les garçons qui brunchen magnifiquement au Palace South Beach. Rejoignez-nous"
+        },
+        "source": "Soul of Miami",
+        "lat": 25.7812488,
+        "lng": -80.130772,
+        "category": "food-drink"
+      },
+      {
+        "id": "rss_1796770769167_kxcl",
+        "title": {
+          "en": "Ladies Who Lunch: Wednesday Afternoon Drag Show 12/9/26",
+          "es": "Ladies Who Lunch: Espectáculo de Drag Vespertino del Miércoles 12/9/26",
+          "pt": "Ladies Who Lunch: Show de Drag à Tarde de Quarta-feira 12/9/26",
+          "fr": "Ladies Who Lunch: Spectacle de Drag Mercredi Après-midi 12/9/26"
+        },
+        "date": "2026-12-09",
+        "venue": "Palace Bar & Restaurant",
+        "address": "1052 Ocean Drive, Miami Beach, Florida, 33139",
+        "url": "https://www.soulofmiami.org/2026/12/08/ladies-who-lunch-wednesday-afternoon-drag-show-12-9-26/",
+        "free": true,
+        "price": "",
+        "image": "",
+        "description": {
+          "en": "Wednesdays are for the boys who brunch beautifully at Palace South Beach. Join us",
+          "es": "Los miércoles son para los chicos que desayunan bellamente en Palace South Beach. Únete a nosotros",
+          "pt": "Quartas-feiras são para os rapazes que tomam café da manhã lindamente no Palace South Beach. Junte-se a nós",
+          "fr": "Les mercredis sont pour les garçons qui brunchen magnifiquement au Palace South Beach. Rejoignez-nous"
+        },
+        "source": "Soul of Miami",
+        "lat": 25.7812488,
+        "lng": -80.130772,
+        "category": "food-drink"
+      },
+      {
+        "id": "tm_1796770769848_yued",
+        "title": {
+          "en": "Arts Ballet Theatre: The Nutcracker, Sensory-Inclusive Performance",
+          "es": "Arts Ballet Theatre: El Cascanueces, Función Inclusiva Sensorial",
+          "pt": "Arts Ballet Theatre: O Quebra-Nozes, Apresentação Inclusiva Sensorial",
+          "fr": "Arts Ballet Theatre: Casse-Noisette, Représentation Inclusive Sensorielle"
+        },
+        "date": "2026-12-13",
+        "venue": "Aventura Arts & Cultural Center",
+        "address": "3385 NE 188th Street, Aventura, FL",
+        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Farts-ballet-theatre-the-nutcracker-sensoryinclusive-aventura-florida-12-13-2026%2Fevent%2F0D0064E8AFC48AD3&utm_medium=affiliate",
+        "free": false,
+        "price": "",
+        "image": "https://s1.ticketm.net/dam/e/78b/1687bea2-6b94-46ae-8c1c-27dea758978b_RETINA_PORTRAIT_16_9.jpg",
+        "description": {
+          "en": "This Sensory-Inclusive Performance is intended to create a welcoming and supportive environment for children and adults on the autism spectrum as well as individuals with other developmental disabilities or sensitivity issues. Slight adjustments have been made to the production including reduced sound levels, no flashing or strobe lights and minimal special effects. An area adjacent to the theater",
+          "es": "Esta Función Inclusiva Sensorial está diseñada para crear un ambiente acogedor y solidario para niños y adultos del espectro autista, así como para individuos con otras discapacidades del desarrollo o problemas de sensibilidad. Se han realizado ajustes leves a la producción incluyendo volumen de sonido reducido, sin luces estroboscópicas ni destellos, y efectos especiales mínimos. Se dispone de un área adyacente al teatro.",
+          "pt": "Esta Apresentação Inclusiva Sensorial foi criada para proporcionar um ambiente acolhedor e solidário para crianças e adultos no espectro autista, bem como para indivíduos com outras deficiências do desenvolvimento ou problemas de sensibilidade. Foram feitos ajustes leves na produção, incluindo níveis de som reduzidos, sem luzes estroboscópicas ou piscantes, e efeitos especiais mínimos. Uma área adjacente ao teatro está disponível.",
+          "fr": "Cette Représentation Inclusive Sensorielle est conçue pour créer un environnement accueillant et solidaire pour les enfants et les adultes du spectre autiste ainsi que pour les personnes ayant d'autres handicaps du développement ou des problèmes de sensibilité. Des ajustements mineurs ont été apportés à la production, notamment une réduction des niveaux sonores, l'absence de lumières stroboscopiques ou clignotantes et des effets spéciaux minimaux. Un espace adjacent au théâtre est disponible."
+        },
+        "source": "Ticketmaster",
+        "category": "arts",
+        "lat": 25.94960232,
+        "lng": -80.13458177
       }
     ]
   },
@@ -4607,7 +4659,7 @@
     ]
   },
   "advisories": {
-    "fetchedAt": "2026-12-08T01:10:00.013Z",
+    "fetchedAt": "2026-12-08T23:00:02.792Z",
     "items": []
   }
 }
