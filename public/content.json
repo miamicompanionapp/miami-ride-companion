@@ -1,71 +1,58 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-08T23:00:04.726Z",
+    "lastUpdated": "2026-12-10T02:16:43.349Z",
     "publishedBy": "daily-refresh[bot]",
     "version": "1.0.0"
   },
   "weather": {
-    "fetchedAt": "2026-12-08T23:00:02.791Z",
+    "fetchedAt": "2026-12-10T02:16:42.584Z",
     "current": {
-      "temp_f": 77,
-      "feels_f": 84,
+      "temp_f": 75,
+      "feels_f": 79,
       "description": {
         "en": "Current conditions",
         "es": "Condiciones actuales",
         "pt": "Condições atuais",
         "fr": "Conditions actuelles"
       },
-      "humidity": 88,
-      "wind_mph": 4,
-      "rain_chance": 5,
+      "humidity": 79,
+      "wind_mph": 7,
+      "rain_chance": 4,
       "weathercode": 0
     },
     "forecast": [
       {
-        "date": "2026-12-08",
-        "high_f": 82,
-        "low_f": 71,
-        "weathercode": 3,
-        "rain_chance": 5,
-        "description": {
-          "en": "Overcast",
-          "es": "Nublado",
-          "pt": "Encoberto",
-          "fr": "Couvert"
-        }
-      },
-      {
         "date": "2026-12-09",
-        "high_f": 80,
-        "low_f": 71,
-        "weathercode": 3,
+        "high_f": 82,
+        "low_f": 70,
+        "weathercode": 1,
         "rain_chance": 4,
         "description": {
-          "en": "Overcast",
-          "es": "Nublado",
-          "pt": "Encoberto",
-          "fr": "Couvert"
+          "en": "Mainly clear",
+          "es": "Mayormente despejado",
+          "pt": "Principalmente limpo",
+          "fr": "Principalement dégagé"
         }
       },
       {
         "date": "2026-12-10",
-        "high_f": 86,
-        "low_f": 71,
-        "weathercode": 51,
-        "rain_chance": 9,
+        "high_f": 83,
+        "low_f": 67,
+        "weathercode": 53,
+        "rain_chance": 10,
         "description": {
-          "en": "Light drizzle",
-          "es": "Llovizna ligera",
-          "pt": "Chuvisco leve",
-          "fr": "Bruine légère"
+          "en": "Partly cloudy",
+          "es": "Parcialmente nublado",
+          "pt": "Parcialmente nublado",
+          "fr": "Partiellement nuageux"
         }
       },
       {
         "date": "2026-12-11",
-        "high_f": 71,
-        "low_f": 65,
+        "high_f": 69,
+        "low_f": 57,
         "weathercode": 3,
-        "rain_chance": 9,
+        "rain_chance": 1,
         "description": {
           "en": "Overcast",
           "es": "Nublado",
@@ -75,7 +62,7 @@
       },
       {
         "date": "2026-12-12",
-        "high_f": 75,
+        "high_f": 76,
         "low_f": 68,
         "weathercode": 3,
         "rain_chance": 0,
@@ -85,152 +72,165 @@
           "pt": "Encoberto",
           "fr": "Couvert"
         }
+      },
+      {
+        "date": "2026-12-13",
+        "high_f": 80,
+        "low_f": 76,
+        "weathercode": 95,
+        "rain_chance": 42,
+        "description": {
+          "en": "Thunderstorm",
+          "es": "Tormenta eléctrica",
+          "pt": "Trovoada",
+          "fr": "Orage"
+        }
       }
     ],
     "hourly": [
       {
-        "hour": "18:00",
-        "temp_f": 77,
-        "weathercode": 0,
-        "rain_chance": 1
-      },
-      {
-        "hour": "19:00",
-        "temp_f": 76,
-        "weathercode": 0,
-        "rain_chance": 1
-      },
-      {
-        "hour": "20:00",
-        "temp_f": 75,
-        "weathercode": 0,
-        "rain_chance": 1
-      },
-      {
         "hour": "21:00",
         "temp_f": 75,
         "weathercode": 0,
-        "rain_chance": 1
+        "rain_chance": 0
       },
       {
         "hour": "22:00",
         "temp_f": 75,
         "weathercode": 0,
-        "rain_chance": 1
+        "rain_chance": 0
       },
       {
         "hour": "23:00",
-        "temp_f": 74,
+        "temp_f": 75,
         "weathercode": 0,
-        "rain_chance": 1
+        "rain_chance": 0
       },
       {
         "hour": "00:00",
-        "temp_f": 74,
+        "temp_f": 75,
         "weathercode": 0,
-        "rain_chance": 1
+        "rain_chance": 0
       },
       {
         "hour": "01:00",
-        "temp_f": 73,
+        "temp_f": 75,
         "weathercode": 0,
-        "rain_chance": 1
+        "rain_chance": 0
       },
       {
         "hour": "02:00",
-        "temp_f": 73,
-        "weathercode": 3,
-        "rain_chance": 1
+        "temp_f": 75,
+        "weathercode": 1,
+        "rain_chance": 0
       },
       {
         "hour": "03:00",
-        "temp_f": 73,
-        "weathercode": 2,
-        "rain_chance": 1
+        "temp_f": 75,
+        "weathercode": 1,
+        "rain_chance": 0
       },
       {
         "hour": "04:00",
-        "temp_f": 72,
-        "weathercode": 2,
-        "rain_chance": 1
+        "temp_f": 75,
+        "weathercode": 0,
+        "rain_chance": 0
       },
       {
         "hour": "05:00",
-        "temp_f": 72,
-        "weathercode": 1,
+        "temp_f": 75,
+        "weathercode": 0,
         "rain_chance": 1
       },
       {
         "hour": "06:00",
-        "temp_f": 72,
-        "weathercode": 1,
+        "temp_f": 75,
+        "weathercode": 0,
         "rain_chance": 3
       },
       {
         "hour": "07:00",
-        "temp_f": 71,
-        "weathercode": 0,
+        "temp_f": 75,
+        "weathercode": 3,
         "rain_chance": 4
       },
       {
         "hour": "08:00",
-        "temp_f": 74,
-        "weathercode": 0,
-        "rain_chance": 4
+        "temp_f": 75,
+        "weathercode": 3,
+        "rain_chance": 7
       },
       {
         "hour": "09:00",
-        "temp_f": 77,
-        "weathercode": 0,
-        "rain_chance": 2
+        "temp_f": 76,
+        "weathercode": 53,
+        "rain_chance": 9
       },
       {
         "hour": "10:00",
-        "temp_f": 79,
-        "weathercode": 1,
-        "rain_chance": 1
+        "temp_f": 80,
+        "weathercode": 0,
+        "rain_chance": 6
       },
       {
         "hour": "11:00",
-        "temp_f": 80,
-        "weathercode": 1,
-        "rain_chance": 1
+        "temp_f": 77,
+        "weathercode": 3,
+        "rain_chance": 5
       },
       {
         "hour": "12:00",
-        "temp_f": 80,
+        "temp_f": 79,
+        "weathercode": 0,
+        "rain_chance": 3
+      },
+      {
+        "hour": "13:00",
+        "temp_f": 81,
+        "weathercode": 1,
+        "rain_chance": 3
+      },
+      {
+        "hour": "14:00",
+        "temp_f": 82,
+        "weathercode": 2,
+        "rain_chance": 1
+      },
+      {
+        "hour": "15:00",
+        "temp_f": 82,
         "weathercode": 0,
         "rain_chance": 1
       },
       {
-        "hour": "13:00",
-        "temp_f": 80,
-        "weathercode": 0,
-        "rain_chance": 2
-      },
-      {
-        "hour": "14:00",
-        "temp_f": 80,
-        "weathercode": 0,
-        "rain_chance": 2
-      },
-      {
-        "hour": "15:00",
-        "temp_f": 79,
-        "weathercode": 0,
-        "rain_chance": 2
-      },
-      {
         "hour": "16:00",
-        "temp_f": 79,
+        "temp_f": 80,
         "weathercode": 0,
-        "rain_chance": 2
+        "rain_chance": 1
       },
       {
         "hour": "17:00",
         "temp_f": 77,
         "weathercode": 0,
-        "rain_chance": 3
+        "rain_chance": 1
+      },
+      {
+        "hour": "18:00",
+        "temp_f": 75,
+        "weathercode": 3,
+        "rain_chance": 2
+      },
+      {
+        "hour": "19:00",
+        "temp_f": 73,
+        "weathercode": 3,
+        "rain_chance": 2
+      },
+      {
+        "hour": "20:00",
+        "temp_f": 73,
+        "weathercode": 3,
+        "rain_chance": 7
       }
     ]
   },
@@ -2464,110 +2464,6 @@
         "category": "community"
       },
       {
-        "id": "tm_1796500109800_epb8",
-        "title": {
-          "en": "Elon Gold's Hanukkah Tour 2026",
-          "es": "Gira de Hanukkah de Elon Gold 2026",
-          "pt": "Turnê de Hanukkah de Elon Gold 2026",
-          "fr": "Tournée Hanukkah d'Elon Gold 2026"
-        },
-        "date": "2026-12-08",
-        "venue": "Wells Hall at The Parker",
-        "address": "707 NE 8th Street, Ft Lauderdale, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Felon-golds-hanukkah-tour-2026-ft-lauderdale-florida-12-08-2026%2Fevent%2F0D006519A2B75482&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/a/3c1/c5328b40-9e8b-4a17-8336-16f954d4f3c1_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "Elon Gold is a comedian, actor, and writer, who's one hour Netflix stand-up special, \"Elon Gold: Chosen & Taken\" received wide acclaim from audiences and peers alike and is currently streaming on Amazon Prime.He has starred in FOX's \"Stacked\" and developed and starred in the NBC series, \"In-Laws.\" Prior guest star credits include \"Crashing,\" \"Frasier,\" \"Chappelle's Show,\" and \"Chelsea Lately\" amon",
-          "es": "Elon Gold es comediante, actor y escritor, cuyo especial de stand-up de una hora en Netflix, \"Elon Gold: Chosen & Taken\" recibió amplia aclamación de audiencias y colegas por igual y actualmente se transmite en Amazon Prime. Ha actuado en \"Stacked\" de FOX y desarrolló y actuó en la serie de NBC, \"In-Laws.\" Los créditos anteriores de actor invitado incluyen \"Crashing\", \"Frasier\", \"Chappelle's Show\" y \"Chelsea Lately\" entre otros",
-          "pt": "Elon Gold é um comediante, ator e escritor, cujo especial de stand-up de uma hora na Netflix, \"Elon Gold: Chosen & Taken\" recebeu aclamação generalizada do público e de colegas e está sendo transmitido na Amazon Prime. Ele atuou em \"Stacked\" da FOX e desenvolveu e atuou na série NBC \"In-Laws.\" Os créditos anteriores como ator convidado incluem \"Crashing\", \"Frasier\", \"Chappelle's Show\" e \"Chelsea Lately\" entre outros",
-          "fr": "Elon Gold est un comédien, acteur et scénariste dont le spectacle d'humour d'une heure sur Netflix, \"Elon Gold: Chosen & Taken\" a reçu les acclamations du public et de ses pairs et est actuellement diffusé sur Amazon Prime. Il a joué dans \"Stacked\" de FOX et a développé et joué dans la série NBC \"In-Laws.\" Les précédents crédits d'acteur invité incluent \"Crashing\", \"Frasier\", \"Chappelle's Show\" et \"Chelsea Lately\" parmi d'autres"
-        },
-        "source": "Ticketmaster",
-        "category": "comedy",
-        "lat": 26.134246,
-        "lng": -80.136172
-      },
-      {
-        "id": "tm_1796500109800_n4qk",
-        "title": {
-          "en": "The Nutcracker: Symphony Of Lights",
-          "es": "El Cascanueces: Sinfonía de Luces",
-          "pt": "O Quebra-Nozes: Sinfonia de Luzes",
-          "fr": "Casse-Noisette: Symphonie de Lumières"
-        },
-        "date": "2026-12-08",
-        "venue": "Rose & Alfred Miniaci Performing Arts Center",
-        "address": "3100 Ray Ferrero Jr. Blvd., Ft Lauderdale, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fthe-nutcracker-symphony-of-lights-ft-lauderdale-florida-12-08-2026%2Fevent%2F0D006490E1AE2733&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/e/537/fb740781-9f13-47ec-a5f9-c451bb439537_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "THIS EVENT IS AT THE ROSE AND ALFRED MINIACI PERFORMING ARTS CENTER ON THE NOVA SOUTHEASTERN UNIVERSITY CAMPUS. \"The Nutcracker: Symphony of Lights\" is the landmark event of the upcoming season. Tchaikovsky's famous score opens the door to a completely reimagined world: glowing costumes and world-class performers transform the classic tale into a captivating visual journey. This is more than a per",
-          "es": "ESTE EVENTO ESTÁ EN EL CENTRO DE ARTES ESCÉNICAS ROSE Y ALFRED MINIACI EN EL CAMPUS DE LA UNIVERSIDAD NOVA SOUTHEASTERN. \"El Cascanueces: Sinfonía de Luces\" es el evento emblemático de la próxima temporada. La famosa partitura de Tchaikovsky abre la puerta a un mundo completamente reimaginado: trajes brillantes y artistas de clase mundial transforman el clásico relato en un viaje visual cautivador. Esta es más que una presentación",
-          "pt": "ESTE EVENTO ESTÁ NO CENTRO DE ARTES CÊNICAS ROSE E ALFRED MINIACI NO CAMPUS DA UNIVERSIDADE NOVA SOUTHEASTERN. \"O Quebra-Nozes: Sinfonia de Luzes\" é o evento emblemático da próxima temporada. A famosa partitura de Tchaikovsky abre a porta para um mundo completamente reimaginado: trajes brilhantes e artistas de classe mundial transformam o conto clássico em uma jornada visual cativante. Esta é mais do que uma apresentação",
-          "fr": "CET ÉVÉNEMENT SE DÉROULE AU CENTRE DES ARTS DE LA SCÈNE ROSE ET ALFRED MINIACI SUR LE CAMPUS DE L'UNIVERSITÉ NOVA SOUTHEASTERN. \"Casse-Noisette: Symphonie de Lumières\" est l'événement phare de la saison à venir. La célèbre partition de Tchaïkovski ouvre la porte à un monde complètement réimaginé: des costumes luminescents et des artistes de classe mondiale transforment le conte classique en un voyage visuel captivant. C'est plus qu'une présentation"
-        },
-        "source": "Ticketmaster",
-        "category": "arts",
-        "lat": 26.0884017,
-        "lng": -80.2461624
-      },
-      {
-        "id": "tm_1796500109800_2bno",
-        "title": {
-          "en": "Florida Panthers vs. Boston Bruins",
-          "es": "Florida Panthers vs. Boston Bruins",
-          "pt": "Florida Panthers vs. Boston Bruins",
-          "fr": "Florida Panthers vs. Boston Bruins"
-        },
-        "date": "2026-12-08",
-        "venue": "Amerant Bank Arena",
-        "address": "1 Panther Parkway, Sunrise, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fevent%2FZ7r9jZ1A7J488&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/a/abe/d0744d86-45bf-4bb5-b1c2-9b3d73d66abe_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "Sports · Hockey · Starts 19:00 · Amerant Bank Arena",
-          "es": "Deportes · Hockey · Comienza 19:00 · Amerant Bank Arena",
-          "pt": "Esportes · Hóquei · Começa 19:00 · Amerant Bank Arena",
-          "fr": "Sports · Hockey · Commence 19:00 · Amerant Bank Arena"
-        },
-        "source": "Ticketmaster",
-        "category": "sports",
-        "lat": 26.238701,
-        "lng": -80.370499
-      },
-      {
-        "id": "tm_1796500109800_jliw",
-        "title": {
-          "en": "Christmas with Chris Ruggiero",
-          "es": "Navidad con Chris Ruggiero",
-          "pt": "Natal com Chris Ruggiero",
-          "fr": "Noël avec Chris Ruggiero"
-        },
-        "date": "2026-12-08",
-        "venue": "The Studio at Mizner Park",
-        "address": "201 W Plaza Real, Boca Raton, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fchristmas-with-chris-ruggiero-boca-raton-florida-12-08-2026%2Fevent%2F0D0064D0DC0BA680&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/e/42a/7a3c8010-df6f-403a-a9eb-b6b84551142a_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "Christmas with Chris Ruggiero - PBS-TV star Chris Ruggieros Christmas show features fan favorites from his critically-acclaimed Christmas album such as Sleigh Ride, Christmas (Baby Please Come Home), and Have Yourself a Merry Little Christmas as well as songs from his 4 prior albums, all delivered in his own classic style, and accompanied by the Winter Wonderland Orchestra. · Starts 19:00 · The St",
-          "es": "Navidad con Chris Ruggiero - El espectáculo navideño de la estrella de PBS-TV Chris Ruggiero presenta favoritos de los fans de su álbum navideño aclamado por la crítica, como Sleigh Ride, Christmas (Baby Please Come Home) y Have Yourself a Merry Little Christmas, así como canciones de sus 4 álbumes anteriores, todo entregado en su estilo clásico, acompañado por la Orquesta Winter Wonderland. · Comienza 19:00 · The St",
-          "pt": "Natal com Chris Ruggiero - O espetáculo de Natal da estrela da PBS-TV Chris Ruggiero apresenta favoritos dos fãs de seu álbum de Natal aclamado pela crítica, como Sleigh Ride, Christmas (Baby Please Come Home) e Have Yourself a Merry Little Christmas, bem como músicas de seus 4 álbuns anteriores, tudo entregue em seu estilo clássico, acompanhado pela Orquestra Winter Wonderland. · Começa 19:00 · The St",
-          "fr": "Noël avec Chris Ruggiero - Le spectacle de Noël de la star de PBS-TV Chris Ruggiero présente les favoris des fans de son album de Noël acclamé par la critique, tels que Sleigh Ride, Christmas (Baby Please Come Home) et Have Yourself a Merry Little Christmas, ainsi que des chansons de ses 4 albums précédents, tous livrés dans son style classique, accompagné par l'Orchestre Winter Wonderland. · Commence 19:00 · The St"
-        },
-        "source": "Ticketmaster",
-        "category": "music",
-        "lat": 26.35289,
-        "lng": -80.08569
-      },
-      {
         "id": "tm_1796500109800_ek9c",
         "title": {
           "en": "Florida Atlantic University Vs. Barry",
@@ -3606,30 +3502,6 @@
         "lng": -80.244412
       },
       {
-        "id": "rss_1796770769167_ov0h",
-        "title": {
-          "en": "Free live bands at TY Park in Hollywood",
-          "es": "Bandas en vivo gratis en TY Park en Hollywood",
-          "pt": "Bandas ao vivo grátis no TY Park em Hollywood",
-          "fr": "Groupes en direct gratuits au TY Park à Hollywood"
-        },
-        "date": "2026-12-08",
-        "venue": "Miami on the Cheap",
-        "address": "",
-        "url": "https://miamionthecheap.com/live-music-ty-park-hollywood/",
-        "free": false,
-        "price": "",
-        "image": "https://miamionthecheap.com/lotc-cms/wp-content/uploads/2021/11/Topeekeegee-Yugnee-Park-1.jpg",
-        "description": {
-          "en": "South Florida on the Cheap T-Y Park in Hollywood, featuring a lake and lots of shady trees, presents free live performances. Often food trucks are on site for the music events. Entry to T-Y Park... Copyright South Florida on the Cheap. The post Free live bands at TY Park in Hollywood appeared first on South Florida on the Cheap.",
-          "es": "South Florida on the Cheap TY Park en Hollywood, que cuenta con un lago y muchos árboles frondosos, presenta actuaciones en vivo gratuitas. A menudo hay food trucks en el lugar durante los eventos musicales. Entrada a TY Park... Copyright South Florida on the Cheap. El artículo Bandas en vivo gratis en TY Park en Hollywood apareció primero en South Florida on the Cheap.",
-          "pt": "South Florida on the Cheap TY Park em Hollywood, com um lago e muitas árvores frondosas, apresenta apresentações ao vivo gratuitas. Geralmente há food trucks no local durante os eventos musicais. Entrada para TY Park... Copyright South Florida on the Cheap. O artigo Bandas ao vivo grátis no TY Park em Hollywood apareceu primeiro em South Florida on the Cheap.",
-          "fr": "South Florida on the Cheap TY Park à Hollywood, avec un lac et de nombreux arbres ombragés, propose des performances en direct gratuites. Des food trucks sont souvent présents sur le site lors des événements musicaux. Entrée au TY Park... Copyright South Florida on the Cheap. L'article Groupes en direct gratuits au TY Park à Hollywood est apparu en premier sur South Florida on the Cheap."
-        },
-        "source": "Miami on the Cheap",
-        "category": "music"
-      },
-      {
         "id": "rss_1796770769167_8jnt",
         "title": {
           "en": "New World Symphony WALLCAST Sounds of the Season 12/19/26",
@@ -3678,32 +3550,6 @@
         },
         "source": "Soul of Miami",
         "category": "community"
-      },
-      {
-        "id": "rss_1796770769167_p0s4",
-        "title": {
-          "en": "Ladies Who Lunch: Tuesday Afternoon Drag Show 12/8/26",
-          "es": "Ladies Who Lunch: Espectáculo de Drag Vespertino del Martes 12/8/26",
-          "pt": "Ladies Who Lunch: Show de Drag à Tarde de Terça-feira 12/8/26",
-          "fr": "Ladies Who Lunch: Spectacle de Drag Mardi Après-midi 12/8/26"
-        },
-        "date": "2026-12-08",
-        "venue": "Palace Bar & Restaurant",
-        "address": "1052 Ocean Drive, Miami Beach, Florida, 33139",
-        "url": "https://www.soulofmiami.org/2026/12/08/ladies-who-lunch-tuesday-afternoon-drag-show-12-8-26/",
-        "free": true,
-        "price": "",
-        "image": "",
-        "description": {
-          "en": "Tuesdays are for the boys who brunch beautifully at Palace South Beach. Join us",
-          "es": "Los martes son para los chicos que desayunan bellamente en Palace South Beach. Únete a nosotros",
-          "pt": "Terças-feiras são para os rapazes que tomam café da manhã lindamente no Palace South Beach. Junte-se a nós",
-          "fr": "Les mardis sont pour les garçons qui brunchen magnifiquement au Palace South Beach. Rejoignez-nous"
-        },
-        "source": "Soul of Miami",
-        "lat": 25.7812488,
-        "lng": -80.130772,
-        "category": "food-drink"
       },
       {
         "id": "rss_1796770769167_kxcl",
@@ -3756,6 +3602,510 @@
         "category": "arts",
         "lat": 25.94960232,
         "lng": -80.13458177
+      },
+      {
+        "id": "rss_1796868932807_fkdf",
+        "title": {
+          "en": "Free Miami Symphony Orchestra Miami Icons concert in the Design District",
+          "es": "Concierto gratuito de la Orquesta Sinfónica de Miami \"Miami Icons\" en el Design District",
+          "pt": "Concerto gratuito da Orquestra Sinfônica de Miami \"Miami Icons\" no Design District",
+          "fr": "Concert gratuit de l'Orchestre Symphonique de Miami \"Miami Icons\" dans le Design District"
+        },
+        "date": "2026-12-09",
+        "venue": "Miami on the Cheap",
+        "address": "",
+        "url": "https://miamionthecheap.com/free-miami-symphony-orchestra-miami-icons-concert-in-the-design-district/",
+        "free": false,
+        "price": "",
+        "image": "https://miamionthecheap.com/lotc-cms/wp-content/uploads/2017/10/MISO-Performance.jpg",
+        "description": {
+          "en": "South Florida on the Cheap The Miami Symphony Orchestra, known as the City of Miami's orchestra is launching their Miami Icons series in the Miami Design District on Thursday, December 17, 2026, at 7 p.m. at... Copyright South Florida on the Cheap. The post Free Miami Symphony Orchestra Miami Icons concert in the Design District appeared first on South Florida on the Cheap.",
+          "es": "South Florida on the Cheap La Orquesta Sinfónica de Miami, conocida como la orquesta de la Ciudad de Miami, lanzará su serie Miami Icons en el Design District de Miami el jueves 17 de diciembre de 2026, a las 7 p.m. Copyright South Florida on the Cheap.",
+          "pt": "South Florida on the Cheap A Orquestra Sinfônica de Miami, conhecida como a orquestra da Cidade de Miami, lançará sua série Miami Icons no Design District de Miami na quinta-feira, 17 de dezembro de 2026, às 7 da noite. Copyright South Florida on the Cheap.",
+          "fr": "South Florida on the Cheap L'Orchestre Symphonique de Miami, connu comme l'orchestre de la Ville de Miami, lancera sa série Miami Icons dans le Design District de Miami le jeudi 17 décembre 2026 à 19h. Copyright South Florida on the Cheap."
+        },
+        "source": "Miami on the Cheap",
+        "category": "music"
+      },
+      {
+        "id": "rss_1796868932807_3a19",
+        "title": {
+          "en": "New Year's Eve fireworks on South Beach",
+          "es": "Fuegos artificiales de Año Nuevo en South Beach",
+          "pt": "Fogos de artifício de Ano Novo em South Beach",
+          "fr": "Feux d'artifice du Nouvel An à South Beach"
+        },
+        "date": "2026-12-09",
+        "venue": "Miami on the Cheap",
+        "address": "",
+        "url": "https://miamionthecheap.com/new-years-eve-fireworks-south-beach/",
+        "free": false,
+        "price": "",
+        "image": "https://miamionthecheap.com/lotc-cms/wp-content/uploads/2022/12/fireworks-g7a21c7f4c_1920-728x456.jpg",
+        "description": {
+          "en": "South Florida on the Cheap Party on Ocean Drive with a bang of fireworks at 11:59 p.m. to bring in the New Year on Thursday, Dec. 31. The New Year's Eve party is on Ocean... Copyright South Florida on the Cheap. The post New Year's Eve fireworks on South Beach appeared first on South Florida on the Cheap.",
+          "es": "South Florida on the Cheap Fiesta en Ocean Drive con fuegos artificiales a las 11:59 p.m. para recibir el Año Nuevo el jueves 31 de diciembre. La fiesta de Año Nuevo es en Ocean Drive. Copyright South Florida on the Cheap.",
+          "pt": "South Florida on the Cheap Festeje em Ocean Drive com fogos de artifício às 23h59 para receber o Ano Novo na quinta-feira, 31 de dezembro. A festa de Ano Novo é em Ocean Drive. Copyright South Florida on the Cheap.",
+          "fr": "South Florida on the Cheap Faites la fête sur Ocean Drive avec des feux d'artifice à 23h59 pour accueillir la nouvelle année le jeudi 31 décembre. La fête du Nouvel An se déroule sur Ocean Drive. Copyright South Florida on the Cheap."
+        },
+        "source": "Miami on the Cheap",
+        "category": "community"
+      },
+      {
+        "id": "rss_1796868932807_l9sz",
+        "title": {
+          "en": "Broward Women's Chorus holiday concerts",
+          "es": "Conciertos navideños del Coro de Mujeres de Broward",
+          "pt": "Concertos de férias do Coro de Mulheres de Broward",
+          "fr": "Concerts de vacances de la Chorale des Femmes de Broward"
+        },
+        "date": "2026-12-09",
+        "venue": "Miami on the Cheap",
+        "address": "",
+        "url": "https://miamionthecheap.com/broward-womens-chorus-concert/",
+        "free": false,
+        "price": "",
+        "image": "https://miamionthecheap.com/lotc-cms/wp-content/uploads/2023/03/4CLW7056-300dpi-728x485.jpg",
+        "description": {
+          "en": "South Florida on the Cheap The Broward Women’s Chorus will perform its upcoming holiday concert in three locations in December, in Coconut Creek, Fort Lauderdale and Oakland Park. The concert is called “Carry the Light:... Copyright South Florida on the Cheap. The post Broward Women's Chorus holiday concerts appeared first on South Florida on the Cheap.",
+          "es": "South Florida on the Cheap El Coro de Mujeres de Broward presentará su concierto navideño en tres ubicaciones en diciembre, en Coconut Creek, Fort Lauderdale y Oakland Park. El concierto se llama \"Carry the Light\". Copyright South Florida on the Cheap.",
+          "pt": "South Florida on the Cheap A Coral de Mulheres de Broward apresentará seu concerto de férias em três locais em dezembro, em Coconut Creek, Fort Lauderdale e Oakland Park. O concerto é chamado \"Carry the Light\". Copyright South Florida on the Cheap.",
+          "fr": "South Florida on the Cheap La Chorale des Femmes de Broward présentera son concert de vacances dans trois endroits en décembre, à Coconut Creek, Fort Lauderdale et Oakland Park. Le concert s'appelle \"Carry the Light\". Copyright South Florida on the Cheap."
+        },
+        "source": "Miami on the Cheap",
+        "category": "music"
+      },
+      {
+        "id": "rss_1796868932807_u0bv",
+        "title": {
+          "en": "Light Up event in Fort Lauderdale offers train rides, entertainment & bounce houses",
+          "es": "Evento \"Light Up\" en Fort Lauderdale ofrece paseos en tren, entretenimiento y casas inflables",
+          "pt": "Evento \"Light Up\" em Fort Lauderdale oferece passeios de trem, entretenimento e castelos infláveis",
+          "fr": "Événement \"Light Up\" à Fort Lauderdale offrant des promenades en train, du divertissement et des châteaux gonflables"
+        },
+        "date": "2026-12-09",
+        "venue": "Miami on the Cheap",
+        "address": "",
+        "url": "https://miamionthecheap.com/light-up-carter-park-in-fort-lauderdale/",
+        "free": false,
+        "price": "",
+        "image": "https://miamionthecheap.com/lotc-cms/wp-content/uploads/2026/12/light-up-carter-park-fort-lauderdale-728x483.png",
+        "description": {
+          "en": "South Florida on the Cheap Holiday festivities at a park in Fort Lauderdale include local performers, bounce houses and train rides. It's a merry event. Entry is free. Parking is free. Light Up Carter... Copyright South Florida on the Cheap. The post Light Up event in Fort Lauderdale offers train rides, entertainment & bounce houses appeared first on South Florida on the Cheap.",
+          "es": "South Florida on the Cheap Las festividades navideñas en un parque de Fort Lauderdale incluyen artistas locales, casas inflables y paseos en tren. Es un evento alegre. La entrada es gratuita. El estacionamiento es gratuito. Copyright South Florida on the Cheap.",
+          "pt": "South Florida on the Cheap As festividades de férias em um parque em Fort Lauderdale incluem artistas locais, castelos infláveis e passeios de trem. É um evento alegre. A entrada é gratuita. O estacionamento é gratuito. Copyright South Florida on the Cheap.",
+          "fr": "South Florida on the Cheap Les festivités de vacances dans un parc de Fort Lauderdale incluent des artistes locaux, des châteaux gonflables et des promenades en train. C'est un événement joyeux. L'entrée est gratuite. Le stationnement est gratuit. Copyright South Florida on the Cheap."
+        },
+        "source": "Miami on the Cheap",
+        "category": "community"
+      },
+      {
+        "id": "rss_1796868932807_b8qo",
+        "title": {
+          "en": "Night Market in Boca Raton, Dec. 10",
+          "es": "Mercado Nocturno en Boca Ratón, 10 de diciembre",
+          "pt": "Mercado Noturno em Boca Raton, 10 de dezembro",
+          "fr": "Marché nocturne à Boca Raton, 10 décembre"
+        },
+        "date": "2026-12-09",
+        "venue": "Miami on the Cheap",
+        "address": "",
+        "url": "https://miamionthecheap.com/night-market-boca-raton/",
+        "free": false,
+        "price": "",
+        "image": "https://miamionthecheap.com/lotc-cms/wp-content/uploads/2026/11/night-market-boca-728x510.jpg",
+        "description": {
+          "en": "South Florida on the Cheap Night Market at Sanborn Square in Boca Raton hosts monthly outings with local artists, artisans, vendors and plentiful food options; prices vary. Night Market When: Thursday, Dec. 10, 2026, from... Copyright South Florida on the Cheap. The post Night Market in Boca Raton, Dec. 10 appeared first on South Florida on the Cheap.",
+          "es": "South Florida on the Cheap El Mercado Nocturno en Sanborn Square en Boca Ratón organiza eventos mensuales con artistas locales, artesanos, vendedores y muchas opciones de comida; los precios varían. Cuándo: Jueves, 10 de diciembre de 2026. Copyright South Florida on the Cheap.",
+          "pt": "South Florida on the Cheap O Mercado Noturno em Sanborn Square em Boca Raton organiza eventos mensais com artistas locais, artesãos, vendedores e muitas opções de comida; os preços variam. Quando: Quinta-feira, 10 de dezembro de 2026. Copyright South Florida on the Cheap.",
+          "fr": "South Florida on the Cheap Le Marché Nocturne à Sanborn Square à Boca Raton organise des événements mensuels avec des artistes locaux, des artisans, des vendeurs et de nombreuses options alimentaires; les prix varient. Quand: Jeudi, 10 décembre 2026. Copyright South Florida on the Cheap."
+        },
+        "source": "Miami on the Cheap",
+        "category": "community"
+      },
+      {
+        "id": "rss_1796868932807_umit",
+        "title": {
+          "en": "Frost Science December Laser Evening 12/19/26",
+          "es": "Frost Science Velada de Láser Diciembre 12/19/26",
+          "pt": "Frost Science Noite de Laser de Dezembro 12/19/26",
+          "fr": "Frost Science Soirée Laser Décembre 12/19/26"
+        },
+        "date": "2026-12-19",
+        "venue": "Phillip and Patricia Frost Museum of Science (Frost Planetarium)",
+        "address": "1101 Biscayne Blvd, Miami, Florida, 33132",
+        "url": "https://www.soulofmiami.org/2026/12/09/frost-science-december-laser-evening-12-19-26/",
+        "free": false,
+        "price": "$15",
+        "image": "",
+        "description": {
+          "en": "December’s Laser Evening lights up the 67-foot Frost Planetarium dome on Saturday,",
+          "es": "La Velada de Láser de diciembre ilumina la cúpula del Planetario Frost de 67 pies el sábado,",
+          "pt": "A Noite de Laser de dezembro ilumina o domo do Planetário Frost de 67 pés no sábado,",
+          "fr": "La Soirée Laser de décembre illumine le dôme du Planétarium Frost de 67 pieds le samedi,"
+        },
+        "source": "Soul of Miami",
+        "lat": 25.7853066,
+        "lng": -80.1878515,
+        "category": "community"
+      },
+      {
+        "id": "rss_1796868932807_vq8j",
+        "title": {
+          "en": "Casanova di Neri Wine Dinner at CARBONE VINO Coconut Grove 12/10/26",
+          "es": "Cena de Vino Casanova di Neri en CARBONE VINO Coconut Grove 12/10/26",
+          "pt": "Jantar de Vinho Casanova di Neri no CARBONE VINO Coconut Grove 12/10/26",
+          "fr": "Dîner Vin Casanova di Neri au CARBONE VINO Coconut Grove 12/10/26"
+        },
+        "date": "2026-12-10",
+        "venue": "Carbone Vino",
+        "address": "2911 Grand Ave Ste 194, Coconut Grove, Coconut Grove, Florida, 33133",
+        "url": "https://www.soulofmiami.org/2026/12/09/casanova-di-neri-wine-dinner-at-carbone-vino-coconut-grove-12-10-26/",
+        "free": false,
+        "price": "$225",
+        "image": "https://www.soulofmiami.org/wp-content/uploads/2026/12/CARBONE-VINO-Table-Spread-1-350x233.jpg",
+        "description": {
+          "en": "CARBONE VINO Coconut Grove is pleased to welcome Gianlorenzo",
+          "es": "CARBONE VINO Coconut Grove tiene el placer de recibir a Gianlorenzo",
+          "pt": "CARBONE VINO Coconut Grove tem o prazer de receber Gianlorenzo",
+          "fr": "CARBONE VINO Coconut Grove a le plaisir d'accueillir Gianlorenzo"
+        },
+        "source": "Soul of Miami",
+        "category": "community"
+      },
+      {
+        "id": "rss_1796868932807_t23e",
+        "title": {
+          "en": "33rd Annual Conine All-Star Golf Classic 1/25/26",
+          "es": "33er Clásico de Golf All-Star Conine 1/25/26",
+          "pt": "33º Clássico de Golf All-Star Conine 1/25/26",
+          "fr": "33e Classique de Golf All-Star Conine 1/25/26"
+        },
+        "date": "2027-01-25",
+        "venue": "Fort Lauderdale Country Club",
+        "address": "415 E Country Club Cir, Plantation, Florida, 33317",
+        "url": "https://www.soulofmiami.org/2026/12/09/33rd-annual-conine-all-star-golf-classic-1-25-26/",
+        "free": false,
+        "price": "$2000",
+        "image": "https://www.soulofmiami.org/wp-content/uploads/2026/12/Save-the-Date-Conine-27-7-350x350.jpg",
+        "description": {
+          "en": "Golfers and community champions will come together for a day of friendly competition and",
+          "es": "Golfistas y campeones comunitarios se reunirán para un día de competencia amistosa y",
+          "pt": "Golfistas e campeões da comunidade se reunirão para um dia de competição amigável e",
+          "fr": "Les golfeurs et les champions communautaires se réuniront pour une journée de compétition amicale et"
+        },
+        "source": "Soul of Miami",
+        "lat": 26.1137689,
+        "lng": -80.2128811,
+        "category": "community"
+      },
+      {
+        "id": "rss_1796868932807_0lv3",
+        "title": {
+          "en": "Handy’s Fifth Annual Moonrise: Shipwrecked 2/5/27",
+          "es": "Quinta Edición Anual de Moonrise de Handy: Naufragio 2/5/27",
+          "pt": "Quinta Edição Anual de Moonrise de Handy: Navio Naufragado 2/5/27",
+          "fr": "Cinquième Édition Annuelle de Moonrise de Handy: Épave 2/5/27"
+        },
+        "date": "2027-02-05",
+        "venue": "Bonnet House Private Beach",
+        "address": "900 N Birch Rd, Ft. Lauderdale, Florida, 33304",
+        "url": "https://www.soulofmiami.org/2026/12/09/handys-fifth-annual-moonrise-shipwrecked-2-5-27/",
+        "free": false,
+        "price": "$150",
+        "image": "https://www.soulofmiami.org/wp-content/uploads/2026/12/2-photo-for-calendars-350x233.jpg",
+        "description": {
+          "en": "Join us on the sands of Fort Lauderdale Beach for Moonrise, a night of dancing",
+          "es": "Únete a nosotros en las arenas de Fort Lauderdale Beach para Moonrise, una noche de baile",
+          "pt": "Junte-se a nós nas areias de Fort Lauderdale Beach para Moonrise, uma noite de dança",
+          "fr": "Rejoignez-nous sur les sables de Fort Lauderdale Beach pour Moonrise, une nuit de danse"
+        },
+        "source": "Soul of Miami",
+        "lat": 26.1350689,
+        "lng": -80.1047217,
+        "category": "community"
+      },
+      {
+        "id": "rss_1796868932807_xn4s",
+        "title": {
+          "en": "Light Up Lincoln Road at the Inaugural Miami Lantern Parade 1/23/27",
+          "es": "Ilumina Lincoln Road en el Primer Desfile de Linternas de Miami 1/23/27",
+          "pt": "Ilumine Lincoln Road no Inaugural Desfile de Lanternas de Miami 1/23/27",
+          "fr": "Illuminez Lincoln Road au Premier Défilé de Lanternes de Miami 1/23/27"
+        },
+        "date": "2027-01-23",
+        "venue": "Lincoln Road Lincoln Road from Alton Road to Drexel Avenue, Miami Beach, Florida, 33139",
+        "address": "",
+        "url": "https://www.soulofmiami.org/2026/12/09/light-up-lincoln-road-at-the-inaugural-miami-lantern-parade-1-23-27/",
+        "free": true,
+        "price": "",
+        "image": "https://www.soulofmiami.org/wp-content/uploads/2026/12/lantern-makers-12-350x205.jpg",
+        "description": {
+          "en": "On Saturday, January 23, 2027, experience Lincoln Road",
+          "es": "El sábado, 23 de enero de 2027, experimenta Lincoln Road",
+          "pt": "No sábado, 23 de janeiro de 2027, experimente Lincoln Road",
+          "fr": "Le samedi 23 janvier 2027, découvrez Lincoln Road"
+        },
+        "source": "Soul of Miami",
+        "category": "community"
+      },
+      {
+        "id": "tm_1796868933459_l8id",
+        "title": {
+          "en": "Luxury & Suites: Miami Dolphins v Chicago Bears",
+          "es": "Lujo & Suites: Miami Dolphins v Chicago Bears",
+          "pt": "Luxo & Suites: Miami Dolphins v Chicago Bears",
+          "fr": "Luxe & Suites: Miami Dolphins v Chicago Bears"
+        },
+        "date": "2026-12-13",
+        "venue": "Hard Rock Stadium",
+        "address": "347 Don Shula Drive, Miami, FL",
+        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fluxury-suites-miami-dolphins-v-chicago-miami-florida-12-13-2026%2Fevent%2F0D00646CE6551545&utm_medium=affiliate",
+        "free": false,
+        "price": "",
+        "image": "https://s1.ticketm.net/dam/a/d39/4b18e97c-4544-448e-8163-8c158d23bd39_1325311_RETINA_PORTRAIT_16_9.jpg",
+        "description": {
+          "en": "Flex Schedule: Please be aware that there are certain games that are subject to flexible scheduling and the date and time of those games may be changed from what is currently reflected on the schedule and what may appear on the ticket. For more detailed information about NFL flexible scheduling procedures for the 2026 NFL Season · Starts 13:00 · Hard Rock Stadium",
+          "es": "Horario Flexible: Tenga en cuenta que ciertos juegos están sujetos a programación flexible y la fecha y hora de esos juegos pueden cambiar de lo que se refleja actualmente en el calendario y lo que puede aparecer en la entrada. Para más información sobre los procedimientos de programación flexible de la NFL para la temporada 2026 de la NFL · Comienza 13:00 · Hard Rock Stadium",
+          "pt": "Horário Flexível: Tenha em atenção que certos jogos estão sujeitos a agendamento flexível e a data e hora desses jogos podem ser alteradas do que se reflete atualmente no cronograma e o que pode aparecer no ingresso. Para mais informações sobre os procedimentos de agendamento flexível da NFL para a temporada 2026 da NFL · Começa 13:00 · Hard Rock Stadium",
+          "fr": "Horaire Flexible: Veuillez noter que certains matchs sont sujets à un calendrier flexible et la date et l'heure de ces matchs peuvent être modifiées par rapport à ce qui est actuellement indiqué au calendrier et ce qui peut apparaître sur le billet. Pour plus d'informations sur les procédures de calendrier flexible de la NFL pour la saison 2026 de la NFL · Commence 13:00 · Hard Rock Stadium"
+        },
+        "source": "Ticketmaster",
+        "category": "sports",
+        "lat": 25.957928,
+        "lng": -80.238866
+      },
+      {
+        "id": "tm_1796868933459_sq0y",
+        "title": {
+          "en": "Miami Dolphins v Chicago Bears",
+          "es": "Miami Dolphins v Chicago Bears",
+          "pt": "Miami Dolphins v Chicago Bears",
+          "fr": "Miami Dolphins v Chicago Bears"
+        },
+        "date": "2026-12-13",
+        "venue": "Hard Rock Stadium",
+        "address": "347 Don Shula Drive, Miami, FL",
+        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fmiami-dolphins-v-chicago-bears-miami-florida-12-13-2026%2Fevent%2F0D00646CE5691310&utm_medium=affiliate",
+        "free": false,
+        "price": "",
+        "image": "https://s1.ticketm.net/dam/a/d39/4b18e97c-4544-448e-8163-8c158d23bd39_1325311_RETINA_PORTRAIT_16_9.jpg",
+        "description": {
+          "en": "Flex Schedule: Please be aware that there are certain games that are subject to flexible scheduling and the date and time of those games may be changed from what is currently reflected on the schedule and what may appear on the ticket. For more detailed information about NFL flexible scheduling procedures for the 2026 NFL Season please visit: https://www.nfl.com/ways-to-watch/flexible-scheduling-p",
+          "es": "Horario Flexible: Tenga en cuenta que ciertos juegos están sujetos a programación flexible y la fecha y hora de esos juegos pueden cambiar de lo que se refleja actualmente en el calendario y lo que puede aparecer en la entrada. Para más información sobre los procedimientos de programación flexible de la NFL para la temporada 2026 de la NFL, visite: https://www.nfl.com/ways-to-watch/flexible-scheduling-p",
+          "pt": "Horário Flexível: Tenha em atenção que certos jogos estão sujeitos a agendamento flexível e a data e hora desses jogos podem ser alteradas do que se reflete atualmente no cronograma e o que pode aparecer no ingresso. Para mais informações sobre os procedimentos de agendamento flexível da NFL para a temporada 2026 da NFL, visite: https://www.nfl.com/ways-to-watch/flexible-scheduling-p",
+          "fr": "Horaire Flexible: Veuillez noter que certains matchs sont sujets à un calendrier flexible et la date et l'heure de ces matchs peuvent être modifiées par rapport à ce qui est actuellement indiqué au calendrier et ce qui peut apparaître sur le billet. Pour plus d'informations sur les procédures de calendrier flexible de la NFL pour la saison 2026 de la NFL, veuillez visiter: https://www.nfl.com/ways-to-watch/flexible-scheduling-p"
+        },
+        "source": "Ticketmaster",
+        "category": "sports",
+        "lat": 25.957928,
+        "lng": -80.238866
+      },
+      {
+        "id": "tm_1796868933459_daqs",
+        "title": {
+          "en": "Kaseya Center All-Access Tour",
+          "es": "Tour de Acceso Total del Kaseya Center",
+          "pt": "Tour de Acesso Total do Kaseya Center",
+          "fr": "Visite Accès Total du Kaseya Center"
+        },
+        "date": "2026-12-13",
+        "venue": "Kaseya Center",
+        "address": "601 Biscayne Blvd, Miami, FL",
+        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.universe.com%2Fevents%2Fkaseya-center-all-access-tour-tickets-J2H8C4%3Fref%3Dticketmaster&utm_medium=affiliate",
+        "free": false,
+        "price": "",
+        "image": "https://s1.ticketm.net/dam/c/8d5/f95bdd17-1d94-4e98-9295-641e4db558d5_105621_RETINA_PORTRAIT_16_9.jpg",
+        "description": {
+          "en": "Sports · Basketball · Starts 13:00 · Kaseya Center",
+          "es": "Deportes · Baloncesto · Comienza 13:00 · Kaseya Center",
+          "pt": "Esportes · Basquete · Começa 13:00 · Kaseya Center",
+          "fr": "Sports · Basketball · Commence 13:00 · Kaseya Center"
+        },
+        "source": "Ticketmaster",
+        "category": "sports",
+        "lat": 25.781232,
+        "lng": -80.187805
+      },
+      {
+        "id": "tm_1796868933459_65dk",
+        "title": {
+          "en": "HHH 2026 Holiday Showcase",
+          "es": "Vitrina Navideña HHH 2026",
+          "pt": "Vitrine de Férias HHH 2026",
+          "fr": "Vitrine Vacances HHH 2026"
+        },
+        "date": "2026-12-13",
+        "venue": "Charles F. Dodge City Center Pembroke Pines",
+        "address": "601 City Center Blvd, Pembroke Pines, FL",
+        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fhhh-2026-holiday-showcase-pembroke-pines-florida-12-13-2026%2Fevent%2F0D006570D3BD8265&utm_medium=affiliate",
+        "free": false,
+        "price": "",
+        "image": "https://s1.ticketm.net/dam/e/620/ea3f5b31-35c4-43b8-bc73-7a177c553620_RETINA_PORTRAIT_16_9.jpg",
+        "description": {
+          "en": "Please note children over 2 years old will require a standard ticket for entry. Children 2 years and under may purchase lap seat ticket on sale day of show at the box office for $5.00 · Starts 15:00 · Charles F. Dodge City Center Pembroke Pines",
+          "es": "Tenga en cuenta que los niños mayores de 2 años requerirán una entrada estándar para la entrada. Los niños de 2 años o menos pueden comprar un boleto de asiento en regazo en el día de la función en la taquilla por $5.00 · Comienza 15:00 · Charles F. Dodge City Center Pembroke Pines",
+          "pt": "Observe que crianças maiores de 2 anos exigirão um ingresso padrão para entrada. Crianças com 2 anos ou menos podem comprar um ingresso de colo no dia do show na bilheteria por $5.00 · Começa 15:00 · Charles F. Dodge City Center Pembroke Pines",
+          "fr": "Veuillez noter que les enfants de plus de 2 ans devront avoir un billet standard pour l'entrée. Les enfants de 2 ans et moins peuvent acheter un billet pour siège sur les genoux le jour du spectacle au guichet pour 5,00$ · Commence 15:00 · Charles F. Dodge City Center Pembroke Pines"
+        },
+        "source": "Ticketmaster",
+        "lat": 26.006998,
+        "lng": -80.281135,
+        "category": "music"
+      },
+      {
+        "id": "tm_1796868933459_nywz",
+        "title": {
+          "en": "U.S. Men's National Team v Jamaica",
+          "es": "Equipo Nacional Masculino de EE.UU. v Jamaica",
+          "pt": "Seleção Masculina dos EUA v Jamaica",
+          "fr": "Équipe Masculine des États-Unis v Jamaïque"
+        },
+        "date": "2026-12-13",
+        "venue": "Inter Miami CF Stadium",
+        "address": "5201 NW 12th Avenue, Fort Lauderdale, FL",
+        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fus-mens-national-team-v-jamaica-fort-lauderdale-florida-12-13-2026%2Fevent%2F0D00654E9DE85778&utm_medium=affiliate",
+        "free": false,
+        "price": "",
+        "image": "https://s1.ticketm.net/dam/a/19c/92a4a62c-a291-44bb-b80c-a5b898a8119c_86651_RETINA_PORTRAIT_16_9.jpg",
+        "description": {
+          "en": "Fans age 2 and older will require a ticket. There will be no re-entry. Prices are subject to change. U.S. Soccer prefers Visa. For more info visit ussoccer.com · Starts 15:30 · Inter Miami CF Stadium",
+          "es": "Los aficionados de 2 años o más requerirán una entrada. No habrá reingreso. Los precios están sujetos a cambios. U.S. Soccer prefiere Visa. Para más información visite ussoccer.com · Comienza 15:30 · Estadio Inter Miami CF",
+          "pt": "Fãs com 2 anos ou mais exigirão um ingresso. Não haverá reentrada. Os preços estão sujeitos a alterações. U.S. Soccer prefere Visa. Para mais informações, visite ussoccer.com · Começa 15:30 · Estádio Inter Miami CF",
+          "fr": "Les fans âgés de 2 ans et plus devront avoir un billet. Il n'y aura pas de réentrée. Les prix sont sujets à modification. U.S. Soccer préfère Visa. Pour plus d'informations, visitez ussoccer.com · Commence 15:30 · Stade Inter Miami CF"
+        },
+        "source": "Ticketmaster",
+        "category": "sports",
+        "lat": 26.1911447,
+        "lng": -80.159484
+      },
+      {
+        "id": "tm_1796868933459_xphr",
+        "title": {
+          "en": "RITMO DANCE STUDIO PRESENTS: THE CHRISTMAS STAR",
+          "es": "RITMO DANCE STUDIO PRESENTA: LA ESTRELLA DE NAVIDAD",
+          "pt": "RITMO DANCE STUDIO APRESENTA: A ESTRELA DE NATAL",
+          "fr": "RITMO DANCE STUDIO PRÉSENTE : L'ÉTOILE DE NOËL"
+        },
+        "date": "2026-12-13",
+        "venue": "Rose & Alfred Miniaci Performing Arts Center",
+        "address": "3100 Ray Ferrero Jr. Blvd., Ft Lauderdale, FL",
+        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fritmo-dance-studio-presents-the-christmas-ft-lauderdale-florida-12-13-2026%2Fevent%2F0D0065699CF14B39&utm_medium=affiliate",
+        "free": false,
+        "price": "",
+        "image": "https://s1.ticketm.net/dam/c/cf0/e3e32db3-adac-486f-b78d-7c8857f8bcf0_106191_RETINA_PORTRAIT_16_9.jpg",
+        "description": {
+          "en": "THIS EVENT IS AT THE ROSE AND ALFRED MINIACI PERFORMING ARTS CENTER AN AFFILIATED VENUE OF BROWARD CENTER FOR THE PERFORMING ARTS ON THE NOVA SOUTHEASTERN UNIVERSITY CAMPUS. Get ready for a magical Christmas adventure the whole family will love! Follow three brave children on an unforgettable journey to restore the light of the Christmas Star. Along the way, they will discover the power of imagina",
+          "es": "ESTE EVENTO SE LLEVA A CABO EN EL ROSE AND ALFRED MINIACI PERFORMING ARTS CENTER, UN LUGAR AFILIADO DEL BROWARD CENTER FOR THE PERFORMING ARTS EN EL CAMPUS DE NOVA SOUTHEASTERN UNIVERSITY. ¡Prepárate para una aventura navideña mágica que toda la familia amará! Sigue a tres niños valientes en un viaje inolvidable para restaurar la luz de la Estrella de Navidad. En el camino, descubrirán el poder de la imaginación",
+          "pt": "ESTE EVENTO ESTÁ NO ROSE AND ALFRED MINIACI PERFORMING ARTS CENTER, UM LOCAL AFILIADO DO BROWARD CENTER FOR THE PERFORMING ARTS NO CAMPUS DA NOVA SOUTHEASTERN UNIVERSITY. Prepare-se para uma aventura de Natal mágica que toda a família vai adorar! Siga três crianças corajosas em uma jornada inesquecível para restaurar a luz da Estrela de Natal. Ao longo do caminho, eles descobrirão o poder da imaginação",
+          "fr": "CET ÉVÉNEMENT SE DÉROULE AU ROSE AND ALFRED MINIACI PERFORMING ARTS CENTER, UN LIEU AFFILIÉ AU BROWARD CENTER FOR THE PERFORMING ARTS SUR LE CAMPUS DE NOVA SOUTHEASTERN UNIVERSITY. Préparez-vous pour une aventure de Noël magique que toute la famille adorera! Suivez trois enfants courageux dans un voyage inoubliable pour restaurer la lumière de l'Étoile de Noël. En chemin, ils découvriront le pouvoir de l'imagination"
+        },
+        "source": "Ticketmaster",
+        "category": "arts",
+        "lat": 26.0884017,
+        "lng": -80.2461624
+      },
+      {
+        "id": "tm_1796868933459_4pqd",
+        "title": {
+          "en": "Ax and the Hatchetmen",
+          "es": "Ax y los Hatchetmen",
+          "pt": "Ax e os Hatchetmen",
+          "fr": "Ax et les Hatchetmen"
+        },
+        "date": "2026-12-13",
+        "venue": "ZeyZey Miami",
+        "address": "353 NE 61st St, Miami, FL",
+        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fevent%2FZ7r9jZ1AA7f4-&utm_medium=affiliate",
+        "free": false,
+        "price": "",
+        "image": "https://s1.ticketm.net/dam/a/cfd/8e36f0d9-e75d-42e8-87c5-37a61a9d6cfd_RETINA_PORTRAIT_16_9.jpg",
+        "description": {
+          "en": "Music · Other · Starts 19:00 · ZeyZey Miami",
+          "es": "Música · Otro · Comienza a las 19:00 · ZeyZey Miami",
+          "pt": "Música · Outro · Começa às 19:00 · ZeyZey Miami",
+          "fr": "Musique · Autre · Commence à 19:00 · ZeyZey Miami"
+        },
+        "source": "Ticketmaster",
+        "category": "music",
+        "lat": 25.8172,
+        "lng": -80.188797
+      },
+      {
+        "id": "tm_1796868933459_vdzg",
+        "title": {
+          "en": "John Mulaney",
+          "es": "John Mulaney",
+          "pt": "John Mulaney",
+          "fr": "John Mulaney"
+        },
+        "date": "2026-12-13",
+        "venue": "Knight Concert Hall-Adrienne Arsht PAC",
+        "address": "1444 Biscayne Blvd, Miami, FL",
+        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fevent%2FZ7r9jZ1A7PIuf&utm_medium=affiliate",
+        "free": false,
+        "price": "",
+        "image": "https://s1.ticketm.net/dam/a/b30/ccd9ebe2-c301-4487-bbe4-5bd6be744b30_RETINA_PORTRAIT_16_9.jpg",
+        "description": {
+          "en": "Arts & Theatre · Starts 19:00 · Knight Concert Hall-Adrienne Arsht PAC",
+          "es": "Artes y Teatro · Comienza a las 19:00 · Knight Concert Hall-Adrienne Arsht PAC",
+          "pt": "Artes e Teatro · Começa às 19:00 · Knight Concert Hall-Adrienne Arsht PAC",
+          "fr": "Arts et Théâtre · Commence à 19:00 · Knight Concert Hall-Adrienne Arsht PAC"
+        },
+        "source": "Ticketmaster",
+        "category": "arts",
+        "lat": 25.784901,
+        "lng": -80.189598
+      },
+      {
+        "id": "tm_1796868933459_9nnv",
+        "title": {
+          "en": "Kenny G - The Miracles Holiday And Hits Tour",
+          "es": "Kenny G - The Miracles Holiday And Hits Tour",
+          "pt": "Kenny G - The Miracles Holiday And Hits Tour",
+          "fr": "Kenny G - The Miracles Holiday And Hits Tour"
+        },
+        "date": "2026-12-13",
+        "venue": "Au-Rene Theater at the Broward Center",
+        "address": "201 SW 5th Avenue, Ft Lauderdale, FL",
+        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fkenny-g-the-miracles-holiday-and-ft-lauderdale-florida-12-13-2026%2Fevent%2F0D006519A5295803&utm_medium=affiliate",
+        "free": false,
+        "price": "",
+        "image": "https://s1.ticketm.net/dam/a/388/120de5c3-5da8-4708-aa63-3319aa178388_RETINA_PORTRAIT_16_9.jpg",
+        "description": {
+          "en": "To become a member of the Broward Center and receive access to great seats and presales, visit BrowardCenter.org/Entourage today. Plan your visit before you go to the show for info on parking using the ParkMobile app, dining experiences including the Nicklaus Children's Health System Intermezzo Lounge and our food and drink options in the Horvitz Lobby or Amaturo Theater. Find all the information ",
+          "es": "Para convertirse en miembro del Broward Center y recibir acceso a excelentes asientos y preventas, visite BrowardCenter.org/Entourage hoy. Planifique su visita antes de ir al espectáculo para obtener información sobre estacionamiento usando la aplicación ParkMobile, experiencias gastronómicas que incluyen el Nicklaus Children's Health System Intermezzo Lounge y nuestras opciones de comida y bebida en el Horvitz Lobby o Amaturo Theater. Encuentre toda la información",
+          "pt": "Para se tornar membro do Broward Center e receber acesso a ótimos assentos e pré-vendas, visite BrowardCenter.org/Entourage hoje. Planeje sua visita antes do show para informações sobre estacionamento usando o aplicativo ParkMobile, experiências gastronômicas incluindo o Nicklaus Children's Health System Intermezzo Lounge e nossas opções de comida e bebida no Horvitz Lobby ou Amaturo Theater. Encontre todas as informações",
+          "fr": "Pour devenir membre du Broward Center et accéder à d'excellents sièges et préventes, visitez BrowardCenter.org/Entourage aujourd'hui. Planifiez votre visite avant le spectacle pour obtenir des informations sur le stationnement à l'aide de l'application ParkMobile, des expériences culinaires incluant le Nicklaus Children's Health System Intermezzo Lounge et nos options de nourriture et de boisson au Horvitz Lobby ou Amaturo Theater. Trouvez toutes les informations"
+        },
+        "source": "Ticketmaster",
+        "category": "music",
+        "lat": 26.1193,
+        "lng": -80.149426
+      },
+      {
+        "id": "cp_1796868934087_527g",
+        "title": {
+          "en": "NMB Snowfest",
+          "es": "Festival de Nieve NMB",
+          "pt": "Festival de Neve NMB",
+          "fr": "Festival de Neige NMB"
+        },
+        "date": "2026-12-12",
+        "venue": "-   North Miami Beach FL 33162",
+        "address": "",
+        "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14",
+        "free": false,
+        "price": "",
+        "image": "",
+        "description": {
+          "en": "https://www.citynmb.com/calendar.aspx?EID=8983",
+          "es": "https://www.citynmb.com/calendar.aspx?EID=8983",
+          "pt": "https://www.citynmb.com/calendar.aspx?EID=8983",
+          "fr": "https://www.citynmb.com/calendar.aspx?EID=8983"
+        },
+        "source": "North Miami Beach",
+        "category": "community"
       }
     ]
   },
@@ -4659,7 +5009,7 @@
     ]
   },
   "advisories": {
-    "fetchedAt": "2026-12-08T23:00:02.792Z",
+    "fetchedAt": "2026-12-10T02:16:42.585Z",
     "items": []
   }
 }
