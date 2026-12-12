@@ -1,58 +1,45 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-11T05:11:37.931Z",
+    "lastUpdated": "2026-12-12T05:00:48.606Z",
     "publishedBy": "daily-refresh[bot]",
     "version": "1.0.0"
   },
   "weather": {
-    "fetchedAt": "2026-12-11T05:11:37.298Z",
+    "fetchedAt": "2026-12-12T05:00:41.752Z",
     "current": {
-      "temp_f": 69,
-      "feels_f": 70,
+      "temp_f": 55,
+      "feels_f": 50,
       "description": {
         "en": "Current conditions",
         "es": "Condiciones actuales",
         "pt": "Condições atuais",
         "fr": "Conditions actuelles"
       },
-      "humidity": 81,
+      "humidity": 59,
       "wind_mph": 8,
       "rain_chance": 0,
-      "weathercode": 0
+      "weathercode": 3
     },
     "forecast": [
       {
-        "date": "2026-12-11",
-        "high_f": 69,
-        "low_f": 51,
-        "weathercode": 3,
+        "date": "2026-12-12",
+        "high_f": 75,
+        "low_f": 52,
+        "weathercode": 51,
         "rain_chance": 0,
         "description": {
-          "en": "Overcast",
-          "es": "Nublado",
-          "pt": "Encoberto",
-          "fr": "Couvert"
-        }
-      },
-      {
-        "date": "2026-12-12",
-        "high_f": 76,
-        "low_f": 50,
-        "weathercode": 3,
-        "rain_chance": 1,
-        "description": {
-          "en": "Overcast",
-          "es": "Nublado",
-          "pt": "Encoberto",
-          "fr": "Couvert"
+          "en": "Light drizzle",
+          "es": "Llovizna ligera",
+          "pt": "Chuvisco leve",
+          "fr": "Bruine légère"
         }
       },
       {
         "date": "2026-12-13",
         "high_f": 80,
-        "low_f": 76,
+        "low_f": 70,
         "weathercode": 95,
-        "rain_chance": 59,
+        "rain_chance": 39,
         "description": {
           "en": "Thunderstorm",
           "es": "Tormenta eléctrica",
@@ -62,10 +49,10 @@
       },
       {
         "date": "2026-12-14",
-        "high_f": 83,
-        "low_f": 78,
+        "high_f": 82,
+        "low_f": 77,
         "weathercode": 95,
-        "rain_chance": 57,
+        "rain_chance": 36,
         "description": {
           "en": "Thunderstorm",
           "es": "Tormenta eléctrica",
@@ -75,161 +62,174 @@
       },
       {
         "date": "2026-12-15",
-        "high_f": 80,
-        "low_f": 60,
+        "high_f": 82,
+        "low_f": 68,
         "weathercode": 95,
-        "rain_chance": 79,
+        "rain_chance": 86,
         "description": {
           "en": "Thunderstorm",
           "es": "Tormenta eléctrica",
           "pt": "Trovoada",
           "fr": "Orage"
         }
+      },
+      {
+        "date": "2026-12-16",
+        "high_f": 68,
+        "low_f": 60,
+        "weathercode": 3,
+        "rain_chance": 61,
+        "description": {
+          "en": "Overcast",
+          "es": "Nublado",
+          "pt": "Encoberto",
+          "fr": "Couvert"
+        }
       }
     ],
     "hourly": [
       {
         "hour": "00:00",
-        "temp_f": 69,
-        "weathercode": 0,
+        "temp_f": 55,
+        "weathercode": 3,
         "rain_chance": 0
       },
       {
         "hour": "01:00",
-        "temp_f": 66,
-        "weathercode": 0,
-        "rain_chance": 0
-      },
-      {
-        "hour": "02:00",
-        "temp_f": 63,
-        "weathercode": 0,
-        "rain_chance": 0
-      },
-      {
-        "hour": "03:00",
-        "temp_f": 61,
-        "weathercode": 0,
-        "rain_chance": 0
-      },
-      {
-        "hour": "04:00",
-        "temp_f": 60,
-        "weathercode": 0,
-        "rain_chance": 0
-      },
-      {
-        "hour": "05:00",
-        "temp_f": 59,
-        "weathercode": 0,
-        "rain_chance": 0
-      },
-      {
-        "hour": "06:00",
-        "temp_f": 58,
-        "weathercode": 0,
-        "rain_chance": 0
-      },
-      {
-        "hour": "07:00",
-        "temp_f": 57,
-        "weathercode": 0,
-        "rain_chance": 0
-      },
-      {
-        "hour": "08:00",
-        "temp_f": 59,
-        "weathercode": 0,
-        "rain_chance": 0
-      },
-      {
-        "hour": "09:00",
-        "temp_f": 62,
-        "weathercode": 0,
-        "rain_chance": 0
-      },
-      {
-        "hour": "10:00",
-        "temp_f": 63,
-        "weathercode": 0,
-        "rain_chance": 0
-      },
-      {
-        "hour": "11:00",
-        "temp_f": 64,
-        "weathercode": 0,
-        "rain_chance": 0
-      },
-      {
-        "hour": "12:00",
-        "temp_f": 64,
-        "weathercode": 0,
-        "rain_chance": 0
-      },
-      {
-        "hour": "13:00",
-        "temp_f": 66,
-        "weathercode": 0,
-        "rain_chance": 0
-      },
-      {
-        "hour": "14:00",
-        "temp_f": 66,
-        "weathercode": 0,
-        "rain_chance": 0
-      },
-      {
-        "hour": "15:00",
-        "temp_f": 67,
-        "weathercode": 0,
-        "rain_chance": 0
-      },
-      {
-        "hour": "16:00",
-        "temp_f": 64,
-        "weathercode": 0,
-        "rain_chance": 0
-      },
-      {
-        "hour": "17:00",
-        "temp_f": 61,
-        "weathercode": 3,
-        "rain_chance": 0
-      },
-      {
-        "hour": "18:00",
-        "temp_f": 58,
-        "weathercode": 3,
-        "rain_chance": 0
-      },
-      {
-        "hour": "19:00",
-        "temp_f": 56,
-        "weathercode": 2,
-        "rain_chance": 0
-      },
-      {
-        "hour": "20:00",
         "temp_f": 54,
         "weathercode": 3,
         "rain_chance": 0
       },
       {
-        "hour": "21:00",
+        "hour": "02:00",
         "temp_f": 53,
-        "weathercode": 0,
+        "weathercode": 3,
         "rain_chance": 0
       },
       {
-        "hour": "22:00",
+        "hour": "03:00",
         "temp_f": 53,
+        "weathercode": 3,
+        "rain_chance": 0
+      },
+      {
+        "hour": "04:00",
+        "temp_f": 53,
+        "weathercode": 3,
+        "rain_chance": 0
+      },
+      {
+        "hour": "05:00",
+        "temp_f": 52,
+        "weathercode": 3,
+        "rain_chance": 0
+      },
+      {
+        "hour": "06:00",
+        "temp_f": 52,
+        "weathercode": 3,
+        "rain_chance": 0
+      },
+      {
+        "hour": "07:00",
+        "temp_f": 54,
+        "weathercode": 3,
+        "rain_chance": 0
+      },
+      {
+        "hour": "08:00",
+        "temp_f": 59,
+        "weathercode": 1,
+        "rain_chance": 0
+      },
+      {
+        "hour": "09:00",
+        "temp_f": 68,
+        "weathercode": 1,
+        "rain_chance": 0
+      },
+      {
+        "hour": "10:00",
+        "temp_f": 72,
         "weathercode": 2,
         "rain_chance": 0
       },
       {
-        "hour": "23:00",
-        "temp_f": 52,
+        "hour": "11:00",
+        "temp_f": 74,
         "weathercode": 0,
+        "rain_chance": 0
+      },
+      {
+        "hour": "12:00",
+        "temp_f": 75,
+        "weathercode": 0,
+        "rain_chance": 0
+      },
+      {
+        "hour": "13:00",
+        "temp_f": 75,
+        "weathercode": 0,
+        "rain_chance": 0
+      },
+      {
+        "hour": "14:00",
+        "temp_f": 75,
+        "weathercode": 0,
+        "rain_chance": 0
+      },
+      {
+        "hour": "15:00",
+        "temp_f": 74,
+        "weathercode": 2,
+        "rain_chance": 0
+      },
+      {
+        "hour": "16:00",
+        "temp_f": 72,
+        "weathercode": 3,
+        "rain_chance": 0
+      },
+      {
+        "hour": "17:00",
+        "temp_f": 70,
+        "weathercode": 3,
+        "rain_chance": 0
+      },
+      {
+        "hour": "18:00",
+        "temp_f": 69,
+        "weathercode": 3,
+        "rain_chance": 0
+      },
+      {
+        "hour": "19:00",
+        "temp_f": 70,
+        "weathercode": 2,
+        "rain_chance": 0
+      },
+      {
+        "hour": "20:00",
+        "temp_f": 68,
+        "weathercode": 51,
+        "rain_chance": 0
+      },
+      {
+        "hour": "21:00",
+        "temp_f": 68,
+        "weathercode": 1,
+        "rain_chance": 0
+      },
+      {
+        "hour": "22:00",
+        "temp_f": 70,
+        "weathercode": 3,
+        "rain_chance": 0
+      },
+      {
+        "hour": "23:00",
+        "temp_f": 69,
+        "weathercode": 3,
         "rain_chance": 0
       }
     ]
@@ -3830,6 +3830,410 @@
         "category": "arts",
         "lat": 26.1193,
         "lng": -80.149426
+      },
+      {
+        "id": "rss_1797051579707_nsoh",
+        "title": {
+          "en": "Palm Beach’s biggest food and wine festival returns this weekend",
+          "es": "El mayor festival de gastronomía y vino de Palm Beach regresa este fin de semana",
+          "pt": "O maior festival de gastronomia e vinho de Palm Beach retorna neste fim de semana",
+          "fr": "Le plus grand festival de gastronomie et de vin de Palm Beach revient ce week-end"
+        },
+        "date": "2026-12-11",
+        "venue": "Miami New Times",
+        "address": "",
+        "url": "https://www.miaminewtimes.com/food-drink/palm-beachs-biggest-food-and-wine-festival-returns-this-weekend-40603602/",
+        "free": false,
+        "price": "",
+        "image": "https://www.miaminewtimes.com/wp-content/uploads/sites/4/2026/12/PBFWF_Par-Tee-at-The-Park-1_Tracy-Benson-Photography.jpg",
+        "description": {
+          "en": "The Palm Beach Food & Wine Festival returns this weekend with celebrity chefs, waterfront tastings, and brunches through Dec. 13.",
+          "es": "El Festival de Gastronomía y Vino de Palm Beach regresa este fin de semana con chefs famosos, degustaciones frente al agua y brunches hasta el 13 de diciembre.",
+          "pt": "O Festival de Gastronomia e Vinho de Palm Beach retorna neste fim de semana com chefs famosos, degustações à beira-mar e brunches até 13 de dezembro.",
+          "fr": "Le Festival de Gastronomie et de Vin de Palm Beach revient ce week-end avec des chefs célèbres, des dégustations en bord de mer et des brunchs jusqu'au 13 décembre."
+        },
+        "source": "Miami New Times",
+        "category": "food-drink"
+      },
+      {
+        "id": "rss_1797051579707_lo7a",
+        "title": {
+          "en": "Entertainment & photo ops galore at Christmas Near the Beach in Hollywood & it's free",
+          "es": "Entretenimiento y sesiones de fotos en Navidad cerca de la playa en Hollywood y ¡es gratis!",
+          "pt": "Entretenimento e sessões de fotos em Natal perto da praia em Hollywood e é grátis!",
+          "fr": "Divertissement et séances photo à Noël près de la plage à Hollywood et c'est gratuit!"
+        },
+        "date": "2026-12-11",
+        "venue": "Miami on the Cheap",
+        "address": "",
+        "url": "https://miamionthecheap.com/entertainment-galore-at-christmas-near-the-beach-in-hollywood-its-free/",
+        "free": false,
+        "price": "",
+        "image": "https://miamionthecheap.com/lotc-cms/wp-content/uploads/2023/11/Pixabay-holiday-728x360.png",
+        "description": {
+          "en": "South Florida on the Cheap Photo ops, including posing with Santa at his beach house in Hollywood, are included in a lively holiday festival at ArtsPark. The event includes Santa artisan vendors, food vendors, and... Copyright South Florida on the Cheap. The post Entertainment & photo ops galore at Christmas Near the Beach in Hollywood & it's free appeared first on South Florida on the Cheap.",
+          "es": "Sesiones de fotos, incluyendo posar con Santa en su casa de playa en Hollywood, están incluidas en un animado festival navideño en ArtsPark. El evento incluye vendedores artesanales de Santa, vendedores de comida y más.",
+          "pt": "Sessões de fotos, incluindo posar com o Papai Noel em sua casa de praia em Hollywood, estão incluídas em um animado festival de Natal no ArtsPark. O evento inclui vendedores de artesanato de Santa, vendedores de alimentos e muito mais.",
+          "fr": "Des séances photo, y compris la pose avec le Père Noël à sa maison de plage à Hollywood, sont incluses dans un festival des fêtes animé à ArtsPark. L'événement comprend des vendeurs d'artisanat du Père Noël, des vendeurs de nourriture et plus encore."
+        },
+        "source": "Miami on the Cheap",
+        "category": "community"
+      },
+      {
+        "id": "rss_1797051579707_8bhc",
+        "title": {
+          "en": "Drive-through holiday lights display with free entry The Oasis in Pembroke Pines & walk-up events with rides & festivities",
+          "es": "Exhibición de luces navideñas con entrada gratuita The Oasis en Pembroke Pines y eventos para caminar con paseos y festividades",
+          "pt": "Exibição de luzes de Natal com entrada gratuita The Oasis em Pembroke Pines e eventos a pé com passeios e festividades",
+          "fr": "Exposition de lumières de Noël avec entrée gratuite The Oasis à Pembroke Pines et événements à pied avec manèges et festivités"
+        },
+        "date": "2026-12-11",
+        "venue": "Miami on the Cheap",
+        "address": "",
+        "url": "https://miamionthecheap.com/walk-thru-drive-thru-holiday-display-in-pembroke-pines/",
+        "free": false,
+        "price": "",
+        "image": "https://miamionthecheap.com/lotc-cms/wp-content/uploads/2021/11/oasis-church-lights-oc-728x728.jpg",
+        "description": {
+          "en": "South Florida on the Cheap Holiday lights and decorations glisten at an enticing display in Pembroke Pines. Drive through the display December 1-17; after that, it's a walk in holiday attraction with modestly priced rides,... Copyright South Florida on the Cheap. The post Drive-through holiday lights display with free entry The Oasis in Pembroke Pines & walk-up events with rides & festivities appe",
+          "es": "Las luces y decoraciones navideñas brillan en una atractiva exhibición en Pembroke Pines. Conduzca a través de la exhibición del 1 al 17 de diciembre; después, es una atracción navideña a pie con paseos con precios moderados y más.",
+          "pt": "Luzes e decorações de Natal brilham em uma exibição atraente em Pembroke Pines. Dirija pela exibição de 1º a 17 de dezembro; depois, é uma atração de Natal a pé com passeios com preços moderados e muito mais.",
+          "fr": "Les lumières et décorations de Noël scintillent dans une exposition attrayante à Pembroke Pines. Conduisez à travers l'exposition du 1er au 17 décembre; après cela, c'est une attraction de Noël à pied avec des manèges à prix modérés et plus."
+        },
+        "source": "Miami on the Cheap",
+        "category": "community"
+      },
+      {
+        "id": "rss_1797051579707_bejs",
+        "title": {
+          "en": "Free Tuba Christmas singalongs, Jupiter, Boca Raton and Plantation, Dec. 12, 13 & 19",
+          "es": "Singalongs gratis de Tuba Christmas en Jupiter, Boca Ratón y Plantation, 12, 13 y 19 de diciembre",
+          "pt": "Singalongs grátis de Tuba Christmas em Jupiter, Boca Raton e Plantation, 12, 13 e 19 de dezembro",
+          "fr": "Singalongs gratuits de Tuba Christmas à Jupiter, Boca Raton et Plantation, 12, 13 et 19 décembre"
+        },
+        "date": "2026-12-11",
+        "venue": "Miami on the Cheap",
+        "address": "",
+        "url": "https://miamionthecheap.com/free-tuba-christmas-singalong/",
+        "free": false,
+        "price": "",
+        "image": "https://miamionthecheap.com/lotc-cms/wp-content/uploads/2026/11/tubas-728x528.jpg",
+        "description": {
+          "en": "South Florida on the Cheap You won't want to miss this holiday tradition known as TubaChristmas, where local musicians volunteer to perform. TubaChristmas is a national event. You can learn more by visiting the Harvey... Copyright South Florida on the Cheap. The post Free Tuba Christmas singalongs, Jupiter, Boca Raton and Plantation, Dec. 12, 13 & 19 appeared first on South Florida on the Cheap.",
+          "es": "No querrás perderte esta tradición navideña conocida como TubaChristmas, donde músicos locales voluntarios actúan. TubaChristmas es un evento nacional.",
+          "pt": "Você não vai querer perder essa tradição de Natal conhecida como TubaChristmas, onde músicos locais voluntários se apresentam. TubaChristmas é um evento nacional.",
+          "fr": "Vous ne voudrez pas manquer cette tradition des fêtes connue sous le nom de TubaChristmas, où les musiciens locaux bénévoles se produisent. TubaChristmas est un événement national."
+        },
+        "source": "Miami on the Cheap",
+        "category": "music"
+      },
+      {
+        "id": "rss_1797051579707_upcz",
+        "title": {
+          "en": "Island City Stage presents Grey Gardens (The Musical) 1/14/27 – 2/14/27",
+          "es": "Island City Stage presenta Grey Gardens (El Musical) 14/1/27 – 14/2/27",
+          "pt": "Island City Stage apresenta Grey Gardens (O Musical) 14/1/27 – 14/2/27",
+          "fr": "Island City Stage présente Grey Gardens (La Comédie Musicale) 14/1/27 – 14/2/27"
+        },
+        "date": "2027-01-14",
+        "venue": "Island City Stage",
+        "address": "2304 N. Dixie Highway, Wilton Manors, Florida, 33305",
+        "url": "https://www.soulofmiami.org/2026/12/11/island-city-stage-presents-grey-gardens-the-musical-1-14-27-2-14-27/",
+        "free": false,
+        "price": "$50",
+        "image": "https://www.soulofmiami.org/wp-content/uploads/2026/12/ICS-S15-GreyGardens-1500x1500_DigitalTile-V2-350x350.jpeg",
+        "description": {
+          "en": "– $62 Continuing its 15th anniversary season of captivating, eclectic, imaginative and extraordinary",
+          "es": "– $62 Continuando con su temporada del 15º aniversario de cautivador, ecléctico, imaginativo y extraordinario teatro.",
+          "pt": "– $62 Continuando sua temporada do 15º aniversário de teatro cativante, eclético, imaginativo e extraordinário.",
+          "fr": "– $62 Poursuivant sa saison du 15e anniversaire de théâtre captivant, éclectique, imaginatif et extraordinaire."
+        },
+        "source": "Soul of Miami",
+        "lat": 26.1566616,
+        "lng": -80.1319329,
+        "category": "community"
+      },
+      {
+        "id": "rss_1797051579707_1vf0",
+        "title": {
+          "en": "The Art of Dessert at Le Jardinier 12/12/26",
+          "es": "El Arte del Postre en Le Jardinier 12/12/26",
+          "pt": "A Arte da Sobremesa no Le Jardinier 12/12/26",
+          "fr": "L'Art du Dessert au Le Jardinier 12/12/26"
+        },
+        "date": "2026-12-12",
+        "venue": "Le Jardinier",
+        "address": "151 NE 41st St, Suite 135, Miami, Florida, 33137",
+        "url": "https://www.soulofmiami.org/2026/12/11/the-art-of-dessert-at-le-jardinier-12-12-26-2/",
+        "free": false,
+        "price": "$95",
+        "image": "https://www.soulofmiami.org/wp-content/uploads/2026/12/Le-Jardinier-Miami-interior-350x233.jpg",
+        "description": {
+          "en": "Le Jardinier, the MICHELIN starred French restaurant in Miami’s Design District, invites guests to",
+          "es": "Le Jardinier, el restaurante francés con estrella MICHELIN en el Design District de Miami, invita a los huéspedes a",
+          "pt": "Le Jardinier, o restaurante francês com estrela MICHELIN no Design District de Miami, convida os hóspedes a",
+          "fr": "Le Jardinier, le restaurant français étoilé MICHELIN du Design District de Miami, invite les clients à"
+        },
+        "source": "Soul of Miami",
+        "category": "community"
+      },
+      {
+        "id": "rss_1797051579707_5yeh",
+        "title": {
+          "en": "Wynwood Music Series with Carlos Escanilla of Tremora 12/17/26",
+          "es": "Serie de Música Wynwood con Carlos Escanilla de Tremora 12/17/26",
+          "pt": "Série de Música Wynwood com Carlos Escanilla de Tremora 12/17/26",
+          "fr": "Série de Musique Wynwood avec Carlos Escanilla de Tremora 12/17/26"
+        },
+        "date": "2026-12-17",
+        "venue": "Soul of Miami",
+        "address": "",
+        "url": "https://www.soulofmiami.org/2026/12/11/wynwood-music-series-with-carlos-escanilla-of-tremora-12-17-26/",
+        "free": true,
+        "price": "",
+        "image": "https://www.soulofmiami.org/wp-content/uploads/2026/12/Carlos-Escanilla-Tremora-1100-350x234.jpg",
+        "description": {
+          "en": "The Wynwood Music Series, the free third-Thursday concert program presented by the Wynwood Business",
+          "es": "La Serie de Música Wynwood, el programa de conciertos gratuito del tercer jueves presentado por Wynwood Business",
+          "pt": "A Série de Música Wynwood, o programa de concertos gratuito da terceira quinta-feira apresentado pelo Wynwood Business",
+          "fr": "La Série de Musique Wynwood, le programme de concerts gratuit du troisième jeudi présenté par Wynwood Business"
+        },
+        "source": "Soul of Miami",
+        "category": "music"
+      },
+      {
+        "id": "rss_1797051579707_lq1m",
+        "title": {
+          "en": "Really, Tomás?/ La Cabeza de Tomás 12/12/26",
+          "es": "¿De verdad, Tomás?/ La Cabeza de Tomás 12/12/26",
+          "pt": "De Verdade, Tomás?/ A Cabeça de Tomás 12/12/26",
+          "fr": "Vraiment, Tomás?/ La Tête de Tomás 12/12/26"
+        },
+        "date": "2026-12-12",
+        "venue": "Colony Theatre",
+        "address": "1040 Lincoln Road, Miami Beach, Florida, 33139",
+        "url": "https://www.soulofmiami.org/2026/12/11/really-tomas-la-cabeza-de-tomas-12-12-26/",
+        "free": false,
+        "price": "$35",
+        "image": "https://www.soulofmiami.org/wp-content/uploads/2026/12/LA-CABEZA-DE-TOMaS-horizontal-WEB-1-350x197.jpg",
+        "description": {
+          "en": "Really, Tomás?/ La Cabeza de Tomás is an original bilingual play that celebrates imagination and creativity through",
+          "es": "¿De verdad, Tomás?/ La Cabeza de Tomás es una obra de teatro bilingüe original que celebra la imaginación y la creatividad a través de",
+          "pt": "De Verdade, Tomás?/ A Cabeça de Tomás é uma peça de teatro bilingue original que celebra a imaginação e a criatividade através de",
+          "fr": "Vraiment, Tomás?/ La Tête de Tomás est une pièce de théâtre bilingue originale qui célèbre l'imagination et la créativité par"
+        },
+        "source": "Soul of Miami",
+        "lat": 25.7902379,
+        "lng": -80.1397822,
+        "category": "community"
+      },
+      {
+        "id": "tm_1797051580297_xukg",
+        "title": {
+          "en": "PRECIOUS PACE: THE NUTCRACKER",
+          "es": "PRECIOUS PACE: EL CASCANUECES",
+          "pt": "PRECIOUS PACE: O QUEBRA-NOZES",
+          "fr": "PRECIOUS PACE: LE CASSE-NOISETTE"
+        },
+        "date": "2026-12-15",
+        "venue": "Rose & Alfred Miniaci Performing Arts Center",
+        "address": "3100 Ray Ferrero Jr. Blvd., Ft Lauderdale, FL",
+        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fprecious-pace-the-nutcracker-ft-lauderdale-florida-12-15-2026%2Fevent%2F0D00654FA6666571&utm_medium=affiliate",
+        "free": false,
+        "price": "",
+        "image": "https://s1.ticketm.net/dam/e/a25/dbe7a9d9-2d2c-49d6-8486-8ed55c8afa25_RETINA_PORTRAIT_16_9.jpg",
+        "description": {
+          "en": "Parking is available in the NSU Alvin Sherman Library parking garage for $1.00 per hour via PayByPhone.com App or kiosk located at the 1st floor elevators. Before you go to the show, visit MiniaciPAC.com/visit for more info on directions to the NSU campus, parking and FAQ. Use 3051 Ray Ferrero Jr Blvd, Davie, FL 33314 in your map or GPS app. · Starts 19:00 · Rose & Alfred Miniaci Performing Arts C",
+          "es": "El estacionamiento está disponible en el garaje de estacionamiento de la Biblioteca Alvin Sherman de NSU por $1.00 por hora a través de la aplicación PayByPhone.com o quiosco ubicado en los ascensores del piso 1. Antes de ir al espectáculo, visite MiniaciPAC.com/visit para más información sobre direcciones al campus de NSU, estacionamiento y preguntas frecuentes. Utilice 3051 Ray Ferrero Jr Blvd, Davie, FL 33314 en su mapa o aplicación GPS. · Comienza 19:00 · Rose & Alfred Miniaci Performing Arts C",
+          "pt": "Estacionamento disponível no garagem de estacionamento da Biblioteca Alvin Sherman da NSU por $1,00 por hora através do App PayByPhone.com ou quiosque localizado nos elevadores do 1º andar. Antes de ir ao show, visite MiniaciPAC.com/visit para mais informações sobre direções para o campus da NSU, estacionamento e perguntas frequentes. Use 3051 Ray Ferrero Jr Blvd, Davie, FL 33314 no seu mapa ou aplicativo GPS. · Começa 19:00 · Rose & Alfred Miniaci Performing Arts C",
+          "fr": "Le stationnement est disponible au garage de stationnement de la Bibliothèque Alvin Sherman de la NSU pour 1,00 $ par heure via l'application PayByPhone.com ou le kiosque situé aux ascenseurs du 1er étage. Avant d'aller au spectacle, visitez MiniaciPAC.com/visit pour plus d'informations sur les directions du campus NSU, le stationnement et les FAQ. Utilisez 3051 Ray Ferrero Jr Blvd, Davie, FL 33314 sur votre carte ou application GPS. · Commence 19:00 · Rose & Alfred Miniaci Performing Arts C"
+        },
+        "source": "Ticketmaster",
+        "category": "arts",
+        "lat": 26.0884017,
+        "lng": -80.2461624
+      },
+      {
+        "id": "tm_1797051580297_tuna",
+        "title": {
+          "en": "World Team Tennis: New York Empire at Florida Flamingos",
+          "es": "Tenis de Equipo Mundial: Imperio de Nueva York contra Flamencos de Florida",
+          "pt": "Tênis em Equipe Mundial: Império de Nova York contra Flamingos da Flórida",
+          "fr": "Tennis en Équipe Mondiale: Empire de New York contre Flamants de Floride"
+        },
+        "date": "2026-12-15",
+        "venue": "Amerant Bank Arena",
+        "address": "1 Panther Parkway, Sunrise, FL",
+        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fevent%2FZ7r9jZ1AAvJba&utm_medium=affiliate",
+        "free": false,
+        "price": "",
+        "image": "https://s1.ticketm.net/dam/c/093/c74cfd95-af21-4e64-9f85-47677b951093_105651_RETINA_PORTRAIT_16_9.jpg",
+        "description": {
+          "en": "Sports · Miscellaneous · Starts 19:00 · Amerant Bank Arena",
+          "es": "Deportes · Misceláneos · Comienza 19:00 · Amerant Bank Arena",
+          "pt": "Esportes · Miscellaneous · Começa 19:00 · Amerant Bank Arena",
+          "fr": "Sports · Divers · Commence 19:00 · Amerant Bank Arena"
+        },
+        "source": "Ticketmaster",
+        "category": "sports",
+        "lat": 26.238701,
+        "lng": -80.370499
+      },
+      {
+        "id": "tm_1797051580297_7q4q",
+        "title": {
+          "en": "Death Becomes Her (Touring)",
+          "es": "Death Becomes Her (Gira)",
+          "pt": "Death Becomes Her (Turnê)",
+          "fr": "Death Becomes Her (Tournée)"
+        },
+        "date": "2026-12-15",
+        "venue": "Au-Rene Theater at the Broward Center",
+        "address": "201 SW 5th Avenue, Ft Lauderdale, FL",
+        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fdeath-becomes-her-touring-ft-lauderdale-florida-12-15-2026%2Fevent%2F0D00651BD7A2AD85&utm_medium=affiliate",
+        "free": false,
+        "price": "",
+        "image": "https://s1.ticketm.net/dam/a/247/0d5e0eb9-b130-418a-878f-53bf08b55247_RETINA_PORTRAIT_16_9.jpg",
+        "description": {
+          "en": "Some people will do anything to look eternally fabulous. But famous actress Madeline Ashton and her best frenemy Helen Sharp are about to go too far... thanks to a mysterious woman named Viola Van Horn and a secret potion that's to die for. DEATH BECOMES HER is the Tony Award® -winning drop-dead hilarious new musical comedy based on the classic 1992 film with direction and choreography by Tony win",
+          "es": "Algunos harán cualquier cosa para verse eternamente fabulosos. Pero la famosa actriz Madeline Ashton y su mejor enemiga Helen Sharp están a punto de llegar demasiado lejos... gracias a una mujer misteriosa llamada Viola Van Horn y una poción secreta que muere por. DEATH BECOMES HER es el musical de comedia ganador del Premio Tony® hilarante y mortal basado en la película clásica de 1992 con dirección y coreografía de Tony win",
+          "pt": "Algumas pessoas farão qualquer coisa para parecer eternamente fabulosas. Mas a famosa atriz Madeline Ashton e sua maior rival Helen Sharp estão prestes a ir longe demais... graças a uma mulher misteriosa chamada Viola Van Horn e uma poção secreta que morreria por. DEATH BECOMES HER é o musical de comédia vencedor do Tony Award® hilariante e de tirar o fôlego baseado no clássico filme de 1992 com direção e coreografia de Tony win",
+          "fr": "Certaines personnes feront n'importe quoi pour rester éternellement fabuleuses. Mais la célèbre actrice Madeline Ashton et sa meilleure ennemie Helen Sharp sont sur le point d'aller trop loin... grâce à une femme mystérieuse nommée Viola Van Horn et une potion secrète à mourir pour. DEATH BECOMES HER est la comédie musicale hilarante et mortelle gagnante du Tony Award® basée sur le film classique de 1992 avec la direction et la chorégraphie de Tony win"
+        },
+        "source": "Ticketmaster",
+        "category": "arts",
+        "lat": 26.1193,
+        "lng": -80.149426
+      },
+      {
+        "id": "tm_1797051580297_p8hu",
+        "title": {
+          "en": "Arts Ballet Theatre - The Nutcracker: Smart Stage Matinee Series",
+          "es": "Arts Ballet Theatre - El Cascanueces: Serie de Funciones Matinales Smart Stage",
+          "pt": "Arts Ballet Theatre - O Quebra-nozes: Série de Matinês Smart Stage",
+          "fr": "Arts Ballet Theatre - Le Casse-Noisette: Série de Matinées Smart Stage"
+        },
+        "date": "2026-12-16",
+        "venue": "Wells Hall at The Parker",
+        "address": "707 NE 8th Street, Ft Lauderdale, FL",
+        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Farts-ballet-theatre-the-nutcracker-smart-ft-lauderdale-florida-12-16-2026%2Fevent%2F0D006489E67EF651&utm_medium=affiliate",
+        "free": false,
+        "price": "",
+        "image": "https://s1.ticketm.net/dam/a/8c7/48c28ba3-a025-41c0-8d05-5b745e88d8c7_RETINA_PORTRAIT_16_9.jpg",
+        "description": {
+          "en": "The Nutcracker begins on Christmas Eve. Clara, a young girl, eagerly awaits the arrival of her family's Christmas party. Among the gifts is a beautiful nutcracker in the shape of a soldier. During the party, Clara's mischievous brother, Fritz, accidentally breaks the nutcracker. As the clock strikes midnight, strange things begin to happen. Clara finds herself magically transported to a fantastica",
+          "es": "El Cascanueces comienza la Noche de Navidad. Clara, una niña joven, espera ansiosamente la llegada de la fiesta navideña de su familia. Entre los regalos hay un hermoso cascanueces en forma de soldado. Durante la fiesta, el travieso hermano de Clara, Fritz, accidentalmente rompe el cascanueces. Cuando el reloj marca la medianoche, cosas extrañas comienzan a suceder. Clara se encuentra mágicamente transportada a un fantastica",
+          "pt": "O Quebra-nozes começa na Noite de Natal. Clara, uma menina jovem, aguarda ansiosamente a chegada da festa de Natal de sua família. Entre os presentes há um lindo quebra-nozes em forma de soldado. Durante a festa, o irmão travesso de Clara, Fritz, acidentalmente quebra o quebra-nozes. Quando o relógio marca meia-noite, coisas estranhas começam a acontecer. Clara se vê magicamente transportada para um fantastica",
+          "fr": "Le Casse-Noisette commence la Veille de Noël. Clara, une jeune fille, attend avec impatience l'arrivée de la fête de Noël de sa famille. Parmi les cadeaux se trouve un beau casse-noisette en forme de soldat. Pendant la fête, le frère espiègle de Clara, Fritz, casse accidentellement le casse-noisette. Quand l'horloge sonne minuit, des choses étranges commencent à se produire. Clara se retrouve magiquement transportée vers un fantastica"
+        },
+        "source": "Ticketmaster",
+        "category": "arts",
+        "lat": 26.134246,
+        "lng": -80.136172
+      },
+      {
+        "id": "tm_1797051580297_jm9i",
+        "title": {
+          "en": "Somerset Dance Program presents Under the Winter Lights",
+          "es": "Somerset Dance Program presenta Bajo las Luces de Invierno",
+          "pt": "Somerset Dance Program apresenta Sob as Luzes do Inverno",
+          "fr": "Somerset Dance Program présente Sous les Lumières d'Hiver"
+        },
+        "date": "2026-12-16",
+        "venue": "Charles F. Dodge City Center Pembroke Pines",
+        "address": "601 City Center Blvd, Pembroke Pines, FL",
+        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fsomerset-dance-program-presents-under-the-pembroke-pines-florida-12-16-2026%2Fevent%2F0D006582AB46843A&utm_medium=affiliate",
+        "free": false,
+        "price": "",
+        "image": "https://s1.ticketm.net/dam/e/623/dee822df-4d0b-427f-aed8-73f9a532c623_RETINA_PORTRAIT_16_9.jpg",
+        "description": {
+          "en": "Lap seat tickets for 2 year olds and under will be available on the day of the show at the box office for $5.00. All guests over the age of 2 years old will need a ticket for entry. · Starts 19:00 · Charles F. Dodge City Center Pembroke Pines",
+          "es": "Las entradas de asiento de regazo para niños de 2 años o menos estarán disponibles el día de la función en la taquilla por $5.00. Todos los huéspedes mayores de 2 años necesitarán una entrada para acceder. · Comienza 19:00 · Charles F. Dodge City Center Pembroke Pines",
+          "pt": "Ingressos de assento no colo para crianças de 2 anos ou menos estarão disponíveis no dia do show na bilheteria por $5.00. Todos os convidados maiores de 2 anos precisarão de um ingresso para entrada. · Começa 19:00 · Charles F. Dodge City Center Pembroke Pines",
+          "fr": "Les billets d'accueil pour les enfants de 2 ans et moins seront disponibles le jour du spectacle à la billetterie pour 5,00 $. Tous les invités de plus de 2 ans auront besoin d'un billet pour l'entrée. · Commence 19:00 · Charles F. Dodge City Center Pembroke Pines"
+        },
+        "source": "Ticketmaster",
+        "lat": 26.006998,
+        "lng": -80.281135,
+        "category": "music"
+      },
+      {
+        "id": "tm_1797051580297_9qq5",
+        "title": {
+          "en": "Miami Hurricanes Men's Basketball vs. Alcorn State Braves",
+          "es": "Baloncesto Masculino de Miami Hurricanes vs. Alcorn State Braves",
+          "pt": "Basquete Masculino do Miami Hurricanes vs. Alcorn State Braves",
+          "fr": "Basket-ball Hommes Miami Hurricanes vs. Alcorn State Braves"
+        },
+        "date": "2026-12-16",
+        "venue": "Watsco Center at the University of Miami",
+        "address": "1245 Dauer Dr, Coral Gables, FL",
+        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fmiami-hurricanes-mens-basketball-vs-alcorn-coral-gables-florida-12-16-2026%2Fevent%2F0D0065478FBB4A1B&utm_medium=affiliate",
+        "free": false,
+        "price": "",
+        "image": "https://s1.ticketm.net/dam/a/f63/7413cf43-4e17-412d-b3d2-e88a96294f63_RETINA_PORTRAIT_16_9.jpg",
+        "description": {
+          "en": "Sports · Basketball · Starts 19:00 · Watsco Center at the University of Miami",
+          "es": "Deportes · Baloncesto · Comienza 19:00 · Watsco Center en la Universidad de Miami",
+          "pt": "Esportes · Basquete · Começa 19:00 · Watsco Center na Universidade de Miami",
+          "fr": "Sports · Basket-ball · Commence 19:00 · Watsco Center à l'Université de Miami"
+        },
+        "source": "Ticketmaster",
+        "category": "sports",
+        "lat": 25.7150805,
+        "lng": -80.2791777
+      },
+      {
+        "id": "tm_1797051580297_vuls",
+        "title": {
+          "en": "Jodeci - 35th Anniversary Tour of Forever My Lady",
+          "es": "Jodeci - Gira del 35 Aniversario de Forever My Lady",
+          "pt": "Jodeci - Turnê do 35º Aniversário de Forever My Lady",
+          "fr": "Jodeci - Tournée du 35e Anniversaire de Forever My Lady"
+        },
+        "date": "2026-12-16",
+        "venue": "The Fillmore Miami Beach at Jackie Gleason Theater",
+        "address": "1700 Washington Ave, Miami Beach, FL",
+        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fjodeci-35th-anniversary-tour-of-forever-miami-beach-florida-12-16-2026%2Fevent%2F0D0064F5FAACB717&utm_medium=affiliate",
+        "free": false,
+        "price": "",
+        "image": "https://s1.ticketm.net/dam/a/dfd/faf0a819-b9b6-4a33-9418-abcc01c47dfd_1610151_RETINA_PORTRAIT_16_9.jpg",
+        "description": {
+          "en": "Music · R&B · Starts 20:00 · The Fillmore Miami Beach at Jackie Gleason Theater",
+          "es": "Música · R&B · Comienza 20:00 · The Fillmore Miami Beach en Jackie Gleason Theater",
+          "pt": "Música · R&B · Começa 20:00 · The Fillmore Miami Beach no Jackie Gleason Theater",
+          "fr": "Musique · R&B · Commence 20:00 · The Fillmore Miami Beach au Jackie Gleason Theater"
+        },
+        "source": "Ticketmaster",
+        "category": "music",
+        "lat": 25.792917,
+        "lng": -80.13314
+      },
+      {
+        "id": "tm_1797051580297_toyh",
+        "title": {
+          "en": "🎶🎄 OLD SCHOOL 4 LIFE PRESENTS: OLD SCHOOL VINYL – HOLIDAY EDITION! 🎄🎶",
+          "es": "🎶🎄 OLD SCHOOL 4 LIFE PRESENTA: OLD SCHOOL VINYL – ¡EDICIÓN NAVIDEÑA! 🎄🎶",
+          "pt": "🎶🎄 OLD SCHOOL 4 LIFE APRESENTA: OLD SCHOOL VINYL – EDIÇÃO FESTIVA! 🎄🎶",
+          "fr": "🎶🎄 OLD SCHOOL 4 LIFE PRÉSENTE: OLD SCHOOL VINYL – ÉDITION VACANCES! 🎄🎶"
+        },
+        "date": "2026-12-17",
+        "venue": "Revolution Live",
+        "address": "100 SW 3rd Ave, Ft Lauderdale, FL",
+        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.universe.com%2Fevents%2Fold-school-4-life-presents-old-school-vinyl-holiday-edition-tickets-F7NQ2W%3Fref%3Dticketmaster&utm_medium=affiliate",
+        "free": false,
+        "price": "",
+        "image": "https://s1.ticketm.net/dam/c/f51/ee785ed6-f806-4195-98f4-69f67e09df51_106201_RETINA_PORTRAIT_16_9.jpg",
+        "description": {
+          "en": "Starts 19:00 · Revolution Live",
+          "es": "Comienza a las 19:00 · Revolution Live",
+          "pt": "Começa às 19:00 · Revolution Live",
+          "fr": "Commence à 19h00 · Revolution Live"
+        },
+        "source": "Ticketmaster",
+        "lat": 26.121094,
+        "lng": -80.146162,
+        "category": "music"
       }
     ]
   },
@@ -4733,7 +5137,29 @@
     ]
   },
   "advisories": {
-    "fetchedAt": "2026-12-11T05:11:37.298Z",
-    "items": []
+    "fetchedAt": "2026-12-12T05:00:41.752Z",
+    "items": [
+      {
+        "id": "nws_urn-oid-2.49.0.1.840.0.3ef4c177433aa8ec6be6e71139cc86f131e8ff20.001.1",
+        "type": "weather",
+        "severity": "moderate",
+        "title": {
+          "en": "Rip Current Statement",
+          "es": "Aviso de Corrientes de Resaca",
+          "pt": "Aviso de Correntes de Retorno",
+          "fr": "Avis de Courants de Baïn"
+        },
+        "detail": {
+          "en": "* WHAT...Dangerous rip currents expected.\n\n* WHERE...Coastal Palm Beach County, Coastal Broward County and\nCoastal Miami Dade County.\n\n* WHEN...From Saturday morning through Sunday evening.\n\n* IMPACTS...Rip currents can sweep even the best swimmers away\nfrom shore into deeper water.",
+          "es": "* QUÉ...Se esperan corrientes de resaca peligrosas.\n\n* DÓNDE...Costas del Condado de Palm Beach, Costas del Condado de Broward y Costas del Condado de Miami Dade.\n\n* CUÁNDO...Desde la mañana del sábado hasta la noche del domingo.\n\n* IMPACTOS...Las corrientes de resaca pueden arrastrar incluso a los mejores nadadores lejos de la orilla hacia aguas más profundas.",
+          "pt": "* O QUÊ...Esperadas correntes de retorno perigosas.\n\n* ONDE...Costa do Condado de Palm Beach, Costa do Condado de Broward e Costa do Condado de Miami Dade.\n\n* QUANDO...Desde a manhã de sábado até a noite de domingo.\n\n* IMPACTOS...Correntes de retorno podem arrastar até mesmo os melhores nadadores para longe da costa em águas mais profundas.",
+          "fr": "* QUOI...Courants de retour dangereux attendus.\n\n* OÙ...Côtes du comté de Palm Beach, côtes du comté de Broward et côtes du comté de Miami Dade.\n\n* QUAND...De samedi matin à dimanche soir.\n\n* IMPACTS...Les courants de retour peuvent entraîner même les meilleurs nageurs loin du rivage vers des eaux plus profondes."
+        },
+        "source": "National Weather Service",
+        "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.3ef4c177433aa8ec6be6e71139cc86f131e8ff20.001.1",
+        "effectiveAt": "2026-12-11T16:47:00-05:00",
+        "expiresAt": "2026-12-13T05:00:41.752Z"
+      }
+    ]
   }
 }
