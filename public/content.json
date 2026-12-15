@@ -1,71 +1,58 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-14T03:09:16.503Z",
+    "lastUpdated": "2026-12-15T09:23:46.994Z",
     "publishedBy": "daily-refresh[bot]",
     "version": "1.0.0"
   },
   "weather": {
-    "fetchedAt": "2026-12-14T03:09:12.625Z",
+    "fetchedAt": "2026-12-15T09:23:44.925Z",
     "current": {
-      "temp_f": 77,
-      "feels_f": 80,
+      "temp_f": 76,
+      "feels_f": 81,
       "description": {
         "en": "Current conditions",
         "es": "Condiciones actuales",
         "pt": "Condições atuais",
         "fr": "Conditions actuelles"
       },
-      "humidity": 86,
-      "wind_mph": 15,
-      "rain_chance": 19,
+      "humidity": 93,
+      "wind_mph": 13,
+      "rain_chance": 70,
       "weathercode": 3
     },
     "forecast": [
       {
-        "date": "2026-12-13",
-        "high_f": 79,
-        "low_f": 71,
-        "weathercode": 3,
-        "rain_chance": 19,
-        "description": {
-          "en": "Overcast",
-          "es": "Nublado",
-          "pt": "Encoberto",
-          "fr": "Couvert"
-        }
-      },
-      {
-        "date": "2026-12-14",
-        "high_f": 80,
-        "low_f": 76,
-        "weathercode": 51,
-        "rain_chance": 36,
-        "description": {
-          "en": "Light drizzle",
-          "es": "Llovizna ligera",
-          "pt": "Chuvisco leve",
-          "fr": "Bruine légère"
-        }
-      },
-      {
         "date": "2026-12-15",
-        "high_f": 80,
-        "low_f": 67,
-        "weathercode": 80,
-        "rain_chance": 85,
+        "high_f": 79,
+        "low_f": 66,
+        "weathercode": 63,
+        "rain_chance": 70,
         "description": {
-          "en": "Rain showers",
-          "es": "Chubascos",
-          "pt": "Aguaceiros",
-          "fr": "Averses"
+          "en": "Moderate rain",
+          "es": "Lluvia moderada",
+          "pt": "Chuva moderada",
+          "fr": "Pluie modérée"
         }
       },
       {
         "date": "2026-12-16",
-        "high_f": 74,
-        "low_f": 60,
+        "high_f": 69,
+        "low_f": 57,
+        "weathercode": 63,
+        "rain_chance": 97,
+        "description": {
+          "en": "Moderate rain",
+          "es": "Lluvia moderada",
+          "pt": "Chuva moderada",
+          "fr": "Pluie modérée"
+        }
+      },
+      {
+        "date": "2026-12-17",
+        "high_f": 73,
+        "low_f": 70,
         "weathercode": 81,
-        "rain_chance": 85,
+        "rain_chance": 89,
         "description": {
           "en": "Moderate showers",
           "es": "Chubascos moderados",
@@ -74,77 +61,54 @@
         }
       },
       {
-        "date": "2026-12-17",
-        "high_f": 73,
-        "low_f": 69,
-        "weathercode": 3,
-        "rain_chance": 69,
+        "date": "2026-12-18",
+        "high_f": 76,
+        "low_f": 71,
+        "weathercode": 55,
+        "rain_chance": 47,
         "description": {
-          "en": "Overcast",
-          "es": "Nublado",
-          "pt": "Encoberto",
-          "fr": "Couvert"
+          "en": "Partly cloudy",
+          "es": "Parcialmente nublado",
+          "pt": "Parcialmente nublado",
+          "fr": "Partiellement nuageux"
+        }
+      },
+      {
+        "date": "2026-12-19",
+        "high_f": 81,
+        "low_f": 70,
+        "weathercode": 80,
+        "rain_chance": 18,
+        "description": {
+          "en": "Rain showers",
+          "es": "Chubascos",
+          "pt": "Aguaceiros",
+          "fr": "Averses"
         }
       }
     ],
     "hourly": [
       {
-        "hour": "22:00",
-        "temp_f": 77,
-        "weathercode": 3,
-        "rain_chance": 9
-      },
-      {
-        "hour": "23:00",
-        "temp_f": 77,
-        "weathercode": 3,
-        "rain_chance": 6
-      },
-      {
-        "hour": "00:00",
+        "hour": "04:00",
         "temp_f": 76,
         "weathercode": 3,
         "rain_chance": 5
       },
       {
-        "hour": "01:00",
-        "temp_f": 77,
-        "weathercode": 3,
-        "rain_chance": 6
-      },
-      {
-        "hour": "02:00",
+        "hour": "05:00",
         "temp_f": 76,
         "weathercode": 3,
-        "rain_chance": 8
+        "rain_chance": 2
       },
       {
-        "hour": "03:00",
-        "temp_f": 77,
-        "weathercode": 3,
-        "rain_chance": 13
-      },
-      {
-        "hour": "04:00",
-        "temp_f": 77,
-        "weathercode": 3,
-        "rain_chance": 10
-      },
-      {
-        "hour": "05:00",
-        "temp_f": 77,
+        "hour": "06:00",
+        "temp_f": 76,
         "weathercode": 3,
         "rain_chance": 4
       },
       {
-        "hour": "06:00",
-        "temp_f": 77,
-        "weathercode": 3,
-        "rain_chance": 3
-      },
-      {
         "hour": "07:00",
-        "temp_f": 77,
+        "temp_f": 76,
         "weathercode": 3,
         "rain_chance": 4
       },
@@ -152,85 +116,121 @@
         "hour": "08:00",
         "temp_f": 77,
         "weathercode": 3,
-        "rain_chance": 8
+        "rain_chance": 5
       },
       {
         "hour": "09:00",
-        "temp_f": 79,
+        "temp_f": 78,
         "weathercode": 3,
-        "rain_chance": 15
+        "rain_chance": 17
       },
       {
         "hour": "10:00",
-        "temp_f": 77,
-        "weathercode": 51,
-        "rain_chance": 36
+        "temp_f": 78,
+        "weathercode": 3,
+        "rain_chance": 24
       },
       {
         "hour": "11:00",
-        "temp_f": 78,
+        "temp_f": 79,
         "weathercode": 3,
-        "rain_chance": 21
+        "rain_chance": 20
       },
       {
         "hour": "12:00",
         "temp_f": 79,
         "weathercode": 3,
-        "rain_chance": 7
+        "rain_chance": 48
       },
       {
         "hour": "13:00",
         "temp_f": 79,
         "weathercode": 3,
-        "rain_chance": 6
+        "rain_chance": 49
       },
       {
         "hour": "14:00",
-        "temp_f": 79,
-        "weathercode": 3,
-        "rain_chance": 4
+        "temp_f": 78,
+        "weathercode": 51,
+        "rain_chance": 55
       },
       {
         "hour": "15:00",
-        "temp_f": 79,
-        "weathercode": 3,
-        "rain_chance": 2
+        "temp_f": 71,
+        "weathercode": 63,
+        "rain_chance": 65
       },
       {
         "hour": "16:00",
-        "temp_f": 78,
-        "weathercode": 3,
-        "rain_chance": 3
+        "temp_f": 70,
+        "weathercode": 63,
+        "rain_chance": 63
       },
       {
         "hour": "17:00",
-        "temp_f": 77,
-        "weathercode": 3,
-        "rain_chance": 2
+        "temp_f": 68,
+        "weathercode": 63,
+        "rain_chance": 63
       },
       {
         "hour": "18:00",
-        "temp_f": 76,
-        "weathercode": 3,
-        "rain_chance": 2
+        "temp_f": 69,
+        "weathercode": 61,
+        "rain_chance": 58
       },
       {
         "hour": "19:00",
-        "temp_f": 76,
+        "temp_f": 69,
         "weathercode": 3,
-        "rain_chance": 2
+        "rain_chance": 67
       },
       {
         "hour": "20:00",
-        "temp_f": 76,
-        "weathercode": 3,
-        "rain_chance": 2
+        "temp_f": 68,
+        "weathercode": 53,
+        "rain_chance": 68
       },
       {
         "hour": "21:00",
-        "temp_f": 76,
-        "weathercode": 2,
-        "rain_chance": 5
+        "temp_f": 67,
+        "weathercode": 3,
+        "rain_chance": 54
+      },
+      {
+        "hour": "22:00",
+        "temp_f": 66,
+        "weathercode": 63,
+        "rain_chance": 47
+      },
+      {
+        "hour": "23:00",
+        "temp_f": 66,
+        "weathercode": 63,
+        "rain_chance": 70
+      },
+      {
+        "hour": "00:00",
+        "temp_f": 66,
+        "weathercode": 63,
+        "rain_chance": 89
+      },
+      {
+        "hour": "01:00",
+        "temp_f": 66,
+        "weathercode": 61,
+        "rain_chance": 92
+      },
+      {
+        "hour": "02:00",
+        "temp_f": 63,
+        "weathercode": 61,
+        "rain_chance": 97
+      },
+      {
+        "hour": "03:00",
+        "temp_f": 62,
+        "weathercode": 55,
+        "rain_chance": 85
       }
     ]
   },
@@ -2232,30 +2232,6 @@
         "category": "community"
       },
       {
-        "id": "cp_1796586480709_re66",
-        "title": {
-          "en": "Tuba Christmas",
-          "es": "Navidad de Tuba",
-          "pt": "Natal de Tuba",
-          "fr": "Noël de Tuba"
-        },
-        "date": "2026-12-13",
-        "venue": "Mizner Park Amphitheater",
-        "address": "590 Plaza Real  BOCA RATON FL 33432",
-        "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27",
-        "free": false,
-        "price": "",
-        "image": "",
-        "description": {
-          "en": "https://myboca.us/calendar.aspx?EID=16265",
-          "es": "https://myboca.us/calendar.aspx?EID=16265",
-          "pt": "https://myboca.us/calendar.aspx?EID=16265",
-          "fr": "https://myboca.us/calendar.aspx?EID=16265"
-        },
-        "source": "Boca Raton",
-        "category": "community"
-      },
-      {
         "id": "rss_1796770769167_8jnt",
         "title": {
           "en": "New World Symphony WALLCAST Sounds of the Season 12/19/26",
@@ -2304,32 +2280,6 @@
         },
         "source": "Soul of Miami",
         "category": "community"
-      },
-      {
-        "id": "tm_1796770769848_yued",
-        "title": {
-          "en": "Arts Ballet Theatre: The Nutcracker, Sensory-Inclusive Performance",
-          "es": "Arts Ballet Theatre: El Cascanueces, Función Inclusiva Sensorial",
-          "pt": "Arts Ballet Theatre: O Quebra-Nozes, Apresentação Inclusiva Sensorial",
-          "fr": "Arts Ballet Theatre: Casse-Noisette, Représentation Inclusive Sensorielle"
-        },
-        "date": "2026-12-13",
-        "venue": "Aventura Arts & Cultural Center",
-        "address": "3385 NE 188th Street, Aventura, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Farts-ballet-theatre-the-nutcracker-sensoryinclusive-aventura-florida-12-13-2026%2Fevent%2F0D0064E8AFC48AD3&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/e/78b/1687bea2-6b94-46ae-8c1c-27dea758978b_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "This Sensory-Inclusive Performance is intended to create a welcoming and supportive environment for children and adults on the autism spectrum as well as individuals with other developmental disabilities or sensitivity issues. Slight adjustments have been made to the production including reduced sound levels, no flashing or strobe lights and minimal special effects. An area adjacent to the theater",
-          "es": "Esta Función Inclusiva Sensorial está diseñada para crear un ambiente acogedor y solidario para niños y adultos del espectro autista, así como para individuos con otras discapacidades del desarrollo o problemas de sensibilidad. Se han realizado ajustes leves a la producción incluyendo volumen de sonido reducido, sin luces estroboscópicas ni destellos, y efectos especiales mínimos. Se dispone de un área adyacente al teatro.",
-          "pt": "Esta Apresentação Inclusiva Sensorial foi criada para proporcionar um ambiente acolhedor e solidário para crianças e adultos no espectro autista, bem como para indivíduos com outras deficiências do desenvolvimento ou problemas de sensibilidade. Foram feitos ajustes leves na produção, incluindo níveis de som reduzidos, sem luzes estroboscópicas ou piscantes, e efeitos especiais mínimos. Uma área adjacente ao teatro está disponível.",
-          "fr": "Cette Représentation Inclusive Sensorielle est conçue pour créer un environnement accueillant et solidaire pour les enfants et les adultes du spectre autiste ainsi que pour les personnes ayant d'autres handicaps du développement ou des problèmes de sensibilité. Des ajustements mineurs ont été apportés à la production, notamment une réduction des niveaux sonores, l'absence de lumières stroboscopiques ou clignotantes et des effets spéciaux minimaux. Un espace adjacent au théâtre est disponible."
-        },
-        "source": "Ticketmaster",
-        "category": "arts",
-        "lat": 25.94960232,
-        "lng": -80.13458177
       },
       {
         "id": "rss_1796868932807_umit",
@@ -2432,240 +2382,6 @@
         },
         "source": "Soul of Miami",
         "category": "community"
-      },
-      {
-        "id": "tm_1796868933459_l8id",
-        "title": {
-          "en": "Luxury & Suites: Miami Dolphins v Chicago Bears",
-          "es": "Lujo & Suites: Miami Dolphins v Chicago Bears",
-          "pt": "Luxo & Suites: Miami Dolphins v Chicago Bears",
-          "fr": "Luxe & Suites: Miami Dolphins v Chicago Bears"
-        },
-        "date": "2026-12-13",
-        "venue": "Hard Rock Stadium",
-        "address": "347 Don Shula Drive, Miami, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fluxury-suites-miami-dolphins-v-chicago-miami-florida-12-13-2026%2Fevent%2F0D00646CE6551545&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/a/d39/4b18e97c-4544-448e-8163-8c158d23bd39_1325311_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "Flex Schedule: Please be aware that there are certain games that are subject to flexible scheduling and the date and time of those games may be changed from what is currently reflected on the schedule and what may appear on the ticket. For more detailed information about NFL flexible scheduling procedures for the 2026 NFL Season · Starts 13:00 · Hard Rock Stadium",
-          "es": "Horario Flexible: Tenga en cuenta que ciertos juegos están sujetos a programación flexible y la fecha y hora de esos juegos pueden cambiar de lo que se refleja actualmente en el calendario y lo que puede aparecer en la entrada. Para más información sobre los procedimientos de programación flexible de la NFL para la temporada 2026 de la NFL · Comienza 13:00 · Hard Rock Stadium",
-          "pt": "Horário Flexível: Tenha em atenção que certos jogos estão sujeitos a agendamento flexível e a data e hora desses jogos podem ser alteradas do que se reflete atualmente no cronograma e o que pode aparecer no ingresso. Para mais informações sobre os procedimentos de agendamento flexível da NFL para a temporada 2026 da NFL · Começa 13:00 · Hard Rock Stadium",
-          "fr": "Horaire Flexible: Veuillez noter que certains matchs sont sujets à un calendrier flexible et la date et l'heure de ces matchs peuvent être modifiées par rapport à ce qui est actuellement indiqué au calendrier et ce qui peut apparaître sur le billet. Pour plus d'informations sur les procédures de calendrier flexible de la NFL pour la saison 2026 de la NFL · Commence 13:00 · Hard Rock Stadium"
-        },
-        "source": "Ticketmaster",
-        "category": "sports",
-        "lat": 25.957928,
-        "lng": -80.238866
-      },
-      {
-        "id": "tm_1796868933459_sq0y",
-        "title": {
-          "en": "Miami Dolphins v Chicago Bears",
-          "es": "Miami Dolphins v Chicago Bears",
-          "pt": "Miami Dolphins v Chicago Bears",
-          "fr": "Miami Dolphins v Chicago Bears"
-        },
-        "date": "2026-12-13",
-        "venue": "Hard Rock Stadium",
-        "address": "347 Don Shula Drive, Miami, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fmiami-dolphins-v-chicago-bears-miami-florida-12-13-2026%2Fevent%2F0D00646CE5691310&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/a/d39/4b18e97c-4544-448e-8163-8c158d23bd39_1325311_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "Flex Schedule: Please be aware that there are certain games that are subject to flexible scheduling and the date and time of those games may be changed from what is currently reflected on the schedule and what may appear on the ticket. For more detailed information about NFL flexible scheduling procedures for the 2026 NFL Season please visit: https://www.nfl.com/ways-to-watch/flexible-scheduling-p",
-          "es": "Horario Flexible: Tenga en cuenta que ciertos juegos están sujetos a programación flexible y la fecha y hora de esos juegos pueden cambiar de lo que se refleja actualmente en el calendario y lo que puede aparecer en la entrada. Para más información sobre los procedimientos de programación flexible de la NFL para la temporada 2026 de la NFL, visite: https://www.nfl.com/ways-to-watch/flexible-scheduling-p",
-          "pt": "Horário Flexível: Tenha em atenção que certos jogos estão sujeitos a agendamento flexível e a data e hora desses jogos podem ser alteradas do que se reflete atualmente no cronograma e o que pode aparecer no ingresso. Para mais informações sobre os procedimentos de agendamento flexível da NFL para a temporada 2026 da NFL, visite: https://www.nfl.com/ways-to-watch/flexible-scheduling-p",
-          "fr": "Horaire Flexible: Veuillez noter que certains matchs sont sujets à un calendrier flexible et la date et l'heure de ces matchs peuvent être modifiées par rapport à ce qui est actuellement indiqué au calendrier et ce qui peut apparaître sur le billet. Pour plus d'informations sur les procédures de calendrier flexible de la NFL pour la saison 2026 de la NFL, veuillez visiter: https://www.nfl.com/ways-to-watch/flexible-scheduling-p"
-        },
-        "source": "Ticketmaster",
-        "category": "sports",
-        "lat": 25.957928,
-        "lng": -80.238866
-      },
-      {
-        "id": "tm_1796868933459_daqs",
-        "title": {
-          "en": "Kaseya Center All-Access Tour",
-          "es": "Tour de Acceso Total del Kaseya Center",
-          "pt": "Tour de Acesso Total do Kaseya Center",
-          "fr": "Visite Accès Total du Kaseya Center"
-        },
-        "date": "2026-12-13",
-        "venue": "Kaseya Center",
-        "address": "601 Biscayne Blvd, Miami, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.universe.com%2Fevents%2Fkaseya-center-all-access-tour-tickets-J2H8C4%3Fref%3Dticketmaster&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/c/8d5/f95bdd17-1d94-4e98-9295-641e4db558d5_105621_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "Sports · Basketball · Starts 13:00 · Kaseya Center",
-          "es": "Deportes · Baloncesto · Comienza 13:00 · Kaseya Center",
-          "pt": "Esportes · Basquete · Começa 13:00 · Kaseya Center",
-          "fr": "Sports · Basketball · Commence 13:00 · Kaseya Center"
-        },
-        "source": "Ticketmaster",
-        "category": "sports",
-        "lat": 25.781232,
-        "lng": -80.187805
-      },
-      {
-        "id": "tm_1796868933459_65dk",
-        "title": {
-          "en": "HHH 2026 Holiday Showcase",
-          "es": "Vitrina Navideña HHH 2026",
-          "pt": "Vitrine de Férias HHH 2026",
-          "fr": "Vitrine Vacances HHH 2026"
-        },
-        "date": "2026-12-13",
-        "venue": "Charles F. Dodge City Center Pembroke Pines",
-        "address": "601 City Center Blvd, Pembroke Pines, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fhhh-2026-holiday-showcase-pembroke-pines-florida-12-13-2026%2Fevent%2F0D006570D3BD8265&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/e/620/ea3f5b31-35c4-43b8-bc73-7a177c553620_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "Please note children over 2 years old will require a standard ticket for entry. Children 2 years and under may purchase lap seat ticket on sale day of show at the box office for $5.00 · Starts 15:00 · Charles F. Dodge City Center Pembroke Pines",
-          "es": "Tenga en cuenta que los niños mayores de 2 años requerirán una entrada estándar para la entrada. Los niños de 2 años o menos pueden comprar un boleto de asiento en regazo en el día de la función en la taquilla por $5.00 · Comienza 15:00 · Charles F. Dodge City Center Pembroke Pines",
-          "pt": "Observe que crianças maiores de 2 anos exigirão um ingresso padrão para entrada. Crianças com 2 anos ou menos podem comprar um ingresso de colo no dia do show na bilheteria por $5.00 · Começa 15:00 · Charles F. Dodge City Center Pembroke Pines",
-          "fr": "Veuillez noter que les enfants de plus de 2 ans devront avoir un billet standard pour l'entrée. Les enfants de 2 ans et moins peuvent acheter un billet pour siège sur les genoux le jour du spectacle au guichet pour 5,00$ · Commence 15:00 · Charles F. Dodge City Center Pembroke Pines"
-        },
-        "source": "Ticketmaster",
-        "lat": 26.006998,
-        "lng": -80.281135,
-        "category": "music"
-      },
-      {
-        "id": "tm_1796868933459_nywz",
-        "title": {
-          "en": "U.S. Men's National Team v Jamaica",
-          "es": "Equipo Nacional Masculino de EE.UU. v Jamaica",
-          "pt": "Seleção Masculina dos EUA v Jamaica",
-          "fr": "Équipe Masculine des États-Unis v Jamaïque"
-        },
-        "date": "2026-12-13",
-        "venue": "Inter Miami CF Stadium",
-        "address": "5201 NW 12th Avenue, Fort Lauderdale, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fus-mens-national-team-v-jamaica-fort-lauderdale-florida-12-13-2026%2Fevent%2F0D00654E9DE85778&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/a/19c/92a4a62c-a291-44bb-b80c-a5b898a8119c_86651_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "Fans age 2 and older will require a ticket. There will be no re-entry. Prices are subject to change. U.S. Soccer prefers Visa. For more info visit ussoccer.com · Starts 15:30 · Inter Miami CF Stadium",
-          "es": "Los aficionados de 2 años o más requerirán una entrada. No habrá reingreso. Los precios están sujetos a cambios. U.S. Soccer prefiere Visa. Para más información visite ussoccer.com · Comienza 15:30 · Estadio Inter Miami CF",
-          "pt": "Fãs com 2 anos ou mais exigirão um ingresso. Não haverá reentrada. Os preços estão sujeitos a alterações. U.S. Soccer prefere Visa. Para mais informações, visite ussoccer.com · Começa 15:30 · Estádio Inter Miami CF",
-          "fr": "Les fans âgés de 2 ans et plus devront avoir un billet. Il n'y aura pas de réentrée. Les prix sont sujets à modification. U.S. Soccer préfère Visa. Pour plus d'informations, visitez ussoccer.com · Commence 15:30 · Stade Inter Miami CF"
-        },
-        "source": "Ticketmaster",
-        "category": "sports",
-        "lat": 26.1911447,
-        "lng": -80.159484
-      },
-      {
-        "id": "tm_1796868933459_xphr",
-        "title": {
-          "en": "RITMO DANCE STUDIO PRESENTS: THE CHRISTMAS STAR",
-          "es": "RITMO DANCE STUDIO PRESENTA: LA ESTRELLA DE NAVIDAD",
-          "pt": "RITMO DANCE STUDIO APRESENTA: A ESTRELA DE NATAL",
-          "fr": "RITMO DANCE STUDIO PRÉSENTE : L'ÉTOILE DE NOËL"
-        },
-        "date": "2026-12-13",
-        "venue": "Rose & Alfred Miniaci Performing Arts Center",
-        "address": "3100 Ray Ferrero Jr. Blvd., Ft Lauderdale, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fritmo-dance-studio-presents-the-christmas-ft-lauderdale-florida-12-13-2026%2Fevent%2F0D0065699CF14B39&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/c/cf0/e3e32db3-adac-486f-b78d-7c8857f8bcf0_106191_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "THIS EVENT IS AT THE ROSE AND ALFRED MINIACI PERFORMING ARTS CENTER AN AFFILIATED VENUE OF BROWARD CENTER FOR THE PERFORMING ARTS ON THE NOVA SOUTHEASTERN UNIVERSITY CAMPUS. Get ready for a magical Christmas adventure the whole family will love! Follow three brave children on an unforgettable journey to restore the light of the Christmas Star. Along the way, they will discover the power of imagina",
-          "es": "ESTE EVENTO SE LLEVA A CABO EN EL ROSE AND ALFRED MINIACI PERFORMING ARTS CENTER, UN LUGAR AFILIADO DEL BROWARD CENTER FOR THE PERFORMING ARTS EN EL CAMPUS DE NOVA SOUTHEASTERN UNIVERSITY. ¡Prepárate para una aventura navideña mágica que toda la familia amará! Sigue a tres niños valientes en un viaje inolvidable para restaurar la luz de la Estrella de Navidad. En el camino, descubrirán el poder de la imaginación",
-          "pt": "ESTE EVENTO ESTÁ NO ROSE AND ALFRED MINIACI PERFORMING ARTS CENTER, UM LOCAL AFILIADO DO BROWARD CENTER FOR THE PERFORMING ARTS NO CAMPUS DA NOVA SOUTHEASTERN UNIVERSITY. Prepare-se para uma aventura de Natal mágica que toda a família vai adorar! Siga três crianças corajosas em uma jornada inesquecível para restaurar a luz da Estrela de Natal. Ao longo do caminho, eles descobrirão o poder da imaginação",
-          "fr": "CET ÉVÉNEMENT SE DÉROULE AU ROSE AND ALFRED MINIACI PERFORMING ARTS CENTER, UN LIEU AFFILIÉ AU BROWARD CENTER FOR THE PERFORMING ARTS SUR LE CAMPUS DE NOVA SOUTHEASTERN UNIVERSITY. Préparez-vous pour une aventure de Noël magique que toute la famille adorera! Suivez trois enfants courageux dans un voyage inoubliable pour restaurer la lumière de l'Étoile de Noël. En chemin, ils découvriront le pouvoir de l'imagination"
-        },
-        "source": "Ticketmaster",
-        "category": "arts",
-        "lat": 26.0884017,
-        "lng": -80.2461624
-      },
-      {
-        "id": "tm_1796868933459_4pqd",
-        "title": {
-          "en": "Ax and the Hatchetmen",
-          "es": "Ax y los Hatchetmen",
-          "pt": "Ax e os Hatchetmen",
-          "fr": "Ax et les Hatchetmen"
-        },
-        "date": "2026-12-13",
-        "venue": "ZeyZey Miami",
-        "address": "353 NE 61st St, Miami, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fevent%2FZ7r9jZ1AA7f4-&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/a/cfd/8e36f0d9-e75d-42e8-87c5-37a61a9d6cfd_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "Music · Other · Starts 19:00 · ZeyZey Miami",
-          "es": "Música · Otro · Comienza a las 19:00 · ZeyZey Miami",
-          "pt": "Música · Outro · Começa às 19:00 · ZeyZey Miami",
-          "fr": "Musique · Autre · Commence à 19:00 · ZeyZey Miami"
-        },
-        "source": "Ticketmaster",
-        "category": "music",
-        "lat": 25.8172,
-        "lng": -80.188797
-      },
-      {
-        "id": "tm_1796868933459_vdzg",
-        "title": {
-          "en": "John Mulaney",
-          "es": "John Mulaney",
-          "pt": "John Mulaney",
-          "fr": "John Mulaney"
-        },
-        "date": "2026-12-13",
-        "venue": "Knight Concert Hall-Adrienne Arsht PAC",
-        "address": "1444 Biscayne Blvd, Miami, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fevent%2FZ7r9jZ1A7PIuf&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/a/b30/ccd9ebe2-c301-4487-bbe4-5bd6be744b30_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "Arts & Theatre · Starts 19:00 · Knight Concert Hall-Adrienne Arsht PAC",
-          "es": "Artes y Teatro · Comienza a las 19:00 · Knight Concert Hall-Adrienne Arsht PAC",
-          "pt": "Artes e Teatro · Começa às 19:00 · Knight Concert Hall-Adrienne Arsht PAC",
-          "fr": "Arts et Théâtre · Commence à 19:00 · Knight Concert Hall-Adrienne Arsht PAC"
-        },
-        "source": "Ticketmaster",
-        "category": "arts",
-        "lat": 25.784901,
-        "lng": -80.189598
-      },
-      {
-        "id": "tm_1796868933459_9nnv",
-        "title": {
-          "en": "Kenny G - The Miracles Holiday And Hits Tour",
-          "es": "Kenny G - The Miracles Holiday And Hits Tour",
-          "pt": "Kenny G - The Miracles Holiday And Hits Tour",
-          "fr": "Kenny G - The Miracles Holiday And Hits Tour"
-        },
-        "date": "2026-12-13",
-        "venue": "Au-Rene Theater at the Broward Center",
-        "address": "201 SW 5th Avenue, Ft Lauderdale, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fkenny-g-the-miracles-holiday-and-ft-lauderdale-florida-12-13-2026%2Fevent%2F0D006519A5295803&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/a/388/120de5c3-5da8-4708-aa63-3319aa178388_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "To become a member of the Broward Center and receive access to great seats and presales, visit BrowardCenter.org/Entourage today. Plan your visit before you go to the show for info on parking using the ParkMobile app, dining experiences including the Nicklaus Children's Health System Intermezzo Lounge and our food and drink options in the Horvitz Lobby or Amaturo Theater. Find all the information ",
-          "es": "Para convertirse en miembro del Broward Center y recibir acceso a excelentes asientos y preventas, visite BrowardCenter.org/Entourage hoy. Planifique su visita antes de ir al espectáculo para obtener información sobre estacionamiento usando la aplicación ParkMobile, experiencias gastronómicas que incluyen el Nicklaus Children's Health System Intermezzo Lounge y nuestras opciones de comida y bebida en el Horvitz Lobby o Amaturo Theater. Encuentre toda la información",
-          "pt": "Para se tornar membro do Broward Center e receber acesso a ótimos assentos e pré-vendas, visite BrowardCenter.org/Entourage hoje. Planeje sua visita antes do show para informações sobre estacionamento usando o aplicativo ParkMobile, experiências gastronômicas incluindo o Nicklaus Children's Health System Intermezzo Lounge e nossas opções de comida e bebida no Horvitz Lobby ou Amaturo Theater. Encontre todas as informações",
-          "fr": "Pour devenir membre du Broward Center et accéder à d'excellents sièges et préventes, visitez BrowardCenter.org/Entourage aujourd'hui. Planifiez votre visite avant le spectacle pour obtenir des informations sur le stationnement à l'aide de l'application ParkMobile, des expériences culinaires incluant le Nicklaus Children's Health System Intermezzo Lounge et nos options de nourriture et de boisson au Horvitz Lobby ou Amaturo Theater. Trouvez toutes les informations"
-        },
-        "source": "Ticketmaster",
-        "category": "music",
-        "lat": 26.1193,
-        "lng": -80.149426
       },
       {
         "id": "rss_1796965852740_itq9",
@@ -2793,162 +2509,6 @@
         "source": "Soul of Miami",
         "lat": 25.7443643,
         "lng": -80.2104993,
-        "category": "community"
-      },
-      {
-        "id": "tm_1796965853231_8h20",
-        "title": {
-          "en": "The Haller Club prior to Whindersson Nunes",
-          "es": "The Haller Club antes de Whindersson Nunes",
-          "pt": "The Haller Club antes de Whindersson Nunes",
-          "fr": "The Haller Club avant Whindersson Nunes"
-        },
-        "date": "2026-12-13",
-        "venue": "The Haller Club at The Parker",
-        "address": "707 Northeast 8th Street, Fort Lauderdale, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fthe-haller-club-prior-to-whindersson-fort-lauderdale-florida-12-13-2026%2Fevent%2F0D0064C2C76DE89D&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/a/38d/17de9482-0436-4d70-9a53-c48b8ced538d_1454431_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "Add to your experience at The Parker with The Haller Club. This all-new premium lounge, with its stylish retro design, features a spacious bar and ample seating. For one inclusive price, your admission to The Haller Club offers exclusive use starting one hour prior to show time and during intermission (when scheduled), complimentary soft drinks, premium beer and wine, coffee and tea (mixed drinks ",
-          "es": "Suma a tu experiencia en The Parker con The Haller Club. Este salón premium completamente nuevo, con su elegante diseño retro, cuenta con un bar espacioso y amplia zona de asientos. Por un precio todo incluido, tu entrada a The Haller Club ofrece uso exclusivo comenzando una hora antes de la función y durante el intermedio (cuando esté programado), bebidas suaves, cerveza premium y vino, café y té sin costo adicional (bebidas mixtas",
-          "pt": "Adicione à sua experiência no The Parker com The Haller Club. Este salão premium totalmente novo, com seu elegante design retrô, apresenta um bar espaçoso e ampla área de assentos. Por um preço tudo incluído, sua entrada no The Haller Club oferece uso exclusivo começando uma hora antes do espetáculo e durante o intervalo (quando agendado), bebidas não alcoólicas, cerveja premium e vinho, café e chá sem custo adicional (bebidas mistas",
-          "fr": "Ajoutez à votre expérience au Parker avec The Haller Club. Ce nouveau salon premium, avec son élégant design rétro, dispose d'un bar spacieux et d'une vaste zone de sièges. Pour un prix tout compris, votre entrée au Haller Club offre un accès exclusif commençant une heure avant le spectacle et pendant l'entracte (si prévu), boissons non alcoolisées, bière premium et vin, café et thé sans frais supplémentaires (cocktails"
-        },
-        "source": "Ticketmaster",
-        "lat": 26.13364,
-        "lng": -80.135769,
-        "category": "music"
-      },
-      {
-        "id": "tm_1796965853231_0j6u",
-        "title": {
-          "en": "Whindersson Nunes - Isso Definitivamente Não é um Culto",
-          "es": "Whindersson Nunes - Isso Definitivamente Não é um Culto",
-          "pt": "Whindersson Nunes - Isso Definitivamente Não é um Culto",
-          "fr": "Whindersson Nunes - Isso Definitivamente Não é um Culto"
-        },
-        "date": "2026-12-13",
-        "venue": "Wells Hall at The Parker",
-        "address": "707 NE 8th Street, Ft Lauderdale, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fwhindersson-nunes-isso-definitivamente-nao-e-ft-lauderdale-florida-12-13-2026%2Fevent%2F0D0064C2A6159984&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/a/55c/76a68139-e0f8-4301-9c8f-46781f6a955c_1571991_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "After 4 years, Whindersson Nunes is finally returning to the United States with his brand-new tour, \"Isso Definitivamente Não é um Culto\" for a series of exclusive performances in Orlando, Fort Lauderdale, Newark, and Boston. Known for his unique, authentic, and unpredictable style, Whindersson combines smart comedy, personal stories, improvisation, and reflections about life in a way that is both",
-          "es": "Después de 4 años, Whindersson Nunes finalmente regresa a Estados Unidos con su gira completamente nueva, \"Isso Definitivamente Não é um Culto\" para una serie de presentaciones exclusivas en Orlando, Fort Lauderdale, Newark y Boston. Conocido por su estilo único, auténtico e impredecible, Whindersson combina comedia inteligente, historias personales, improvisación y reflexiones sobre la vida de una manera que es tanto",
-          "pt": "Depois de 4 anos, Whindersson Nunes finalmente retorna aos Estados Unidos com sua turnê totalmente nova, \"Isso Definitivamente Não é um Culto\" para uma série de apresentações exclusivas em Orlando, Fort Lauderdale, Newark e Boston. Conhecido por seu estilo único, autêntico e imprevisível, Whindersson combina comédia inteligente, histórias pessoais, improvisação e reflexões sobre a vida de uma forma que é tanto",
-          "fr": "Après 4 ans, Whindersson Nunes revient enfin aux États-Unis avec sa toute nouvelle tournée, \"Isso Definitivamente Não é um Culto\" pour une série de spectacles exclusifs à Orlando, Fort Lauderdale, Newark et Boston. Connu pour son style unique, authentique et imprévisible, Whindersson combine la comédie intelligente, les histoires personnelles, l'improvisation et les réflexions sur la vie d'une manière qui est à la fois"
-        },
-        "source": "Ticketmaster",
-        "category": "comedy",
-        "lat": 26.134246,
-        "lng": -80.136172
-      },
-      {
-        "id": "tm_1796965853231_ol9f",
-        "title": {
-          "en": "Jason Bonham's Led Zeppelin Evening",
-          "es": "Jason Bonham's Led Zeppelin Evening",
-          "pt": "Jason Bonham's Led Zeppelin Evening",
-          "fr": "Jason Bonham's Led Zeppelin Evening"
-        },
-        "date": "2026-12-13",
-        "venue": "Hard Rock Live",
-        "address": "1 Seminole Way, Hollywood, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fjason-bonhams-led-zeppelin-evening-hollywood-florida-12-13-2026%2Fevent%2F0D00652501D70DE4&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/a/2dd/442cd707-df65-4781-9aa8-eec39540d2dd_1619761_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "Music · Starts 20:00 · Hard Rock Live",
-          "es": "Música · Comienza 20:00 · Hard Rock Live",
-          "pt": "Música · Começa 20:00 · Hard Rock Live",
-          "fr": "Musique · Commence 20:00 · Hard Rock Live"
-        },
-        "source": "Ticketmaster",
-        "category": "music",
-        "lat": 26.0503384,
-        "lng": -80.2109577
-      },
-      {
-        "id": "tm_1796965853231_4r9y",
-        "title": {
-          "en": "IBA Bare Knuckle 7",
-          "es": "IBA Bare Knuckle 7",
-          "pt": "IBA Bare Knuckle 7",
-          "fr": "IBA Bare Knuckle 7"
-        },
-        "date": "2026-12-14",
-        "venue": "James L Knight Center",
-        "address": "400 SE 2nd Ave, Miami, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fiba-bare-knuckle-7-miami-florida-12-14-2026%2Fevent%2F0D0065788F65301A&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/e/106/5c622776-dc47-4c3f-890b-961383163106_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "IBA Bare Knuckle returns to Downtown Miami! Following its U.S. debut in July, the International Boxing Association brings bare-knuckle boxing back to the James L. Knight Center for a special Monday fight night, with international delegations attending as special guests. John Lineker faces Diego Brandao in the main event, and Alex Nicholson takes on Sergey \"Kratos\" Kalinin in the co-main event. Eig",
-          "es": "¡IBA Bare Knuckle regresa al Centro de Miami! Después de su debut en EE.UU. en julio, la Asociación Internacional de Boxeo trae de vuelta el boxeo de puño desnudo al James L. Knight Center para una especial noche de combate el lunes, con delegaciones internacionales asistiendo como invitados especiales. John Lineker se enfrenta a Diego Brandao en el evento principal, y Alex Nicholson se enfrenta a Sergey \"Kratos\" Kalinin en el combate co-estelar. Ocho",
-          "pt": "IBA Bare Knuckle retorna ao Centro de Miami! Após sua estreia nos EUA em julho, a Associação Internacional de Boxe traz o boxe bare-knuckle de volta ao James L. Knight Center para uma noite especial de lutas na segunda-feira, com delegações internacionais participando como convidados especiais. John Lineker enfrenta Diego Brandao no evento principal, e Alex Nicholson enfrenta Sergey \"Kratos\" Kalinin no combate co-principal. Oito",
-          "fr": "IBA Bare Knuckle revient au Centre de Miami! Suite à ses débuts aux États-Unis en juillet, l'Association Internationale de Boxe ramène le bare-knuckle au James L. Knight Center pour une soirée de combat spéciale le lundi, avec des délégations internationales participant en tant qu'invités spéciaux. John Lineker affrontera Diego Brandao au combat principal, et Alex Nicholson affrontera Sergey \"Kratos\" Kalinin au combat co-principal. Huit"
-        },
-        "source": "Ticketmaster",
-        "category": "sports",
-        "lat": 25.7707756,
-        "lng": -80.1901174
-      },
-      {
-        "id": "tm_1796965853231_607w",
-        "title": {
-          "en": "World Team Tennis: Toronto North at Florida Flamingos",
-          "es": "Tenis de Equipo Mundial: Toronto North vs Florida Flamingos",
-          "pt": "Tênis de Equipe Mundial: Toronto North contra Florida Flamingos",
-          "fr": "World Team Tennis: Toronto North contre Florida Flamingos"
-        },
-        "date": "2026-12-14",
-        "venue": "Amerant Bank Arena",
-        "address": "1 Panther Parkway, Sunrise, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fevent%2FZ7r9jZ1AAvso7&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/c/093/c74cfd95-af21-4e64-9f85-47677b951093_105651_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "Sports · Miscellaneous · Starts 19:00 · Amerant Bank Arena",
-          "es": "Deportes · Miscelánea · Comienza 19:00 · Amerant Bank Arena",
-          "pt": "Esportes · Miscelânea · Começa 19:00 · Amerant Bank Arena",
-          "fr": "Sports · Divers · Commence 19:00 · Amerant Bank Arena"
-        },
-        "source": "Ticketmaster",
-        "category": "sports",
-        "lat": 26.238701,
-        "lng": -80.370499
-      },
-      {
-        "id": "tm_1796965853231_ga3f",
-        "title": {
-          "en": "Jingle Bell Rock",
-          "es": "Jingle Bell Rock",
-          "pt": "Jingle Bell Rock",
-          "fr": "Jingle Bell Rock"
-        },
-        "date": "2026-12-14",
-        "venue": "Boca Black Box",
-        "address": "8221 Glades Rd #10, Boca Raton, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fevent%2FZ7r9jZ1AA7z8J&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/c/fbc/b293c0ad-c904-4215-bc59-8d7f2414dfbc_106141_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "Miscellaneous · Fairs & Festivals · Starts 19:30 · Boca Black Box",
-          "es": "Miscellaneous · Ferias y Festivales · Comienza 19:30 · Boca Black Box",
-          "pt": "Miscellaneous · Feiras e Festivais · Começa 19:30 · Boca Black Box",
-          "fr": "Divers · Foires et Festivals · Commence 19:30 · Boca Black Box"
-        },
-        "source": "Ticketmaster",
-        "lat": 26.381201,
-        "lng": -80.1707,
         "category": "community"
       },
       {
@@ -3260,32 +2820,6 @@
         "category": "community"
       },
       {
-        "id": "rss_1797133778642_lklv",
-        "title": {
-          "en": "John Mulaney Mister Whatever 12/13/26",
-          "es": "John Mulaney Mister Whatever 12/13/26",
-          "pt": "John Mulaney Mister Whatever 12/13/26",
-          "fr": "John Mulaney Mister Whatever 12/13/26"
-        },
-        "date": "2026-12-13",
-        "venue": "Knight Concert Hall at Adrienne Arsht Center",
-        "address": "1300 Biscayne Boulevard, Miami, Florida, 33132",
-        "url": "https://www.soulofmiami.org/2026/12/12/john-mulaney-mister-whatever-12-13-26/",
-        "free": false,
-        "price": "$76",
-        "image": "",
-        "description": {
-          "en": "John Mulaney brings his Mister Whatever stand-up tour to Knight Concert Hall at the Adrienne Arsht",
-          "es": "John Mulaney trae su gira de stand-up Mister Whatever a Knight Concert Hall en el Adrienne Arsht",
-          "pt": "John Mulaney traz sua turnê de stand-up Mister Whatever para Knight Concert Hall no Adrienne Arsht",
-          "fr": "John Mulaney apporte sa tournée de stand-up Mister Whatever à Knight Concert Hall au Adrienne Arsht"
-        },
-        "source": "Soul of Miami",
-        "lat": 25.7876286,
-        "lng": -80.1900593,
-        "category": "comedy"
-      },
-      {
         "id": "rss_1797133778642_x9bx",
         "title": {
           "en": "43rd Annual King Mango Strut: “The Weird Cup” 1/3/27",
@@ -3334,58 +2868,6 @@
         "lat": 25.8210852,
         "lng": -80.2990714,
         "category": "community"
-      },
-      {
-        "id": "tm_1797133779197_ybrr",
-        "title": {
-          "en": "Miami City Ballet Presents George Balanchine's The Nutcracker (Recommended for ages 4 and Up)",
-          "es": "Ballet de la Ciudad de Miami Presenta El Cascanueces de George Balanchine (Recomendado para mayores de 4 años)",
-          "pt": "Ballet da Cidade de Miami Apresenta O Quebra-Nozes de George Balanchine (Recomendado para 4 anos ou mais)",
-          "fr": "Ballet de la Ville de Miami Présente Le Casse-Noisette de George Balanchine (Recommandé pour 4 ans et plus)"
-        },
-        "date": "2026-12-13",
-        "venue": "Ziff Ballet Opera House-Adrienne Arsht PAC",
-        "address": "1444 Biscayne Blvd, Miami, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fevent%2FZ7r9jZ1A7J71p&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/a/3da/37082eeb-0f73-4c40-a344-e344ac2063da_1569201_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "Arts & Theatre · Starts 12:00 · Ziff Ballet Opera House-Adrienne Arsht PAC",
-          "es": "Artes y Teatro · Comienza 12:00 · Ziff Ballet Opera House-Adrienne Arsht PAC",
-          "pt": "Artes e Teatro · Começa 12:00 · Ziff Ballet Opera House-Adrienne Arsht PAC",
-          "fr": "Arts et Théâtre · Commence 12:00 · Ziff Ballet Opera House-Adrienne Arsht PAC"
-        },
-        "source": "Ticketmaster",
-        "category": "arts",
-        "lat": 25.784901,
-        "lng": -80.189598
-      },
-      {
-        "id": "tm_1797133779197_6u13",
-        "title": {
-          "en": "Arts Ballet Theatre of Florida: The Nutcracker",
-          "es": "Ballet Arts Theatre of Florida: El Cascanueces",
-          "pt": "Arts Ballet Theatre of Florida: O Quebra-Nozes",
-          "fr": "Arts Ballet Theatre of Florida: Casse-Noisette"
-        },
-        "date": "2026-12-13",
-        "venue": "Aventura Arts & Cultural Center",
-        "address": "3385 NE 188th Street, Aventura, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Farts-ballet-theatre-of-florida-the-aventura-florida-12-13-2026%2Fevent%2F0D0064E8F2D43963&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/a/8c7/48c28ba3-a025-41c0-8d05-5b745e88d8c7_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "Celebrate the holiday season with YOUR LOCAL beloved production of The Nutcracker, presented by Arts Ballet Theatre of Florida and choreographed by Maestro Vladimir Issaev. Follow young Clara on her magical journey from a festive holiday celebration to an enchanted world of dancing snowflakes, a thrilling battle with the Mouse King, and the magnificent Kingdom of Sweets. Set to Tchaikovsky's timel",
-          "es": "Celebra la temporada navideña con la amada producción local de El Cascanueces, presentada por Arts Ballet Theatre of Florida y coreografiada por el Maestro Vladimir Issaev. Sigue a la joven Clara en su viaje mágico desde una festiva celebración navideña hasta un mundo encantado de copos de nieve danzantes, una emocionante batalla con el Rey Ratón y el magnífico Reino de los Dulces. Con la música atemporal de Tchaikovsky",
-          "pt": "Celebre a temporada festiva com a amada produção local de O Quebra-Nozes, apresentada pelo Arts Ballet Theatre of Florida e coreografada pelo Maestro Vladimir Issaev. Acompanhe a jovem Clara em sua jornada mágica de uma festiva celebração natalina para um mundo encantado de flocos de neve dançantes, uma emocionante batalha com o Rei Rato e o magnífico Reino dos Doces. Com a música intemporal de Tchaikovsky",
-          "fr": "Célébrez la saison des fêtes avec la production locale bien-aimée de Casse-Noisette, présentée par Arts Ballet Theatre of Florida et chorégraphiée par le Maestro Vladimir Issaev. Suivez la jeune Clara dans son voyage magique d'une célébration festive des fêtes à un monde enchanté de flocons de neige dansants, une bataille palpitante avec le Roi Souris et le magnifique Royaume des Bonbons. Sur la musique intemporelle de Tchaïkovski"
-        },
-        "source": "Ticketmaster",
-        "category": "arts",
-        "lat": 25.94960232,
-        "lng": -80.13458177
       },
       {
         "id": "tm_1797133779197_45xr",
@@ -4138,6 +3620,136 @@
         "category": "sports",
         "lat": 25.7150805,
         "lng": -80.2791777
+      },
+      {
+        "id": "rss_1797326598808_1dsj",
+        "title": {
+          "en": "Leslie Odom Jr The Christmas Tour 12/15/26",
+          "es": "Leslie Odom Jr The Christmas Tour 12/15/26",
+          "pt": "Leslie Odom Jr The Christmas Tour 12/15/26",
+          "fr": "Leslie Odom Jr The Christmas Tour 12/15/26"
+        },
+        "date": "2026-12-15",
+        "venue": "Dreyfoos Hall at the Kravis Center",
+        "address": "701 Okeechobee Boulevard, West Palm Beach, Florida, 33401",
+        "url": "https://www.soulofmiami.org/2026/12/14/leslie-odom-jr-the-christmas-tour-12-15-26/",
+        "free": false,
+        "price": "$58",
+        "image": "",
+        "description": {
+          "en": "Leslie Odom, Jr.: The Christmas Tour comes to Dreyfoos Hall at the Kravis",
+          "es": "Leslie Odom, Jr.: The Christmas Tour llega a Dreyfoos Hall en el Kravis",
+          "pt": "Leslie Odom, Jr.: The Christmas Tour chega ao Dreyfoos Hall no Kravis",
+          "fr": "Leslie Odom, Jr.: The Christmas Tour arrive au Dreyfoos Hall du Kravis"
+        },
+        "source": "Soul of Miami",
+        "lat": 26.7069007,
+        "lng": -80.0600727,
+        "category": "music"
+      },
+      {
+        "id": "rss_1797326598808_716g",
+        "title": {
+          "en": "5th Annual Bay Harbor Islands Arts Festival 1/17/27",
+          "es": "5to Festival Anual de Artes de Bay Harbor Islands 1/17/27",
+          "pt": "5º Festival Anual de Artes de Bay Harbor Islands 1/17/27",
+          "fr": "5e Festival Annuel des Arts de Bay Harbor Islands 1/17/27"
+        },
+        "date": "2027-01-17",
+        "venue": "Kane Concourse",
+        "address": "33156 Kane Concourse, Bay Harbor Islands, Florida, 33154",
+        "url": "https://www.soulofmiami.org/2026/12/14/5th-annual-bay-harbor-islands-arts-festival-1-17-27/",
+        "free": true,
+        "price": "",
+        "image": "https://www.soulofmiami.org/wp-content/uploads/2026/12/Bay-harbor-islands-2027-350x466.jpg",
+        "description": {
+          "en": "The fifth annual Bay Harbor Islands Arts Festival takes over Kane Concourse during Martin Luther",
+          "es": "El quinto festival anual de artes de Bay Harbor Islands se lleva a cabo en Kane Concourse durante Martin Luther",
+          "pt": "O quinto festival anual de artes de Bay Harbor Islands acontece em Kane Concourse durante Martin Luther",
+          "fr": "Le cinquième festival annuel des arts de Bay Harbor Islands prend place au Kane Concourse pendant Martin Luther"
+        },
+        "source": "Soul of Miami",
+        "lat": 25.8864928,
+        "lng": -80.1379245,
+        "category": "community"
+      },
+      {
+        "id": "tm_1797326599253_zkae",
+        "title": {
+          "en": "Miami City Ballet Presents George Balanchine's The Nutcracker (Recommended for ages 4 and Up)",
+          "es": "Miami City Ballet Presenta El Cascanueces de George Balanchine (Recomendado para mayores de 4 años)",
+          "pt": "Miami City Ballet Apresenta O Quebra-Nozes de George Balanchine (Recomendado para maiores de 4 anos)",
+          "fr": "Miami City Ballet Présente Le Casse-Noisette de George Balanchine (Recommandé à partir de 4 ans)"
+        },
+        "date": "2026-12-17",
+        "venue": "Ziff Ballet Opera House-Adrienne Arsht PAC",
+        "address": "1444 Biscayne Blvd, Miami, FL",
+        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fevent%2FZ7r9jZ1A7J7Gk&utm_medium=affiliate",
+        "free": false,
+        "price": "",
+        "image": "https://s1.ticketm.net/dam/a/3da/37082eeb-0f73-4c40-a344-e344ac2063da_1569201_RETINA_PORTRAIT_16_9.jpg",
+        "description": {
+          "en": "Arts & Theatre · Starts 10:30 · Ziff Ballet Opera House-Adrienne Arsht PAC",
+          "es": "Artes y Teatro · Comienza 10:30 · Ziff Ballet Opera House-Adrienne Arsht PAC",
+          "pt": "Artes e Teatro · Começa 10:30 · Ziff Ballet Opera House-Adrienne Arsht PAC",
+          "fr": "Arts et Théâtre · Commence 10:30 · Ziff Ballet Opera House-Adrienne Arsht PAC"
+        },
+        "source": "Ticketmaster",
+        "category": "arts",
+        "lat": 25.784901,
+        "lng": -80.189598
+      },
+      {
+        "id": "tm_1797326599254_3kea",
+        "title": {
+          "en": "Colors R&B Only (18+)",
+          "es": "Colors R&B Only (18+)",
+          "pt": "Colors R&B Only (18+)",
+          "fr": "Colors R&B Only (18+)"
+        },
+        "date": "2026-12-19",
+        "venue": "The Fillmore Miami Beach at Jackie Gleason Theater",
+        "address": "1700 Washington Ave, Miami Beach, FL",
+        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fmiami.rnbonly.com%2F%3Fref%3Drbolmiami121926-calendar%26utm_source%3Dcalendar%26utm_medium%3Dsite%26utm_campaign%3DRBOL-MIAMI-121926&utm_medium=affiliate",
+        "free": false,
+        "price": "",
+        "image": "https://s1.ticketm.net/dam/c/48b/2352e3b5-8496-496b-97a3-e605177e848b_105851_RETINA_PORTRAIT_16_9.jpg",
+        "description": {
+          "en": "Music · R&B · Starts 20:00 · The Fillmore Miami Beach at Jackie Gleason Theater",
+          "es": "Música · R&B · Comienza 20:00 · The Fillmore Miami Beach en Jackie Gleason Theater",
+          "pt": "Música · R&B · Começa 20:00 · The Fillmore Miami Beach no Jackie Gleason Theater",
+          "fr": "Musique · R&B · Commence 20:00 · The Fillmore Miami Beach au Jackie Gleason Theater"
+        },
+        "source": "Ticketmaster",
+        "category": "music",
+        "lat": 25.792917,
+        "lng": -80.13314
+      },
+      {
+        "id": "tm_1797326599254_jy8f",
+        "title": {
+          "en": "Dance Through The Ages: Holiday Extravaganza",
+          "es": "Dance Through The Ages: Holiday Extravaganza",
+          "pt": "Dance Through The Ages: Holiday Extravaganza",
+          "fr": "Dance Through The Ages: Holiday Extravaganza"
+        },
+        "date": "2026-12-20",
+        "venue": "Rose & Alfred Miniaci Performing Arts Center",
+        "address": "3100 Ray Ferrero Jr. Blvd., Ft Lauderdale, FL",
+        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fdance-through-the-ages-holiday-extravaganza-ft-lauderdale-florida-12-20-2026%2Fevent%2F0D006550A84B7557&utm_medium=affiliate",
+        "free": false,
+        "price": "",
+        "image": "https://s1.ticketm.net/dam/e/d49/69720e1d-b8db-4a5e-b635-8bbafa538d49_RETINA_PORTRAIT_16_9.jpg",
+        "description": {
+          "en": "Parking is available in the NSU Alvin Sherman Library parking garage for $1.00 per hour via PayByPhone.com App or kiosk located at the 1st floor elevators. Before you go to the show, visit MiniaciPAC.com/visit for more info on directions to the NSU campus, parking and FAQ. Use 3051 Ray Ferrero Jr Blvd, Davie, FL 33314 in your map or GPS app. · Starts 15:30 · Rose & Alfred Miniaci Performing Arts C",
+          "es": "El estacionamiento está disponible en el garaje de estacionamiento de la Biblioteca Alvin Sherman de NSU por $1.00 por hora a través de la aplicación PayByPhone.com o quiosco ubicado en los ascensores del piso 1. Antes de ir al espectáculo, visite MiniaciPAC.com/visit para más información sobre direcciones al campus de NSU, estacionamiento y preguntas frecuentes. Utilice 3051 Ray Ferrero Jr Blvd, Davie, FL 33314 en su mapa o aplicación GPS. · Comienza 15:30 · Rose & Alfred Miniaci Performing Arts C",
+          "pt": "Estacionamento disponível na garagem de estacionamento da Biblioteca Alvin Sherman da NSU por $1.00 por hora através do aplicativo PayByPhone.com ou quiosque localizado nos elevadores do primeiro andar. Antes de ir ao show, visite MiniaciPAC.com/visit para mais informações sobre direções para o campus da NSU, estacionamento e perguntas frequentes. Use 3051 Ray Ferrero Jr Blvd, Davie, FL 33314 no seu mapa ou aplicativo GPS. · Começa 15:30 · Rose & Alfred Miniaci Performing Arts C",
+          "fr": "Le stationnement est disponible au garage de stationnement de la Bibliothèque Alvin Sherman de NSU pour $1.00 par heure via l'application PayByPhone.com ou le kiosque situé aux ascenseurs du 1er étage. Avant d'aller au spectacle, visitez MiniaciPAC.com/visit pour plus d'informations sur les directions vers le campus de NSU, le stationnement et les FAQ. Utilisez 3051 Ray Ferrero Jr Blvd, Davie, FL 33314 sur votre carte ou votre application GPS. · Commence 15:30 · Rose & Alfred Miniaci Performing Arts C"
+        },
+        "source": "Ticketmaster",
+        "category": "arts",
+        "lat": 26.0884017,
+        "lng": -80.2461624
       }
     ]
   },
@@ -5041,12 +4653,12 @@
     ]
   },
   "advisories": {
-    "fetchedAt": "2026-12-14T03:09:12.625Z",
+    "fetchedAt": "2026-12-15T09:23:44.926Z",
     "items": [
       {
-        "id": "nws_urn-oid-2.49.0.1.840.0.d7320bdf5618ea84ba15a130733a668685941773.002.1",
+        "id": "nws_urn-oid-2.49.0.1.840.0.958ef74001d27919c795499d3f0eb5fdaaf9b8f4.001.1",
         "type": "weather",
-        "severity": "moderate",
+        "severity": "minor",
         "title": {
           "en": "Rip Current Statement",
           "es": "Aviso de Corrientes de Resaca",
@@ -5054,15 +4666,15 @@
           "fr": "Avis de Courants de Baïn"
         },
         "detail": {
-          "en": "* WHAT...Dangerous rip currents.\n\n* WHERE...Coastal Miami Dade County.\n\n* WHEN...Through Tuesday morning.\n\n* IMPACTS...Rip currents can sweep even the best swimmers away\nfrom shore into deeper water.",
-          "es": "* QUÉ...Corrientes de resaca peligrosas.\n\n* DÓNDE...Zona costera del Condado de Miami-Dade.\n\n* CUÁNDO...Hasta la mañana del martes.\n\n* IMPACTOS...Las corrientes de resaca pueden arrastrar incluso a los mejores nadadores lejos de la orilla hacia aguas más profundas.",
-          "pt": "* O QUÊ...Correntes de ressaca perigosas.\n\n* ONDE...Zona costeira do Condado de Miami-Dade.\n\n* QUANDO...Até terça-feira de manhã.\n\n* IMPACTOS...As correntes de ressaca podem arrastar até mesmo os melhores nadadores para longe da costa em direção a águas mais profundas.",
-          "fr": "* QUOI...Courants de retour dangereux.\n\n* OÙ...Région côtière du comté de Miami-Dade.\n\n* QUAND...Jusqu'à mardi matin.\n\n* IMPACTS...Les courants de retour peuvent entraîner même les meilleurs nageurs loin du rivage vers des eaux plus profondes."
+          "en": "The Rip Current Statement has been cancelled and is no longer in effect.",
+          "es": "La Declaración de Corriente de Resaca ha sido cancelada y ya no está en vigor.",
+          "pt": "O Aviso de Corrente de Retorno foi cancelado e não está mais em vigor.",
+          "fr": "L'Avis de Courant de Retour a été annulé et n'est plus en vigueur."
         },
         "source": "National Weather Service",
-        "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.d7320bdf5618ea84ba15a130733a668685941773.002.1",
-        "effectiveAt": "2026-12-13T17:13:00-05:00",
-        "expiresAt": "2026-12-14T06:15:00.000Z"
+        "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.958ef74001d27919c795499d3f0eb5fdaaf9b8f4.001.1",
+        "effectiveAt": "2026-12-15T02:21:00-05:00",
+        "expiresAt": "2026-12-15T07:36:16.000Z"
       }
     ]
   }
