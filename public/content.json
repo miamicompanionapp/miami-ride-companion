@@ -1,45 +1,32 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-15T09:23:46.994Z",
+    "lastUpdated": "2026-12-16T05:31:12.252Z",
     "publishedBy": "daily-refresh[bot]",
     "version": "1.0.0"
   },
   "weather": {
-    "fetchedAt": "2026-12-15T09:23:44.925Z",
+    "fetchedAt": "2026-12-16T05:31:11.074Z",
     "current": {
-      "temp_f": 76,
-      "feels_f": 81,
+      "temp_f": 66,
+      "feels_f": 67,
       "description": {
         "en": "Current conditions",
         "es": "Condiciones actuales",
         "pt": "Condições atuais",
         "fr": "Conditions actuelles"
       },
-      "humidity": 93,
-      "wind_mph": 13,
-      "rain_chance": 70,
-      "weathercode": 3
+      "humidity": 95,
+      "wind_mph": 10,
+      "rain_chance": 85,
+      "weathercode": 63
     },
     "forecast": [
       {
-        "date": "2026-12-15",
-        "high_f": 79,
-        "low_f": 66,
-        "weathercode": 63,
-        "rain_chance": 70,
-        "description": {
-          "en": "Moderate rain",
-          "es": "Lluvia moderada",
-          "pt": "Chuva moderada",
-          "fr": "Pluie modérée"
-        }
-      },
-      {
         "date": "2026-12-16",
-        "high_f": 69,
-        "low_f": 57,
+        "high_f": 67,
+        "low_f": 56,
         "weathercode": 63,
-        "rain_chance": 97,
+        "rain_chance": 85,
         "description": {
           "en": "Moderate rain",
           "es": "Lluvia moderada",
@@ -49,23 +36,36 @@
       },
       {
         "date": "2026-12-17",
-        "high_f": 73,
-        "low_f": 70,
-        "weathercode": 81,
-        "rain_chance": 89,
+        "high_f": 75,
+        "low_f": 67,
+        "weathercode": 65,
+        "rain_chance": 84,
         "description": {
-          "en": "Moderate showers",
-          "es": "Chubascos moderados",
-          "pt": "Aguaceiros moderados",
-          "fr": "Averses modérées"
+          "en": "Heavy rain",
+          "es": "Lluvia intensa",
+          "pt": "Chuva forte",
+          "fr": "Pluie forte"
         }
       },
       {
         "date": "2026-12-18",
         "high_f": 76,
-        "low_f": 71,
-        "weathercode": 55,
-        "rain_chance": 47,
+        "low_f": 74,
+        "weathercode": 51,
+        "rain_chance": 25,
+        "description": {
+          "en": "Light drizzle",
+          "es": "Llovizna ligera",
+          "pt": "Chuvisco leve",
+          "fr": "Bruine légère"
+        }
+      },
+      {
+        "date": "2026-12-19",
+        "high_f": 81,
+        "low_f": 69,
+        "weathercode": 53,
+        "rain_chance": 16,
         "description": {
           "en": "Partly cloudy",
           "es": "Parcialmente nublado",
@@ -74,163 +74,163 @@
         }
       },
       {
-        "date": "2026-12-19",
-        "high_f": 81,
-        "low_f": 70,
-        "weathercode": 80,
-        "rain_chance": 18,
+        "date": "2026-12-20",
+        "high_f": 72,
+        "low_f": 64,
+        "weathercode": 3,
+        "rain_chance": 2,
         "description": {
-          "en": "Rain showers",
-          "es": "Chubascos",
-          "pt": "Aguaceiros",
-          "fr": "Averses"
+          "en": "Overcast",
+          "es": "Nublado",
+          "pt": "Encoberto",
+          "fr": "Couvert"
         }
       }
     ],
     "hourly": [
       {
-        "hour": "04:00",
-        "temp_f": 76,
-        "weathercode": 3,
-        "rain_chance": 5
-      },
-      {
-        "hour": "05:00",
-        "temp_f": 76,
-        "weathercode": 3,
-        "rain_chance": 2
-      },
-      {
-        "hour": "06:00",
-        "temp_f": 76,
-        "weathercode": 3,
-        "rain_chance": 4
-      },
-      {
-        "hour": "07:00",
-        "temp_f": 76,
-        "weathercode": 3,
-        "rain_chance": 4
-      },
-      {
-        "hour": "08:00",
-        "temp_f": 77,
-        "weathercode": 3,
-        "rain_chance": 5
-      },
-      {
-        "hour": "09:00",
-        "temp_f": 78,
-        "weathercode": 3,
-        "rain_chance": 17
-      },
-      {
-        "hour": "10:00",
-        "temp_f": 78,
-        "weathercode": 3,
-        "rain_chance": 24
-      },
-      {
-        "hour": "11:00",
-        "temp_f": 79,
-        "weathercode": 3,
-        "rain_chance": 20
-      },
-      {
-        "hour": "12:00",
-        "temp_f": 79,
-        "weathercode": 3,
-        "rain_chance": 48
-      },
-      {
-        "hour": "13:00",
-        "temp_f": 79,
-        "weathercode": 3,
-        "rain_chance": 49
-      },
-      {
-        "hour": "14:00",
-        "temp_f": 78,
-        "weathercode": 51,
-        "rain_chance": 55
-      },
-      {
-        "hour": "15:00",
-        "temp_f": 71,
-        "weathercode": 63,
-        "rain_chance": 65
-      },
-      {
-        "hour": "16:00",
-        "temp_f": 70,
-        "weathercode": 63,
-        "rain_chance": 63
-      },
-      {
-        "hour": "17:00",
-        "temp_f": 68,
-        "weathercode": 63,
-        "rain_chance": 63
-      },
-      {
-        "hour": "18:00",
-        "temp_f": 69,
-        "weathercode": 61,
-        "rain_chance": 58
-      },
-      {
-        "hour": "19:00",
-        "temp_f": 69,
-        "weathercode": 3,
-        "rain_chance": 67
-      },
-      {
-        "hour": "20:00",
-        "temp_f": 68,
-        "weathercode": 53,
-        "rain_chance": 68
-      },
-      {
-        "hour": "21:00",
-        "temp_f": 67,
-        "weathercode": 3,
-        "rain_chance": 54
-      },
-      {
-        "hour": "22:00",
-        "temp_f": 66,
-        "weathercode": 63,
-        "rain_chance": 47
-      },
-      {
-        "hour": "23:00",
-        "temp_f": 66,
-        "weathercode": 63,
-        "rain_chance": 70
-      },
-      {
         "hour": "00:00",
         "temp_f": 66,
         "weathercode": 63,
-        "rain_chance": 89
+        "rain_chance": 85
       },
       {
         "hour": "01:00",
         "temp_f": 66,
-        "weathercode": 61,
-        "rain_chance": 92
+        "weathercode": 63,
+        "rain_chance": 73
       },
       {
         "hour": "02:00",
-        "temp_f": 63,
-        "weathercode": 61,
-        "rain_chance": 97
+        "temp_f": 66,
+        "weathercode": 3,
+        "rain_chance": 81
       },
       {
         "hour": "03:00",
+        "temp_f": 66,
+        "weathercode": 3,
+        "rain_chance": 63
+      },
+      {
+        "hour": "04:00",
+        "temp_f": 66,
+        "weathercode": 3,
+        "rain_chance": 76
+      },
+      {
+        "hour": "05:00",
+        "temp_f": 65,
+        "weathercode": 51,
+        "rain_chance": 54
+      },
+      {
+        "hour": "06:00",
+        "temp_f": 64,
+        "weathercode": 3,
+        "rain_chance": 21
+      },
+      {
+        "hour": "07:00",
         "temp_f": 62,
-        "weathercode": 55,
-        "rain_chance": 85
+        "weathercode": 51,
+        "rain_chance": 11
+      },
+      {
+        "hour": "08:00",
+        "temp_f": 60,
+        "weathercode": 3,
+        "rain_chance": 8
+      },
+      {
+        "hour": "09:00",
+        "temp_f": 59,
+        "weathercode": 51,
+        "rain_chance": 14
+      },
+      {
+        "hour": "10:00",
+        "temp_f": 57,
+        "weathercode": 51,
+        "rain_chance": 10
+      },
+      {
+        "hour": "11:00",
+        "temp_f": 57,
+        "weathercode": 3,
+        "rain_chance": 6
+      },
+      {
+        "hour": "12:00",
+        "temp_f": 58,
+        "weathercode": 3,
+        "rain_chance": 4
+      },
+      {
+        "hour": "13:00",
+        "temp_f": 59,
+        "weathercode": 3,
+        "rain_chance": 7
+      },
+      {
+        "hour": "14:00",
+        "temp_f": 60,
+        "weathercode": 3,
+        "rain_chance": 7
+      },
+      {
+        "hour": "15:00",
+        "temp_f": 60,
+        "weathercode": 53,
+        "rain_chance": 7
+      },
+      {
+        "hour": "16:00",
+        "temp_f": 61,
+        "weathercode": 51,
+        "rain_chance": 7
+      },
+      {
+        "hour": "17:00",
+        "temp_f": 63,
+        "weathercode": 51,
+        "rain_chance": 9
+      },
+      {
+        "hour": "18:00",
+        "temp_f": 64,
+        "weathercode": 3,
+        "rain_chance": 7
+      },
+      {
+        "hour": "19:00",
+        "temp_f": 65,
+        "weathercode": 51,
+        "rain_chance": 2
+      },
+      {
+        "hour": "20:00",
+        "temp_f": 66,
+        "weathercode": 3,
+        "rain_chance": 2
+      },
+      {
+        "hour": "21:00",
+        "temp_f": 66,
+        "weathercode": 3,
+        "rain_chance": 2
+      },
+      {
+        "hour": "22:00",
+        "temp_f": 67,
+        "weathercode": 3,
+        "rain_chance": 3
+      },
+      {
+        "hour": "23:00",
+        "temp_f": 67,
+        "weathercode": 3,
+        "rain_chance": 3
       }
     ]
   },
@@ -2512,32 +2512,6 @@
         "category": "community"
       },
       {
-        "id": "tm_1796965853231_nd2r",
-        "title": {
-          "en": "Slow Burn Theatre Co: Charlie and the Chocolate Factory - Smart Stage",
-          "es": "Slow Burn Theatre Co: Charlie y la Fábrica de Chocolate - Smart Stage",
-          "pt": "Slow Burn Theatre Co: Charlie e a Fábrica de Chocolate - Smart Stage",
-          "fr": "Slow Burn Theatre Co: Charlie et l'Usine de Chocolat - Smart Stage"
-        },
-        "date": "2026-12-15",
-        "venue": "Amaturo Theater at Broward Center",
-        "address": "201 SW 5th Avenue, Ft Lauderdale, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fslow-burn-theatre-co-charlie-and-ft-lauderdale-florida-12-15-2026%2Fevent%2F0D0064B2AECC759C&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/a/af7/831bd0b4-083f-4f48-a93f-2573b31a5af7_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "Young Charlie Bucket can hardly contain his excitement when he finds a coveted Golden Ticket to tour the mysterious Willy Wonka Chocolate Factory. Inside, he and the other winners step into a world of pure imagination, where every sweet surprise is bigger than they dreamed, including chocolate waterfalls, nutty squirrels and a great glass elevator. As they compete for Wonka's grand prize, each chi",
-          "es": "El joven Charlie Bucket apenas puede contener su emoción cuando encuentra un codiciado Boleto Dorado para visitar la misteriosa Fábrica de Chocolate de Willy Wonka. Adentro, él y los otros ganadores entran en un mundo de pura imaginación, donde cada sorpresa dulce es más grande de lo que soñaron, incluyendo cascadas de chocolate, ardillas locas y un gran ascensor de vidrio. Mientras compiten por el gran premio de Wonka, cada niño",
-          "pt": "O jovem Charlie Bucket mal consegue conter sua emoção quando encontra um cobiçado Bilhete Dourado para visitar a misteriosa Fábrica de Chocolate de Willy Wonka. Dentro dela, ele e os outros vencedores entram em um mundo de pura imaginação, onde cada surpresa doce é maior do que sonharam, incluindo cascatas de chocolate, esquilos malucos e um grande elevador de vidro. Enquanto competem pelo grande prêmio de Wonka, cada criança",
-          "fr": "Le jeune Charlie Bucket peut à peine contenir son excitation lorsqu'il trouve un précieux Ticket Doré pour visiter la mystérieuse Chocolaterie de Willy Wonka. À l'intérieur, lui et les autres gagnants entrent dans un monde de pure imagination, où chaque surprise sucrée est plus grande que leurs rêves, y compris des cascades de chocolat, des écureuils fous et un grand ascenseur de verre. Alors qu'ils concourent pour le grand prix de Wonka, chaque enfant"
-        },
-        "source": "Ticketmaster",
-        "category": "arts",
-        "lat": 26.1193,
-        "lng": -80.149426
-      },
-      {
         "id": "rss_1797051579707_upcz",
         "title": {
           "en": "Island City Stage presents Grey Gardens (The Musical) 1/14/27 – 2/14/27",
@@ -2586,84 +2560,6 @@
         },
         "source": "Soul of Miami",
         "category": "music"
-      },
-      {
-        "id": "tm_1797051580297_xukg",
-        "title": {
-          "en": "PRECIOUS PACE: THE NUTCRACKER",
-          "es": "PRECIOUS PACE: EL CASCANUECES",
-          "pt": "PRECIOUS PACE: O QUEBRA-NOZES",
-          "fr": "PRECIOUS PACE: LE CASSE-NOISETTE"
-        },
-        "date": "2026-12-15",
-        "venue": "Rose & Alfred Miniaci Performing Arts Center",
-        "address": "3100 Ray Ferrero Jr. Blvd., Ft Lauderdale, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fprecious-pace-the-nutcracker-ft-lauderdale-florida-12-15-2026%2Fevent%2F0D00654FA6666571&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/e/a25/dbe7a9d9-2d2c-49d6-8486-8ed55c8afa25_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "Parking is available in the NSU Alvin Sherman Library parking garage for $1.00 per hour via PayByPhone.com App or kiosk located at the 1st floor elevators. Before you go to the show, visit MiniaciPAC.com/visit for more info on directions to the NSU campus, parking and FAQ. Use 3051 Ray Ferrero Jr Blvd, Davie, FL 33314 in your map or GPS app. · Starts 19:00 · Rose & Alfred Miniaci Performing Arts C",
-          "es": "El estacionamiento está disponible en el garaje de estacionamiento de la Biblioteca Alvin Sherman de NSU por $1.00 por hora a través de la aplicación PayByPhone.com o quiosco ubicado en los ascensores del piso 1. Antes de ir al espectáculo, visite MiniaciPAC.com/visit para más información sobre direcciones al campus de NSU, estacionamiento y preguntas frecuentes. Utilice 3051 Ray Ferrero Jr Blvd, Davie, FL 33314 en su mapa o aplicación GPS. · Comienza 19:00 · Rose & Alfred Miniaci Performing Arts C",
-          "pt": "Estacionamento disponível no garagem de estacionamento da Biblioteca Alvin Sherman da NSU por $1,00 por hora através do App PayByPhone.com ou quiosque localizado nos elevadores do 1º andar. Antes de ir ao show, visite MiniaciPAC.com/visit para mais informações sobre direções para o campus da NSU, estacionamento e perguntas frequentes. Use 3051 Ray Ferrero Jr Blvd, Davie, FL 33314 no seu mapa ou aplicativo GPS. · Começa 19:00 · Rose & Alfred Miniaci Performing Arts C",
-          "fr": "Le stationnement est disponible au garage de stationnement de la Bibliothèque Alvin Sherman de la NSU pour 1,00 $ par heure via l'application PayByPhone.com ou le kiosque situé aux ascenseurs du 1er étage. Avant d'aller au spectacle, visitez MiniaciPAC.com/visit pour plus d'informations sur les directions du campus NSU, le stationnement et les FAQ. Utilisez 3051 Ray Ferrero Jr Blvd, Davie, FL 33314 sur votre carte ou application GPS. · Commence 19:00 · Rose & Alfred Miniaci Performing Arts C"
-        },
-        "source": "Ticketmaster",
-        "category": "arts",
-        "lat": 26.0884017,
-        "lng": -80.2461624
-      },
-      {
-        "id": "tm_1797051580297_tuna",
-        "title": {
-          "en": "World Team Tennis: New York Empire at Florida Flamingos",
-          "es": "Tenis de Equipo Mundial: Imperio de Nueva York contra Flamencos de Florida",
-          "pt": "Tênis em Equipe Mundial: Império de Nova York contra Flamingos da Flórida",
-          "fr": "Tennis en Équipe Mondiale: Empire de New York contre Flamants de Floride"
-        },
-        "date": "2026-12-15",
-        "venue": "Amerant Bank Arena",
-        "address": "1 Panther Parkway, Sunrise, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fevent%2FZ7r9jZ1AAvJba&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/c/093/c74cfd95-af21-4e64-9f85-47677b951093_105651_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "Sports · Miscellaneous · Starts 19:00 · Amerant Bank Arena",
-          "es": "Deportes · Misceláneos · Comienza 19:00 · Amerant Bank Arena",
-          "pt": "Esportes · Miscellaneous · Começa 19:00 · Amerant Bank Arena",
-          "fr": "Sports · Divers · Commence 19:00 · Amerant Bank Arena"
-        },
-        "source": "Ticketmaster",
-        "category": "sports",
-        "lat": 26.238701,
-        "lng": -80.370499
-      },
-      {
-        "id": "tm_1797051580297_7q4q",
-        "title": {
-          "en": "Death Becomes Her (Touring)",
-          "es": "Death Becomes Her (Gira)",
-          "pt": "Death Becomes Her (Turnê)",
-          "fr": "Death Becomes Her (Tournée)"
-        },
-        "date": "2026-12-15",
-        "venue": "Au-Rene Theater at the Broward Center",
-        "address": "201 SW 5th Avenue, Ft Lauderdale, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fdeath-becomes-her-touring-ft-lauderdale-florida-12-15-2026%2Fevent%2F0D00651BD7A2AD85&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/a/247/0d5e0eb9-b130-418a-878f-53bf08b55247_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "Some people will do anything to look eternally fabulous. But famous actress Madeline Ashton and her best frenemy Helen Sharp are about to go too far... thanks to a mysterious woman named Viola Van Horn and a secret potion that's to die for. DEATH BECOMES HER is the Tony Award® -winning drop-dead hilarious new musical comedy based on the classic 1992 film with direction and choreography by Tony win",
-          "es": "Algunos harán cualquier cosa para verse eternamente fabulosos. Pero la famosa actriz Madeline Ashton y su mejor enemiga Helen Sharp están a punto de llegar demasiado lejos... gracias a una mujer misteriosa llamada Viola Van Horn y una poción secreta que muere por. DEATH BECOMES HER es el musical de comedia ganador del Premio Tony® hilarante y mortal basado en la película clásica de 1992 con dirección y coreografía de Tony win",
-          "pt": "Algumas pessoas farão qualquer coisa para parecer eternamente fabulosas. Mas a famosa atriz Madeline Ashton e sua maior rival Helen Sharp estão prestes a ir longe demais... graças a uma mulher misteriosa chamada Viola Van Horn e uma poção secreta que morreria por. DEATH BECOMES HER é o musical de comédia vencedor do Tony Award® hilariante e de tirar o fôlego baseado no clássico filme de 1992 com direção e coreografia de Tony win",
-          "fr": "Certaines personnes feront n'importe quoi pour rester éternellement fabuleuses. Mais la célèbre actrice Madeline Ashton et sa meilleure ennemie Helen Sharp sont sur le point d'aller trop loin... grâce à une femme mystérieuse nommée Viola Van Horn et une potion secrète à mourir pour. DEATH BECOMES HER est la comédie musicale hilarante et mortelle gagnante du Tony Award® basée sur le film classique de 1992 avec la direction et la chorégraphie de Tony win"
-        },
-        "source": "Ticketmaster",
-        "category": "arts",
-        "lat": 26.1193,
-        "lng": -80.149426
       },
       {
         "id": "tm_1797051580297_p8hu",
@@ -3232,32 +3128,6 @@
         "category": "music"
       },
       {
-        "id": "tm_1797217678969_y842",
-        "title": {
-          "en": "Slow Burn Theatre Co: Roald Dahl's Charlie and the Chocolate Factory",
-          "es": "Slow Burn Theatre Co: Charlie y la Fábrica de Chocolate de Roald Dahl",
-          "pt": "Slow Burn Theatre Co: Charlie e a Fábrica de Chocolate de Roald Dahl",
-          "fr": "Slow Burn Theatre Co: Charlie et la Chocolaterie de Roald Dahl"
-        },
-        "date": "2026-12-15",
-        "venue": "Amaturo Theater at Broward Center",
-        "address": "201 SW 5th Avenue, Ft Lauderdale, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fslow-burn-theatre-co-roald-dahls-ft-lauderdale-florida-12-15-2026%2Fevent%2F0D006437B449CCC1&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/a/af7/831bd0b4-083f-4f48-a93f-2573b31a5af7_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "This fantastical musical follows young Charlie Bucket and his Grandpa Joe as they join four other Golden Ticket winners to tour the magical and mysterious chocolate factory of eccentric \"Candy Man\" Willy Wonka. When the factory gates are opened, experience the lifechanging journey through a world of \"Pure Imagination,\" revealed with Wonka's army of curious \"Oompa-Loompas.\" Who will win the lifetim",
-          "es": "Este musical fantástico sigue a Charlie Bucket y su Abuelo Joe mientras se unen a otros cuatro ganadores de Golden Ticket para recorrer la fábrica de chocolate mágica y misteriosa del excéntrico \"Candy Man\" Willy Wonka. Cuando se abren las puertas de la fábrica, experimenta el viaje que cambia la vida a través de un mundo de \"Pura Imaginación\", revelado con el ejército de curiosos \"Oompa-Loompas\" de Wonka. ¿Quién ganará o",
-          "pt": "Este musical fantástico segue Charlie Bucket e seu Avô Joe enquanto se unem a outros quatro vencedores do Golden Ticket para fazer um passeio pela fábrica de chocolate mágica e misteriosa do excêntrico \"Candy Man\" Willy Wonka. Quando os portões da fábrica são abertos, experimente a jornada que muda vidas através de um mundo de \"Pura Imaginação\", revelado com o exército de curiosos \"Oompa-Loompas\" de Wonka. Quem vencerá a",
-          "fr": "Ce musical fantastique suit jeune Charlie Bucket et son Grand-père Joe alors qu'ils rejoignent quatre autres gagnants du Golden Ticket pour visiter l'usine de chocolat magique et mystérieuse de l'excentrique \"Candy Man\" Willy Wonka. Lorsque les portes de l'usine sont ouvertes, vivez le voyage qui change la vie à travers un monde d'\"Imagination Pure\", révélé par l'armée de curieux \"Oompa-Loompas\" de Wonka. Qui remportera"
-        },
-        "source": "Ticketmaster",
-        "category": "arts",
-        "lat": 26.1193,
-        "lng": -80.149426
-      },
-      {
         "id": "tm_1797217678969_y8db",
         "title": {
           "en": "Florida Panthers vs. Calgary Flames",
@@ -3622,32 +3492,6 @@
         "lng": -80.2791777
       },
       {
-        "id": "rss_1797326598808_1dsj",
-        "title": {
-          "en": "Leslie Odom Jr The Christmas Tour 12/15/26",
-          "es": "Leslie Odom Jr The Christmas Tour 12/15/26",
-          "pt": "Leslie Odom Jr The Christmas Tour 12/15/26",
-          "fr": "Leslie Odom Jr The Christmas Tour 12/15/26"
-        },
-        "date": "2026-12-15",
-        "venue": "Dreyfoos Hall at the Kravis Center",
-        "address": "701 Okeechobee Boulevard, West Palm Beach, Florida, 33401",
-        "url": "https://www.soulofmiami.org/2026/12/14/leslie-odom-jr-the-christmas-tour-12-15-26/",
-        "free": false,
-        "price": "$58",
-        "image": "",
-        "description": {
-          "en": "Leslie Odom, Jr.: The Christmas Tour comes to Dreyfoos Hall at the Kravis",
-          "es": "Leslie Odom, Jr.: The Christmas Tour llega a Dreyfoos Hall en el Kravis",
-          "pt": "Leslie Odom, Jr.: The Christmas Tour chega ao Dreyfoos Hall no Kravis",
-          "fr": "Leslie Odom, Jr.: The Christmas Tour arrive au Dreyfoos Hall du Kravis"
-        },
-        "source": "Soul of Miami",
-        "lat": 26.7069007,
-        "lng": -80.0600727,
-        "category": "music"
-      },
-      {
         "id": "rss_1797326598808_716g",
         "title": {
           "en": "5th Annual Bay Harbor Islands Arts Festival 1/17/27",
@@ -3750,6 +3594,160 @@
         "category": "arts",
         "lat": 26.0884017,
         "lng": -80.2461624
+      },
+      {
+        "id": "rss_1797399035827_nmci",
+        "title": {
+          "en": "Holiday Movie Night at Kaseya Center 12/22/26",
+          "es": "Noche de Película Navideña en Kaseya Center 12/22/26",
+          "pt": "Noite de Filme de Férias no Kaseya Center 12/22/26",
+          "fr": "Soirée Cinéma des Fêtes au Kaseya Center 12/22/26"
+        },
+        "date": "2026-12-22",
+        "venue": "Kaseya Center",
+        "address": "601 Biscayne Boulevard, Miami, Florida, 33132",
+        "url": "https://www.soulofmiami.org/2026/12/15/holiday-movie-night-at-kaseya-center-12-22-26/",
+        "free": true,
+        "price": "",
+        "image": "",
+        "description": {
+          "en": "Downtown Neighbors Alliance presents a free Holiday Movie Night at Kaseya Center, with a screening of Fred Claus in",
+          "es": "La Alianza de Vecinos del Centro presenta una Noche de Película Navideña gratuita en Kaseya Center, con una proyección de Fred Claus en",
+          "pt": "A Aliança de Vizinhos do Centro apresenta uma Noite de Filme de Férias gratuita no Kaseya Center, com uma exibição de Fred Claus em",
+          "fr": "L'Alliance des Voisins du Centre présente une Soirée Cinéma des Fêtes gratuite au Kaseya Center, avec une projection de Fred Claus en"
+        },
+        "source": "Soul of Miami",
+        "lat": 25.7813595,
+        "lng": -80.1879435,
+        "category": "arts"
+      },
+      {
+        "id": "tm_1797399036431_cecs",
+        "title": {
+          "en": "Slow Burn Theatre Co: Roald Dahl's Charlie and the Chocolate Factory",
+          "es": "Slow Burn Theatre Co: Charlie y la Fábrica de Chocolate de Roald Dahl",
+          "pt": "Slow Burn Theatre Co: Charlie e a Fábrica de Chocolate de Roald Dahl",
+          "fr": "Slow Burn Theatre Co: Charlie et la Chocolaterie de Roald Dahl"
+        },
+        "date": "2026-12-16",
+        "venue": "Amaturo Theater at Broward Center",
+        "address": "201 SW 5th Avenue, Ft Lauderdale, FL",
+        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fslow-burn-theatre-co-roald-dahls-ft-lauderdale-florida-12-16-2026%2Fevent%2F0D006437B44ECCD3&utm_medium=affiliate",
+        "free": false,
+        "price": "",
+        "image": "https://s1.ticketm.net/dam/a/af7/831bd0b4-083f-4f48-a93f-2573b31a5af7_RETINA_PORTRAIT_16_9.jpg",
+        "description": {
+          "en": "This fantastical musical follows young Charlie Bucket and his Grandpa Joe as they join four other Golden Ticket winners to tour the magical and mysterious chocolate factory of eccentric \"Candy Man\" Willy Wonka. When the factory gates are opened, experience the lifechanging journey through a world of \"Pure Imagination,\" revealed with Wonka's army of curious \"Oompa-Loompas.\" Who will win the lifetim",
+          "es": "Este musical fantástico sigue al joven Charlie Bucket y su Abuelo Joe mientras se unen a otros cuatro ganadores de Boletos Dorados para recorrer la mágica y misteriosa fábrica de chocolate del excéntrico \"Hombre de Caramelo\" Willy Wonka. Cuando se abren las puertas de la fábrica, experimenta el viaje que cambia vidas a través de un mundo de \"Pura Imaginación\", revelado con el ejército de curiosos \"Oompa-Loompas\" de Wonka. ¿Quién ganará el",
+          "pt": "Este musical fantástico segue o jovem Charlie Bucket e seu Avô Joe enquanto se unem a outros quatro vencedores do Bilhete Dourado para fazer um tour pela mágica e misteriosa fábrica de chocolate do excêntrico \"Homem de Doces\" Willy Wonka. Quando os portões da fábrica se abrem, experimente a jornada que muda vidas através de um mundo de \"Pura Imaginação\", revelado com o exército de curiosos \"Oompa-Loompas\" de Wonka. Quem ganhará o",
+          "fr": "Cette comédie musicale fantastique suit le jeune Charlie Bucket et son Grand-père Joe alors qu'ils rejoignent quatre autres gagnants du Ticket d'Or pour visiter l'usine de chocolat magique et mystérieuse de l'excentrique \"Monsieur Bonbon\" Willy Wonka. Lorsque les portes de l'usine s'ouvrent, vivez le voyage qui change une vie à travers un monde d'\"Imagination Pure\", révélé par l'armée curieuse des \"Oompas-Loompas\" de Wonka. Qui gagnera la"
+        },
+        "source": "Ticketmaster",
+        "category": "arts",
+        "lat": 26.1193,
+        "lng": -80.149426
+      },
+      {
+        "id": "tm_1797399036431_rloc",
+        "title": {
+          "en": "Death Becomes Her (Touring)",
+          "es": "La Muerte le Sienta Bien (Gira)",
+          "pt": "A Morte Lhe Cai Bem (Turnê)",
+          "fr": "La Mort lui va si bien (Tournée)"
+        },
+        "date": "2026-12-16",
+        "venue": "Au-Rene Theater at the Broward Center",
+        "address": "201 SW 5th Avenue, Ft Lauderdale, FL",
+        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fdeath-becomes-her-touring-ft-lauderdale-florida-12-16-2026%2Fevent%2F0D00651BD7A9AD9B&utm_medium=affiliate",
+        "free": false,
+        "price": "",
+        "image": "https://s1.ticketm.net/dam/a/247/0d5e0eb9-b130-418a-878f-53bf08b55247_RETINA_PORTRAIT_16_9.jpg",
+        "description": {
+          "en": "Some people will do anything to look eternally fabulous. But famous actress Madeline Ashton and her best frenemy Helen Sharp are about to go too far... thanks to a mysterious woman named Viola Van Horn and a secret potion that's to die for. DEATH BECOMES HER is the Tony Award® -winning drop-dead hilarious new musical comedy based on the classic 1992 film with direction and choreography by Tony win",
+          "es": "Algunas personas harán cualquier cosa para verse eternamente fabulosas. Pero la famosa actriz Madeline Ashton y su mejor enemiga Helen Sharp están a punto de llegar demasiado lejos... gracias a una mujer misteriosa llamada Viola Van Horn y una poción secreta que es para morirse. DEATH BECOMES HER es la comedia musical ganadora del Premio Tony® hilarante e irreverente basada en la película clásica de 1992 con dirección y coreografía de Tony",
+          "pt": "Algumas pessoas farão qualquer coisa para parecer eternamente fabulosas. Mas a famosa atriz Madeline Ashton e sua melhor inimiga Helen Sharp estão prestes a ir longe demais... graças a uma mulher misteriosa chamada Viola Van Horn e uma poção secreta que é de morrer. DEATH BECOMES HER é a comédia musical vencedora do Tony Award® hilarante baseada no filme clássico de 1992 com direção e coreografia de Tony",
+          "fr": "Certaines personnes feront n'importe quoi pour rester éternellement fabuleuses. Mais la célèbre actrice Madeline Ashton et sa meilleure ennemie Helen Sharp sont sur le point d'aller trop loin... grâce à une femme mystérieuse nommée Viola Van Horn et une potion secrète à tomber raide morte. DEATH BECOMES HER est la comédie musicale primée aux Tony Awards® hilarante basée sur le film classique de 1992 avec la direction et la chorégraphie de Tony"
+        },
+        "source": "Ticketmaster",
+        "category": "arts",
+        "lat": 26.1193,
+        "lng": -80.149426
+      },
+      {
+        "id": "tm_1797399036431_fld7",
+        "title": {
+          "en": "Conep",
+          "es": "Conep",
+          "pt": "Conep",
+          "fr": "Conep"
+        },
+        "date": "2026-12-17",
+        "venue": "LIV Nightclub Miami",
+        "address": "4441 Collins Ave, Miami Beach, FL",
+        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fconep-liv-nightclub-miami-tickets%2F15116973&utm_medium=affiliate",
+        "free": false,
+        "price": "",
+        "image": "https://s1.ticketm.net/dam/c/df8/81eadad8-4449-412e-a2b1-3d8bbb78edf8_106181_RETINA_PORTRAIT_16_9.jpg",
+        "description": {
+          "en": "This event is 21 and over. Any ticket holder unable to present valid identification indicating that they are at least 21 years of age will not be admitted to this event, and will not be eligible for a refund. · Starts 23:00 · LIV Nightclub Miami",
+          "es": "Este evento es solo para mayores de 21 años. Cualquier titular de entrada que no pueda presentar una identificación válida que indique que tiene al menos 21 años no será admitido en este evento y no será elegible para un reembolso. · Comienza 23:00 · LIV Nightclub Miami",
+          "pt": "Este evento é apenas para maiores de 21 anos. Qualquer titular de ingresso incapaz de apresentar uma identificação válida indicando que tem pelo menos 21 anos não será admitido neste evento e não será elegível para reembolso. · Começa 23:00 · LIV Nightclub Miami",
+          "fr": "Cet événement est réservé aux 21 ans et plus. Tout titulaire de billet incapable de présenter une pièce d'identité valide indiquant qu'il a au moins 21 ans ne sera pas admis à cet événement et ne sera pas éligible à un remboursement. · Commence 23:00 · LIV Nightclub Miami"
+        },
+        "source": "Ticketmaster",
+        "category": "music",
+        "lat": 25.817805,
+        "lng": -80.122143
+      },
+      {
+        "id": "tm_1797399036431_2nh2",
+        "title": {
+          "en": "Miami HEAT vs. Sacramento Kings (PEANUTS Night)",
+          "es": "Miami HEAT vs. Sacramento Kings (Noche de MANÍ)",
+          "pt": "Miami HEAT vs. Sacramento Kings (Noite do AMENDOIM)",
+          "fr": "Miami HEAT vs. Sacramento Kings (Soirée CACAHUÈTE)"
+        },
+        "date": "2026-12-20",
+        "venue": "Kaseya Center",
+        "address": "601 Biscayne Blvd, Miami, FL",
+        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fmiami-heat-vs-sacramento-kings-peanuts-miami-florida-12-20-2026%2Fevent%2F0D00650C8EA23B5D&utm_medium=affiliate",
+        "free": false,
+        "price": "",
+        "image": "https://s1.ticketm.net/dam/a/599/f9331497-7667-4f9d-9d26-d144cb25a599_1339911_RETINA_PORTRAIT_16_9.jpg",
+        "description": {
+          "en": "Sports · Basketball · Starts 18:00 · Kaseya Center",
+          "es": "Deportes · Baloncesto · Comienza 18:00 · Kaseya Center",
+          "pt": "Esportes · Basquete · Começa 18:00 · Kaseya Center",
+          "fr": "Sports · Basketball · Commence 18:00 · Kaseya Center"
+        },
+        "source": "Ticketmaster",
+        "category": "sports",
+        "lat": 25.781232,
+        "lng": -80.187805
+      },
+      {
+        "id": "cp_1797399036937_3tv5",
+        "title": {
+          "en": "CURE Auto Insurance Boca Raton Bowl Pep Rally",
+          "es": "Mitin de Animación del CURE Auto Insurance Boca Raton Bowl",
+          "pt": "Comício de Animação do CURE Auto Insurance Boca Raton Bowl",
+          "fr": "Rassemblement d'Animation du CURE Auto Insurance Boca Raton Bowl"
+        },
+        "date": "2026-12-17",
+        "venue": "Mizner Park Amphitheater",
+        "address": "590 Plaza Real  BOCA RATON FL 33432",
+        "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=27",
+        "free": false,
+        "price": "",
+        "image": "",
+        "description": {
+          "en": "https://myboca.us/calendar.aspx?EID=16524",
+          "es": "https://myboca.us/calendar.aspx?EID=16524",
+          "pt": "https://myboca.us/calendar.aspx?EID=16524",
+          "fr": "https://myboca.us/calendar.aspx?EID=16524"
+        },
+        "source": "Boca Raton",
+        "category": "community"
       }
     ]
   },
@@ -4653,29 +4651,7 @@
     ]
   },
   "advisories": {
-    "fetchedAt": "2026-12-15T09:23:44.926Z",
-    "items": [
-      {
-        "id": "nws_urn-oid-2.49.0.1.840.0.958ef74001d27919c795499d3f0eb5fdaaf9b8f4.001.1",
-        "type": "weather",
-        "severity": "minor",
-        "title": {
-          "en": "Rip Current Statement",
-          "es": "Aviso de Corrientes de Resaca",
-          "pt": "Aviso de Correntes de Retorno",
-          "fr": "Avis de Courants de Baïn"
-        },
-        "detail": {
-          "en": "The Rip Current Statement has been cancelled and is no longer in effect.",
-          "es": "La Declaración de Corriente de Resaca ha sido cancelada y ya no está en vigor.",
-          "pt": "O Aviso de Corrente de Retorno foi cancelado e não está mais em vigor.",
-          "fr": "L'Avis de Courant de Retour a été annulé et n'est plus en vigueur."
-        },
-        "source": "National Weather Service",
-        "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.958ef74001d27919c795499d3f0eb5fdaaf9b8f4.001.1",
-        "effectiveAt": "2026-12-15T02:21:00-05:00",
-        "expiresAt": "2026-12-15T07:36:16.000Z"
-      }
-    ]
+    "fetchedAt": "2026-12-16T05:31:11.074Z",
+    "items": []
   }
 }
