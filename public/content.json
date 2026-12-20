@@ -1,14 +1,14 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-19T16:28:27.717Z",
+    "lastUpdated": "2026-12-20T16:45:21.370Z",
     "publishedBy": "daily-refresh[bot]",
     "version": "1.0.0"
   },
   "weather": {
-    "fetchedAt": "2026-12-19T16:28:26.854Z",
+    "fetchedAt": "2026-12-20T16:45:20.794Z",
     "current": {
-      "temp_f": 65,
-      "feels_f": 63,
+      "temp_f": 67,
+      "feels_f": 67,
       "description": {
         "en": "Current conditions",
         "es": "Condiciones actuales",
@@ -16,28 +16,15 @@
         "fr": "Conditions actuelles"
       },
       "humidity": 79,
-      "wind_mph": 13,
-      "rain_chance": 19,
-      "weathercode": 2
+      "wind_mph": 7,
+      "rain_chance": 1,
+      "weathercode": 1
     },
     "forecast": [
       {
-        "date": "2026-12-19",
-        "high_f": 71,
-        "low_f": 55,
-        "weathercode": 51,
-        "rain_chance": 19,
-        "description": {
-          "en": "Light drizzle",
-          "es": "Llovizna ligera",
-          "pt": "Chuvisco leve",
-          "fr": "Bruine légère"
-        }
-      },
-      {
         "date": "2026-12-20",
-        "high_f": 68,
-        "low_f": 51,
+        "high_f": 71,
+        "low_f": 52,
         "weathercode": 3,
         "rain_chance": 1,
         "description": {
@@ -49,23 +36,36 @@
       },
       {
         "date": "2026-12-21",
-        "high_f": 76,
-        "low_f": 61,
-        "weathercode": 51,
-        "rain_chance": 13,
+        "high_f": 74,
+        "low_f": 62,
+        "weathercode": 3,
+        "rain_chance": 22,
         "description": {
-          "en": "Light drizzle",
-          "es": "Llovizna ligera",
-          "pt": "Chuvisco leve",
-          "fr": "Bruine légère"
+          "en": "Overcast",
+          "es": "Nublado",
+          "pt": "Encoberto",
+          "fr": "Couvert"
         }
       },
       {
         "date": "2026-12-22",
-        "high_f": 78,
-        "low_f": 74,
+        "high_f": 77,
+        "low_f": 68,
+        "weathercode": 65,
+        "rain_chance": 36,
+        "description": {
+          "en": "Heavy rain",
+          "es": "Lluvia intensa",
+          "pt": "Chuva forte",
+          "fr": "Pluie forte"
+        }
+      },
+      {
+        "date": "2026-12-23",
+        "high_f": 80,
+        "low_f": 76,
         "weathercode": 80,
-        "rain_chance": 26,
+        "rain_chance": 20,
         "description": {
           "en": "Rain showers",
           "es": "Chubascos",
@@ -74,11 +74,11 @@
         }
       },
       {
-        "date": "2026-12-23",
-        "high_f": 81,
-        "low_f": 75,
+        "date": "2026-12-24",
+        "high_f": 82,
+        "low_f": 67,
         "weathercode": 53,
-        "rain_chance": 17,
+        "rain_chance": 60,
         "description": {
           "en": "Partly cloudy",
           "es": "Parcialmente nublado",
@@ -90,147 +90,147 @@
     "hourly": [
       {
         "hour": "11:00",
-        "temp_f": 64,
-        "weathercode": 2,
+        "temp_f": 65,
+        "weathercode": 0,
         "rain_chance": 0
       },
       {
         "hour": "12:00",
-        "temp_f": 66,
-        "weathercode": 0,
-        "rain_chance": 0
-      },
-      {
-        "hour": "13:00",
-        "temp_f": 68,
-        "weathercode": 0,
-        "rain_chance": 0
-      },
-      {
-        "hour": "14:00",
-        "temp_f": 68,
-        "weathercode": 0,
-        "rain_chance": 0
-      },
-      {
-        "hour": "15:00",
         "temp_f": 67,
         "weathercode": 1,
         "rain_chance": 0
       },
       {
-        "hour": "16:00",
-        "temp_f": 66,
-        "weathercode": 1,
-        "rain_chance": 0
-      },
-      {
-        "hour": "17:00",
-        "temp_f": 64,
+        "hour": "13:00",
+        "temp_f": 68,
         "weathercode": 3,
         "rain_chance": 0
       },
       {
+        "hour": "14:00",
+        "temp_f": 70,
+        "weathercode": 3,
+        "rain_chance": 0
+      },
+      {
+        "hour": "15:00",
+        "temp_f": 71,
+        "weathercode": 3,
+        "rain_chance": 0
+      },
+      {
+        "hour": "16:00",
+        "temp_f": 70,
+        "weathercode": 3,
+        "rain_chance": 1
+      },
+      {
+        "hour": "17:00",
+        "temp_f": 67,
+        "weathercode": 3,
+        "rain_chance": 1
+      },
+      {
         "hour": "18:00",
-        "temp_f": 62,
+        "temp_f": 65,
         "weathercode": 3,
         "rain_chance": 0
       },
       {
         "hour": "19:00",
-        "temp_f": 61,
+        "temp_f": 64,
         "weathercode": 3,
         "rain_chance": 0
       },
       {
         "hour": "20:00",
-        "temp_f": 60,
+        "temp_f": 64,
         "weathercode": 3,
         "rain_chance": 0
       },
       {
         "hour": "21:00",
-        "temp_f": 59,
+        "temp_f": 63,
         "weathercode": 3,
         "rain_chance": 0
       },
       {
         "hour": "22:00",
-        "temp_f": 58,
+        "temp_f": 63,
         "weathercode": 3,
         "rain_chance": 0
       },
       {
         "hour": "23:00",
-        "temp_f": 56,
+        "temp_f": 63,
         "weathercode": 3,
         "rain_chance": 0
       },
       {
         "hour": "00:00",
-        "temp_f": 55,
-        "weathercode": 1,
-        "rain_chance": 0
+        "temp_f": 64,
+        "weathercode": 3,
+        "rain_chance": 1
       },
       {
         "hour": "01:00",
-        "temp_f": 54,
-        "weathercode": 1,
+        "temp_f": 65,
+        "weathercode": 3,
         "rain_chance": 0
       },
       {
         "hour": "02:00",
-        "temp_f": 54,
-        "weathercode": 1,
-        "rain_chance": 0
+        "temp_f": 64,
+        "weathercode": 3,
+        "rain_chance": 1
       },
       {
         "hour": "03:00",
-        "temp_f": 53,
-        "weathercode": 1,
-        "rain_chance": 0
+        "temp_f": 64,
+        "weathercode": 3,
+        "rain_chance": 1
       },
       {
         "hour": "04:00",
-        "temp_f": 52,
-        "weathercode": 0,
-        "rain_chance": 0
+        "temp_f": 63,
+        "weathercode": 3,
+        "rain_chance": 1
       },
       {
         "hour": "05:00",
-        "temp_f": 52,
-        "weathercode": 1,
-        "rain_chance": 0
+        "temp_f": 63,
+        "weathercode": 3,
+        "rain_chance": 1
       },
       {
         "hour": "06:00",
-        "temp_f": 51,
-        "weathercode": 3,
-        "rain_chance": 0
+        "temp_f": 62,
+        "weathercode": 2,
+        "rain_chance": 1
       },
       {
         "hour": "07:00",
-        "temp_f": 52,
-        "weathercode": 3,
-        "rain_chance": 0
+        "temp_f": 62,
+        "weathercode": 1,
+        "rain_chance": 1
       },
       {
         "hour": "08:00",
-        "temp_f": 53,
+        "temp_f": 63,
         "weathercode": 3,
-        "rain_chance": 0
+        "rain_chance": 2
       },
       {
         "hour": "09:00",
-        "temp_f": 56,
+        "temp_f": 67,
         "weathercode": 3,
-        "rain_chance": 0
+        "rain_chance": 3
       },
       {
         "hour": "10:00",
-        "temp_f": 60,
-        "weathercode": 2,
-        "rain_chance": 0
+        "temp_f": 69,
+        "weathercode": 3,
+        "rain_chance": 3
       }
     ]
   },
@@ -2128,32 +2128,6 @@
         "category": "community"
       },
       {
-        "id": "rss_1796770769167_8jnt",
-        "title": {
-          "en": "New World Symphony WALLCAST Sounds of the Season 12/19/26",
-          "es": "New World Symphony WALLCAST Sonidos de la Temporada 12/19/26",
-          "pt": "New World Symphony WALLCAST Sons da Estação 12/19/26",
-          "fr": "New World Symphony WALLCAST Sons de la Saison 12/19/26"
-        },
-        "date": "2026-12-19",
-        "venue": "SoundScape Park",
-        "address": "400 17th Street, Miami Beach, Florida, 33139",
-        "url": "https://www.soulofmiami.org/2026/12/08/new-world-symphony-wallcast-sounds-of-the-season-12-19-26/",
-        "free": true,
-        "price": "",
-        "image": "",
-        "description": {
-          "en": "The New World Symphony’s Sounds of the Season concert is broadcast live onto the 7,000-square-foot WALLCAST",
-          "es": "El concierto Sonidos de la Temporada de la New World Symphony se transmite en vivo en el WALLCAST de 7,000 pies cuadrados",
-          "pt": "O concerto Sons da Estação da New World Symphony é transmitido ao vivo no WALLCAST de 7.000 pés quadrados",
-          "fr": "Le concert Sons de la Saison du New World Symphony est diffusé en direct sur le WALLCAST de 7 000 pieds carrés"
-        },
-        "source": "Soul of Miami",
-        "lat": 25.7922597,
-        "lng": -80.1330316,
-        "category": "music"
-      },
-      {
         "id": "rss_1796770769167_heob",
         "title": {
           "en": "Las Olas Wine & Food Festival 4/23/27",
@@ -2175,32 +2149,6 @@
           "fr": "– $300 Le Festival du Vin et de la Gastronomie Las Olas revient vendredi, 23 avril 2027 en célébrant plus"
         },
         "source": "Soul of Miami",
-        "category": "community"
-      },
-      {
-        "id": "rss_1796868932807_umit",
-        "title": {
-          "en": "Frost Science December Laser Evening 12/19/26",
-          "es": "Frost Science Velada de Láser Diciembre 12/19/26",
-          "pt": "Frost Science Noite de Laser de Dezembro 12/19/26",
-          "fr": "Frost Science Soirée Laser Décembre 12/19/26"
-        },
-        "date": "2026-12-19",
-        "venue": "Phillip and Patricia Frost Museum of Science (Frost Planetarium)",
-        "address": "1101 Biscayne Blvd, Miami, Florida, 33132",
-        "url": "https://www.soulofmiami.org/2026/12/09/frost-science-december-laser-evening-12-19-26/",
-        "free": false,
-        "price": "$15",
-        "image": "",
-        "description": {
-          "en": "December’s Laser Evening lights up the 67-foot Frost Planetarium dome on Saturday,",
-          "es": "La Velada de Láser de diciembre ilumina la cúpula del Planetario Frost de 67 pies el sábado,",
-          "pt": "A Noite de Laser de dezembro ilumina o domo do Planetário Frost de 67 pés no sábado,",
-          "fr": "La Soirée Laser de décembre illumine le dôme du Planétarium Frost de 67 pieds le samedi,"
-        },
-        "source": "Soul of Miami",
-        "lat": 25.7853066,
-        "lng": -80.1878515,
         "category": "community"
       },
       {
@@ -2303,32 +2251,6 @@
         "source": "Soul of Miami",
         "lat": 25.7763327,
         "lng": -80.1334166,
-        "category": "community"
-      },
-      {
-        "id": "rss_1796965852740_wjpm",
-        "title": {
-          "en": "Seas and Greetings Final Weekend Fort Lauderdale 12/19/26",
-          "es": "Seas and Greetings Fin de Semana Final Fort Lauderdale 12/19/26",
-          "pt": "Seas and Greetings Fim de Semana Final Fort Lauderdale 12/19/26",
-          "fr": "Seas and Greetings Dernier Week-end Fort Lauderdale 12/19/26"
-        },
-        "date": "2026-12-19",
-        "venue": "Las Olas Oceanside Park The Loop",
-        "address": "3000 East Las Olas Boulevard, Fort Lauderdale, Florida, 33316",
-        "url": "https://www.soulofmiami.org/2026/12/10/seas-and-greetings-final-weekend-fort-lauderdale-12-19-26/",
-        "free": true,
-        "price": "",
-        "image": "",
-        "description": {
-          "en": "Seas and Greetings, presented by the Fort Lauderdale Beach Bid,",
-          "es": "Seas and Greetings, presentado por Fort Lauderdale Beach Bid,",
-          "pt": "Seas and Greetings, apresentado pelo Fort Lauderdale Beach Bid,",
-          "fr": "Seas and Greetings, présenté par Fort Lauderdale Beach Bid,"
-        },
-        "source": "Soul of Miami",
-        "lat": 26.119281,
-        "lng": -80.105149,
         "category": "community"
       },
       {
@@ -2532,318 +2454,6 @@
         "category": "music"
       },
       {
-        "id": "tm_1797217678969_y8db",
-        "title": {
-          "en": "Florida Panthers vs. Calgary Flames",
-          "es": "Florida Panthers vs. Calgary Flames",
-          "pt": "Florida Panthers vs. Calgary Flames",
-          "fr": "Florida Panthers vs. Calgary Flames"
-        },
-        "date": "2026-12-19",
-        "venue": "Amerant Bank Arena",
-        "address": "1 Panther Parkway, Sunrise, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fevent%2FZ7r9jZ1A7J483&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/a/abe/d0744d86-45bf-4bb5-b1c2-9b3d73d66abe_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "Sports · Hockey · Starts 13:00 · Amerant Bank Arena",
-          "es": "Deportes · Hockey · Comienza 13:00 · Amerant Bank Arena",
-          "pt": "Esportes · Hóquei · Começa 13:00 · Amerant Bank Arena",
-          "fr": "Sports · Hockey · Débute 13:00 · Amerant Bank Arena"
-        },
-        "source": "Ticketmaster",
-        "category": "sports",
-        "lat": 26.238701,
-        "lng": -80.370499
-      },
-      {
-        "id": "tm_1797217678969_l4fi",
-        "title": {
-          "en": "A Holiday Tribute To Elton And Cher",
-          "es": "Un Tributo Navideño a Elton y Cher",
-          "pt": "Uma Homenagem de Férias para Elton e Cher",
-          "fr": "Un Hommage de Vacances à Elton et Cher"
-        },
-        "date": "2026-12-19",
-        "venue": "Rose & Alfred Miniaci Performing Arts Center",
-        "address": "3100 Ray Ferrero Jr. Blvd., Ft Lauderdale, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fa-holiday-tribute-to-elton-and-ft-lauderdale-florida-12-19-2026%2Fevent%2F0D006506EF44B20B&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/c/ab4/6367448e-7474-4650-bd2d-02a8f7166ab4_106161_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "Parking is available in the NSU Alvin Sherman Library parking garage for $1.00 per hour via PayByPhone.com App or kiosk located at the 1st floor elevators. Before you go to the show, visit MiniaciPAC.com/visit for more info on directions to the NSU campus, parking and FAQ. Use 3051 Ray Ferrero Jr Blvd, Davie, FL 33314 in your map or GPS app. · Starts 15:00 · Rose & Alfred Miniaci Performing Arts C",
-          "es": "El estacionamiento está disponible en el garaje de estacionamiento de la Biblioteca Alvin Sherman de la NSU por $1.00 por hora a través de la App PayByPhone.com o quiosco ubicado en los ascensores del piso 1. Antes de ir al show, visite MiniaciPAC.com/visit para más información sobre direcciones al campus de la NSU, estacionamiento y preguntas frecuentes. Utilice 3051 Ray Ferrero Jr Blvd, Davie, FL 33314 en su mapa o aplicación GPS. · Comienza 15:00 · Rose & Alfred Miniaci Performing Arts C",
-          "pt": "O estacionamento está disponível no estacionamento da Biblioteca Alvin Sherman da NSU por $1.00 por hora através do App PayByPhone.com ou quiosque localizado nos elevadores do 1º andar. Antes de ir ao show, visite MiniaciPAC.com/visit para mais informações sobre direções ao campus da NSU, estacionamento e perguntas frequentes. Use 3051 Ray Ferrero Jr Blvd, Davie, FL 33314 no seu mapa ou aplicativo GPS. · Começa 15:00 · Rose & Alfred Miniaci Performing Arts C",
-          "fr": "Le stationnement est disponible au garage de stationnement de la Bibliothèque Alvin Sherman de la NSU pour 1,00 $ l'heure via l'application PayByPhone.com ou le kiosque situé aux ascenseurs du 1er étage. Avant d'aller au spectacle, visitez MiniaciPAC.com/visit pour plus d'informations sur les directions vers le campus de la NSU, le stationnement et les FAQ. Utilisez 3051 Ray Ferrero Jr Blvd, Davie, FL 33314 sur votre carte ou application GPS. · Débute 15:00 · Rose & Alfred Miniaci Performing Arts C"
-        },
-        "source": "Ticketmaster",
-        "category": "music",
-        "lat": 26.0884017,
-        "lng": -80.2461624
-      },
-      {
-        "id": "tm_1797217678969_ez72",
-        "title": {
-          "en": "Winter Wonderland in the Pines",
-          "es": "Invierno Mágico en los Pinos",
-          "pt": "Inverno Encantado nos Pinheiros",
-          "fr": "Pays des Merveilles d'Hiver dans les Pins"
-        },
-        "date": "2026-12-19",
-        "venue": "Charles F. Dodge City Center Pembroke Pines",
-        "address": "601 City Center Blvd, Pembroke Pines, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fwinter-wonderland-in-the-pines-pembroke-pines-florida-12-19-2026%2Fevent%2F0D00654FA0535C4E&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/e/b97/35ef1699-5ad1-47bb-825c-85d7b41e7b97_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "Celebrate the holidays at Winter Wonderland in the Pines on December 19 from 5:00 PM to 9:00 PM. Enjoy ice skating skates included, a holiday market, festive crafts, holiday photos, hot chocolate, a holiday movie, and snow shows every 30 minutes. Kids tickets for ages 3 to 12 are $12 must be purchased with an adult ticket, and family 4pack tickets are available for $39. Guests over 12 years old re",
-          "es": "Celebra las vacaciones en Invierno Mágico en los Pinos el 19 de diciembre de 5:00 PM a 9:00 PM. Disfruta de patinaje sobre hielo con patines incluidos, un mercado navideño, manualidades festivas, fotos navideñas, chocolate caliente, una película navideña y espectáculos de nieve cada 30 minutos. Los boletos infantiles para edades 3 a 12 años son $12 y deben comprarse con un boleto de adulto, y los boletos familiares de 4 paquetes están disponibles por $39. Los huéspedes mayores de 12 años",
-          "pt": "Celebre as férias no Inverno Encantado nos Pinheiros em 19 de dezembro de 17:00 a 21:00. Aproveite patinação no gelo com patins inclusos, um mercado de férias, artesanato festivo, fotos de férias, chocolate quente, um filme de férias e shows de neve a cada 30 minutos. Os ingressos infantis para idades 3 a 12 anos são $12 e devem ser comprados com um ingresso de adulto, e ingressos de pacote familiar de 4 estão disponíveis por $39. Hóspedes com mais de 12 anos",
-          "fr": "Célébrez les vacances au Pays des Merveilles d'Hiver dans les Pins le 19 décembre de 17h00 à 21h00. Profitez du patinage sur glace avec patins inclus, d'un marché des fêtes, d'artisanat festif, de photos des fêtes, de chocolat chaud, d'un film de vacances et de spectacles de neige toutes les 30 minutes. Les billets pour enfants de 3 à 12 ans coûtent 12 $ et doivent être achetés avec un billet pour adulte, et les billets familiaux de 4 paquets sont disponibles pour 39 $. Les clients de plus de 12 ans"
-        },
-        "source": "Ticketmaster",
-        "lat": 26.006998,
-        "lng": -80.281135,
-        "category": "community"
-      },
-      {
-        "id": "tm_1797217678969_d2lt",
-        "title": {
-          "en": "EMO CHRISTMAS",
-          "es": "NAVIDAD EMO",
-          "pt": "NATAL EMO",
-          "fr": "NOËL EMO"
-        },
-        "date": "2026-12-19",
-        "venue": "Revolution Live",
-        "address": "100 SW 3rd Ave, Ft Lauderdale, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Femo-christmas-ft-lauderdale-florida-12-19-2026%2Fevent%2F0D006556DE1EB82D&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/e/e23/548f2299-273c-453d-ad4c-0f4e7e958e23_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "Emo Christmas will be coming to Revolution Live on Saturday, December 19th with special guests DKLIMB, Unwanted Superheroes and Rory . This event is All Ages. Doors open at 7pm. Show starts at 8pm. All support acts are subject to change without notice. · Starts 19:00 · Revolution Live",
-          "es": "Navidad Emo llegará a Revolution Live el sábado 19 de diciembre con invitados especiales DKLIMB, Unwanted Superheroes y Rory. Este evento es para Todas las Edades. Las puertas abren a las 7pm. El show comienza a las 8pm. Todos los actos de apoyo están sujetos a cambios sin previo aviso. · Comienza 19:00 · Revolution Live",
-          "pt": "Natal Emo chegará ao Revolution Live no sábado, 19 de dezembro com convidados especiais DKLIMB, Unwanted Superheroes e Rory. Este evento é para Todas as Idades. As portas abrem às 19h. O show começa às 20h. Todos os atos de apoio estão sujeitos a alterações sem aviso prévio. · Começa 19:00 · Revolution Live",
-          "fr": "Noël Emo arrivera au Revolution Live le samedi 19 décembre avec les invités spéciaux DKLIMB, Unwanted Superheroes et Rory. Cet événement est pour Tous les Âges. Les portes ouvrent à 19h. Le spectacle commence à 20h. Tous les actes de soutien sont sujets à modification sans préavis. · Débute 19:00 · Revolution Live"
-        },
-        "source": "Ticketmaster",
-        "category": "music",
-        "lat": 26.121094,
-        "lng": -80.146162
-      },
-      {
-        "id": "tm_1797217678969_am86",
-        "title": {
-          "en": "CFP Round 1: Miami Hurricanes Football v Texas Tech Red Raiders",
-          "es": "CFP Ronda 1: Fútbol de Miami Hurricanes vs. Texas Tech Red Raiders",
-          "pt": "CFP Rodada 1: Futebol Americano Miami Hurricanes vs. Texas Tech Red Raiders",
-          "fr": "CFP Tour 1 : Football des Miami Hurricanes contre les Texas Tech Red Raiders"
-        },
-        "date": "2026-12-19",
-        "venue": "Hard Rock Stadium",
-        "address": "347 Don Shula Drive, Miami, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fcfp-round-1-miami-hurricanes-football-miami-florida-12-19-2026%2Fevent%2F0D006579761F2319&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/a/99d/f1a838ba-79c9-477a-8ac6-09666ea4499d_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "Sports · Football · Starts 19:30 · Hard Rock Stadium",
-          "es": "Deportes · Fútbol Americano · Comienza 19:30 · Hard Rock Stadium",
-          "pt": "Esportes · Futebol Americano · Começa 19:30 · Hard Rock Stadium",
-          "fr": "Sports · Football Américain · Débute 19:30 · Hard Rock Stadium"
-        },
-        "source": "Ticketmaster",
-        "category": "sports",
-        "lat": 25.957928,
-        "lng": -80.238866
-      },
-      {
-        "id": "tm_1797217678969_pv91",
-        "title": {
-          "en": "We Three Kings:The Irish Dance Christmas Sensation",
-          "es": "We Three Kings: La Sensación Navideña de Danza Irlandesa",
-          "pt": "We Three Kings: A Sensação de Dança Irlandesa de Natal",
-          "fr": "We Three Kings: La Sensation de Danse Irlandaise de Noël"
-        },
-        "date": "2026-12-19",
-        "venue": "Coral Springs Center",
-        "address": "2855 Coral Springs Dr., Coral Springs, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fevent%2FZ7r9jZ1A7J744&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/c/8cf/a6653880-7899-4f67-8067-1f95f4d158cf_124761_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "Starts 19:30 · Coral Springs Center",
-          "es": "Comienza 19:30 · Coral Springs Center",
-          "pt": "Começa 19:30 · Coral Springs Center",
-          "fr": "Commence 19:30 · Coral Springs Center"
-        },
-        "source": "Ticketmaster",
-        "lat": 26.2738,
-        "lng": -80.256897,
-        "category": "music"
-      },
-      {
-        "id": "tm_1797217678969_wozj",
-        "title": {
-          "en": "\"ELVIS: In Person\" Starring Matt Stone & The TEC Band",
-          "es": "\"ELVIS: En Persona\" Protagonizado por Matt Stone & The TEC Band",
-          "pt": "\"ELVIS: Em Pessoa\" Estrelado por Matt Stone & The TEC Band",
-          "fr": "\"ELVIS: En Personne\" Avec Matt Stone & The TEC Band"
-        },
-        "date": "2026-12-19",
-        "venue": "Aventura Arts & Cultural Center",
-        "address": "3385 NE 188th Street, Aventura, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Felvis-in-person-starring-matt-stone-aventura-florida-12-19-2026%2Fevent%2F0D0064D8BCF1B028&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/e/2a5/211bb5b4-14fd-4ce8-9902-9206c18132a5_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "Internationally recognized by Graceland and the Elvis Presley Estate, the show's star, Matt Stone, performs the CLOSEST THING to the King in history! Matt brings an unseen level of authenticity and attention to detail to his craft, CAPTIVATING audiences with flawless recreation of the King of Rock 'n' Roll in his prime! He's not an \"Elvis impersonator,\" but an actor portraying the GREATEST ENTERTA",
-          "es": "Reconocido internacionalmente por Graceland y la Fundación Elvis Presley, la estrella del show, Matt Stone, ¡realiza la COSA MÁS CERCANA al Rey en la historia! Matt aporta un nivel sin precedentes de autenticidad y atención al detalle en su arte, ¡CAUTIVANDO al público con una recreación impecable del Rey del Rock and Roll en su apogeo! No es un \"imitador de Elvis\", sino un actor que interpreta al MAYOR ENTRETENEDOR",
-          "pt": "Reconhecido internacionalmente pela Graceland e pela Fundação Elvis Presley, a estrela do show, Matt Stone, executa a COISA MAIS PRÓXIMA do Rei na história! Matt traz um nível sem precedentes de autenticidade e atenção aos detalhes em seu ofício, CATIVANDO públicos com uma recriação impecável do Rei do Rock and Roll em seu auge! Ele não é um \"imitador de Elvis\", mas um ator interpretando o MAIOR ENTRETENEDOR",
-          "fr": "Reconnu internationalement par Graceland et la Fondation Elvis Presley, la vedette du spectacle, Matt Stone, exécute la CHOSE LA PLUS PROCHE du Roi dans l'histoire! Matt apporte un niveau sans précédent d'authenticité et d'attention aux détails à son art, CAPTIVANT les publics avec une recréation impeccable du Roi du Rock and Roll à son apogée! Ce n'est pas un \"imitateur d'Elvis\", mais un acteur incarnant le PLUS GRAND DIVERTISSEUR"
-        },
-        "source": "Ticketmaster",
-        "category": "music",
-        "lat": 25.94960232,
-        "lng": -80.13458177
-      },
-      {
-        "id": "tm_1797217678969_0rl0",
-        "title": {
-          "en": "R&B ONLY LIVE - Miami, FL",
-          "es": "R&B ONLY LIVE - Miami, FL",
-          "pt": "R&B ONLY LIVE - Miami, FL",
-          "fr": "R&B ONLY LIVE - Miami, FL"
-        },
-        "date": "2026-12-19",
-        "venue": "The Fillmore Miami Beach at Jackie Gleason Theater",
-        "address": "1700 Washington Ave, Miami Beach, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.universe.com%2Fevents%2Fr-b-only-live-miami-fl-tickets-RM1JY5%3Fref%3Dticketmaster&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/a/ea6/4b579945-d22f-4ad7-963f-6289ef280ea6_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "Music · R&B · Starts 20:00 · The Fillmore Miami Beach at Jackie Gleason Theater",
-          "es": "Música · R&B · Comienza 20:00 · The Fillmore Miami Beach en Jackie Gleason Theater",
-          "pt": "Música · R&B · Começa 20:00 · The Fillmore Miami Beach no Jackie Gleason Theater",
-          "fr": "Musique · R&B · Commence 20:00 · The Fillmore Miami Beach au Jackie Gleason Theater"
-        },
-        "source": "Ticketmaster",
-        "category": "music",
-        "lat": 25.792917,
-        "lng": -80.13314
-      },
-      {
-        "id": "tm_1797217678969_8rfe",
-        "title": {
-          "en": "David Bisbal - Tour Eternos 2026",
-          "es": "David Bisbal - Tour Eternos 2026",
-          "pt": "David Bisbal - Tour Eternos 2026",
-          "fr": "David Bisbal - Tour Eternos 2026"
-        },
-        "date": "2026-12-19",
-        "venue": "James L Knight Center",
-        "address": "400 SE 2nd Ave, Miami, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fdavid-bisbal-tour-eternos-2026-miami-florida-12-19-2026%2Fevent%2F0D0064BCAAC719A6&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/e/b98/616be4d5-74cd-4ee8-8835-38a928170b98_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "Spanish music icon David Bisbal, one of the most beloved and internationally acclaimed Latin artists of his generation, returns to the United States with Tour Eternos 2026, a highly anticipated new chapter in his extraordinary 25-year career. With more than 80 national and international awards and a legacy that has transcended borders, Bisbal continues to captivate audiences around the world with ",
-          "es": "El ícono de la música española David Bisbal, uno de los artistas latinos más queridos e internacionalmente aclamados de su generación, regresa a Estados Unidos con Tour Eternos 2026, un nuevo capítulo muy esperado en su extraordinaria carrera de 25 años. Con más de 80 premios nacionales e internacionales y un legado que ha trascendido fronteras, Bisbal continúa cautivando públicos alrededor del mundo con",
-          "pt": "O ícone da música espanhola David Bisbal, um dos artistas latinos mais queridos e aclamados internacionalmente de sua geração, retorna aos Estados Unidos com Tour Eternos 2026, um novo capítulo muito aguardado em sua extraordinária carreira de 25 anos. Com mais de 80 prêmios nacionais e internacionais e um legado que transcendeu fronteiras, Bisbal continua cativando públicos ao redor do mundo com",
-          "fr": "L'icône de la musique espagnole David Bisbal, l'un des artistes latino-américains les plus aimés et acclamés internationalement de sa génération, revient aux États-Unis avec Tour Eternos 2026, un nouveau chapitre très attendu de sa carrière extraordinaire de 25 ans. Avec plus de 80 prix nationaux et internationaux et un héritage qui a transcendé les frontières, Bisbal continue de captiver les publics du monde entier avec"
-        },
-        "source": "Ticketmaster",
-        "category": "music",
-        "lat": 25.7707756,
-        "lng": -80.1901174
-      },
-      {
-        "id": "tm_1797217678969_9wqx",
-        "title": {
-          "en": "RYAN CASTRO PRESENTS: LOS CHORROS CON RICHY TOUR",
-          "es": "RYAN CASTRO PRESENTA: LOS CHORROS CON RICHY TOUR",
-          "pt": "RYAN CASTRO APRESENTA: LOS CHORROS CON RICHY TOUR",
-          "fr": "RYAN CASTRO PRÉSENTE: LOS CHORROS CON RICHY TOUR"
-        },
-        "date": "2026-12-19",
-        "venue": "Kaseya Center",
-        "address": "601 Biscayne Blvd, Miami, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fryan-castro-presents-los-chorros-con-miami-florida-12-19-2026%2Fevent%2F0D00653713DFF955&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/a/24e/a5343dcf-0d0d-4483-aaf0-dd7efd22e24e_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "Music · Hip-Hop/Rap · Starts 20:30 · Kaseya Center",
-          "es": "Música · Hip-Hop/Rap · Comienza 20:30 · Kaseya Center",
-          "pt": "Música · Hip-Hop/Rap · Começa 20:30 · Kaseya Center",
-          "fr": "Musique · Hip-Hop/Rap · Commence 20:30 · Kaseya Center"
-        },
-        "source": "Ticketmaster",
-        "category": "music",
-        "lat": 25.781232,
-        "lng": -80.187805
-      },
-      {
-        "id": "tm_1797217678969_s1em",
-        "title": {
-          "en": "Cheap Trills Musical Improv Holiday Show",
-          "es": "Cheap Trills Musical Improv Holiday Show",
-          "pt": "Cheap Trills Musical Improv Holiday Show",
-          "fr": "Cheap Trills Musical Improv Holiday Show"
-        },
-        "date": "2026-12-19",
-        "venue": "Just the Funny",
-        "address": "3119 Coral Way, Miami, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fcheap-trills-musical-improv-holiday-just-the-funny-tickets%2F14452984&utm_medium=affiliate",
-        "free": false,
-        "price": "$29",
-        "image": "https://s1.ticketm.net/dam/c/50a/fa9caa1f-73a1-411e-b507-ec56fa59650a_106061_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "Cheap Trills Musical Improv Holiday Show! Enjoy this very special Holiday Show as the cast of Just The Funny present a holiday musical...completely improvised and never rehearsed! Start off your holiday season with this incredible show that's a blend of improv, song, and holiday cheer! Tickets are PER PERSON for this show. We will seat parties together in tables. We will do our best to sit larger ",
-          "es": "¡Cheap Trills Musical Improv Holiday Show! Disfruta de este espectáculo navideño muy especial mientras el elenco de Just The Funny presenta un musical navideño completamente improvisado y nunca ensayado. ¡Comienza tu temporada navideña con este increíble espectáculo que es una mezcla de improvisación, música y espíritu navideño! Los boletos son POR PERSONA para este espectáculo. Sentaremos a los grupos juntos en mesas. Haremos nuestro mejor esfuerzo para sentar grupos más grandes",
-          "pt": "Cheap Trills Musical Improv Holiday Show! Desfrute deste show de férias muito especial enquanto o elenco de Just The Funny apresenta um musical de férias completamente improvisado e nunca ensaiado. Comece sua temporada de férias com este show incrível que é uma mistura de improvisação, música e alegria festiva! Os ingressos são POR PESSOA para este show. Sentaremos os grupos juntos em mesas. Faremos o nosso melhor para acomodar grupos maiores",
-          "fr": "Cheap Trills Musical Improv Holiday Show ! Profitez de ce spectacle de vacances très spécial alors que la distribution de Just The Funny présente un spectacle musical de vacances complètement improvisé et jamais répété. Commencez votre saison des fêtes avec ce spectacle incroyable qui est un mélange d'improvisation, de musique et d'ambiance festive ! Les billets sont PAR PERSONNE pour ce spectacle. Nous assiérons les groupes ensemble à des tables. Nous ferons de notre mieux pour accueillir les grands groupes"
-        },
-        "source": "Ticketmaster",
-        "category": "comedy",
-        "lat": 25.750417,
-        "lng": -80.244412
-      },
-      {
-        "id": "tm_1797217678969_mnm6",
-        "title": {
-          "en": "Joel Corry",
-          "es": "Joel Corry",
-          "pt": "Joel Corry",
-          "fr": "Joel Corry"
-        },
-        "date": "2026-12-19",
-        "venue": "LIV Nightclub Miami",
-        "address": "4441 Collins Ave, Miami Beach, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fjoel-corry-liv-nightclub-miami-tickets%2F15060083&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/a/e4e/3869d348-ff60-41f0-acf1-bf3004ebfe4e_1844981_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "This event is 21 and over. Any ticket holder unable to present valid identification indicating that they are at least 21 years of age will not be admitted to this event, and will not be eligible for a refund. · Starts 23:30 · LIV Nightclub Miami",
-          "es": "Este evento es solo para mayores de 21 años. Cualquier titular de boleto que no pueda presentar una identificación válida que indique que tiene al menos 21 años de edad no será admitido en este evento y no será elegible para un reembolso. · Comienza 23:30 · LIV Nightclub Miami",
-          "pt": "Este evento é apenas para maiores de 21 anos. Qualquer portador de ingresso que não conseguir apresentar uma identificação válida indicando que tem pelo menos 21 anos de idade não será admitido neste evento e não será elegível para reembolso. · Começa 23:30 · LIV Nightclub Miami",
-          "fr": "Cet événement est réservé aux 21 ans et plus. Tout porteur de billet incapable de présenter une pièce d'identité valide indiquant qu'il a au moins 21 ans ne sera pas admis à cet événement et ne sera pas admissible à un remboursement. · Commence 23:30 · LIV Nightclub Miami"
-        },
-        "source": "Ticketmaster",
-        "category": "music",
-        "lat": 25.817805,
-        "lng": -80.122143
-      },
-      {
         "id": "tm_1797217678969_z1am",
         "title": {
           "en": "Uptown: A Very Soulful Christmas",
@@ -2920,32 +2530,6 @@
         "lat": 25.8864928,
         "lng": -80.1379245,
         "category": "community"
-      },
-      {
-        "id": "tm_1797326599254_3kea",
-        "title": {
-          "en": "Colors R&B Only (18+)",
-          "es": "Colors R&B Only (18+)",
-          "pt": "Colors R&B Only (18+)",
-          "fr": "Colors R&B Only (18+)"
-        },
-        "date": "2026-12-19",
-        "venue": "The Fillmore Miami Beach at Jackie Gleason Theater",
-        "address": "1700 Washington Ave, Miami Beach, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fmiami.rnbonly.com%2F%3Fref%3Drbolmiami121926-calendar%26utm_source%3Dcalendar%26utm_medium%3Dsite%26utm_campaign%3DRBOL-MIAMI-121926&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/c/48b/2352e3b5-8496-496b-97a3-e605177e848b_105851_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "Music · R&B · Starts 20:00 · The Fillmore Miami Beach at Jackie Gleason Theater",
-          "es": "Música · R&B · Comienza 20:00 · The Fillmore Miami Beach en Jackie Gleason Theater",
-          "pt": "Música · R&B · Começa 20:00 · The Fillmore Miami Beach no Jackie Gleason Theater",
-          "fr": "Musique · R&B · Commence 20:00 · The Fillmore Miami Beach au Jackie Gleason Theater"
-        },
-        "source": "Ticketmaster",
-        "category": "music",
-        "lat": 25.792917,
-        "lng": -80.13314
       },
       {
         "id": "tm_1797326599254_jy8f",
@@ -3208,32 +2792,6 @@
         "category": "community"
       },
       {
-        "id": "rss_1797614351190_2prl",
-        "title": {
-          "en": "Scrooge! A Fractured Christmas Carol 12/19/26",
-          "es": "¡Scrooge! Un Cuento de Navidad Fracturado 12/19/26",
-          "pt": "Scrooge! Uma Versão Distorcida do Conto de Natal 12/19/26",
-          "fr": "Scrooge! Un Conte de Noël Fracturé 12/19/26"
-        },
-        "date": "2026-12-19",
-        "venue": "Sandrell Rivers Theater",
-        "address": "6103 NW 7th Ave, Miami, Florida, 33127",
-        "url": "https://www.soulofmiami.org/2026/12/17/scrooge-a-fractured-christmas-carol-12-19-26/",
-        "free": false,
-        "price": "$10",
-        "image": "https://www.soulofmiami.org/wp-content/uploads/2026/12/IMG_0161-350x271.jpg",
-        "description": {
-          "en": "SCROOGE! A FRACTURED CHRISTMAS CAROL Produced by: Fantasy Theatre Factory at the Sandrell Rivers Theater Embark on",
-          "es": "¡SCROOGE! UN CUENTO DE NAVIDAD FRACTURADO Producido por: Fantasy Theatre Factory en el Teatro Sandrell Rivers Embárcate en",
-          "pt": "SCROOGE! UMA VERSÃO DISTORCIDA DO CONTO DE NATAL Produzido por: Fantasy Theatre Factory no Teatro Sandrell Rivers Embarque em",
-          "fr": "SCROOGE! UN CONTE DE NOËL FRACTURÉ Produit par: Fantasy Theatre Factory au Théâtre Sandrell Rivers Embarquez dans"
-        },
-        "source": "Soul of Miami",
-        "lat": 25.8315843,
-        "lng": -80.2082623,
-        "category": "community"
-      },
-      {
         "id": "rss_1797614351190_4x5k",
         "title": {
           "en": "Capricho Español 2/5/27",
@@ -3432,110 +2990,6 @@
         },
         "source": "Soul of Miami",
         "category": "community"
-      },
-      {
-        "id": "tm_1797697637965_qypr",
-        "title": {
-          "en": "Slow Burn Theatre Co: Roald Dahl's Charlie and the Chocolate Factory",
-          "es": "Slow Burn Theatre Co: Charlie y la Fábrica de Chocolate de Roald Dahl",
-          "pt": "Slow Burn Theatre Co: Charlie e a Fábrica de Chocolate de Roald Dahl",
-          "fr": "Slow Burn Theatre Co: Charlie et la Chocolaterie de Roald Dahl"
-        },
-        "date": "2026-12-19",
-        "venue": "Amaturo Theater at Broward Center",
-        "address": "201 SW 5th Avenue, Ft Lauderdale, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fslow-burn-theatre-co-roald-dahls-ft-lauderdale-florida-12-19-2026%2Fevent%2F0D006437B45CCD06&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/a/af7/831bd0b4-083f-4f48-a93f-2573b31a5af7_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "This fantastical musical follows young Charlie Bucket and his Grandpa Joe as they join four other Golden Ticket winners to tour the magical and mysterious chocolate factory of eccentric \"Candy Man\" Willy Wonka. When the factory gates are opened, experience the lifechanging journey through a world of \"Pure Imagination,\" revealed with Wonka's army of curious \"Oompa-Loompas.\" Who will win the lifetim",
-          "es": "Este musical fantástico sigue al joven Charlie Bucket y su abuelo Joe mientras se unen a cuatro otros ganadores de Boletos Dorados para recorrer la mágica y misteriosa fábrica de chocolate del excéntrico \"Hombre de Caramelos\" Willy Wonka. Cuando se abren las puertas de la fábrica, experimenta el viaje que cambia la vida a través de un mundo de \"Pura Imaginación\", revelado con el ejército de curiosos \"Oompa-Loompas\" de Wonka. ¿Quién ganará el premio de por vida?",
-          "pt": "Este musical fantástico segue o jovem Charlie Bucket e seu avô Joe enquanto se unem a quatro outros vencedores do Bilhete Dourado para visitar a fábrica de chocolate mágica e misteriosa do excêntrico \"Homem de Doces\" Willy Wonka. Quando os portões da fábrica se abrem, experimente a jornada que muda a vida através de um mundo de \"Pura Imaginação\", revelado com o exército dos curiosos \"Oompa-Loompas\" de Wonka. Quem vencerá o prêmio vitalício?",
-          "fr": "Cette comédie musicale fantastique suit le jeune Charlie Bucket et son grand-père Joe alors qu'ils rejoignent quatre autres gagnants du Ticket Doré pour visiter l'usine de chocolat magique et mystérieuse de l'excentrique \"Bonbon\" Willy Wonka. Quand les portes de l'usine s'ouvrent, vivez le voyage qui change la vie à travers un monde d'\"Imagination Pure\", révélé avec l'armée des curieux \"Oompa-Loompas\" de Wonka. Qui remportera le prix à vie?"
-        },
-        "source": "Ticketmaster",
-        "category": "arts",
-        "lat": 26.1193,
-        "lng": -80.149426
-      },
-      {
-        "id": "tm_1797697637965_lzcc",
-        "title": {
-          "en": "Miami City Ballet Presents George Balanchine's The Nutcracker (Recommended for ages 4 and Up)",
-          "es": "Miami City Ballet Presenta El Cascanueces de George Balanchine (Recomendado para mayores de 4 años)",
-          "pt": "Miami City Ballet Apresenta O Quebra-Nozes de George Balanchine (Recomendado para 4 anos ou mais)",
-          "fr": "Miami City Ballet Présente le Casse-Noisette de George Balanchine (Recommandé pour 4 ans et plus)"
-        },
-        "date": "2026-12-19",
-        "venue": "Ziff Ballet Opera House-Adrienne Arsht PAC",
-        "address": "1444 Biscayne Blvd, Miami, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fevent%2FZ7r9jZ1A7J71K&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/a/3da/37082eeb-0f73-4c40-a344-e344ac2063da_1569201_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "Arts & Theatre · Starts 14:00 · Ziff Ballet Opera House-Adrienne Arsht PAC",
-          "es": "Artes y Teatro · Comienza a las 14:00 · Ziff Ballet Opera House-Adrienne Arsht PAC",
-          "pt": "Artes e Teatro · Começa às 14:00 · Ziff Ballet Opera House-Adrienne Arsht PAC",
-          "fr": "Arts et Théâtre · Commence à 14:00 · Ziff Ballet Opera House-Adrienne Arsht PAC"
-        },
-        "source": "Ticketmaster",
-        "category": "arts",
-        "lat": 25.784901,
-        "lng": -80.189598
-      },
-      {
-        "id": "tm_1797697637965_yd0g",
-        "title": {
-          "en": "Death Becomes Her (Touring)",
-          "es": "Death Becomes Her (Gira)",
-          "pt": "Death Becomes Her (Turnê)",
-          "fr": "Death Becomes Her (Tournée)"
-        },
-        "date": "2026-12-19",
-        "venue": "Au-Rene Theater at the Broward Center",
-        "address": "201 SW 5th Avenue, Ft Lauderdale, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fdeath-becomes-her-touring-ft-lauderdale-florida-12-19-2026%2Fevent%2F0D00651BD7BAADCD&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/a/247/0d5e0eb9-b130-418a-878f-53bf08b55247_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "Some people will do anything to look eternally fabulous. But famous actress Madeline Ashton and her best frenemy Helen Sharp are about to go too far... thanks to a mysterious woman named Viola Van Horn and a secret potion that's to die for. DEATH BECOMES HER is the Tony Award® -winning drop-dead hilarious new musical comedy based on the classic 1992 film with direction and choreography by Tony win",
-          "es": "Algunas personas harán cualquier cosa para verse eternamente fabulosas. Pero la famosa actriz Madeline Ashton y su mejor enemiga Helen Sharp están a punto de ir demasiado lejos... gracias a una misteriosa mujer llamada Viola Van Horn y una poción secreta que es mortal. DEATH BECOMES HER es el musical de comedia ganador del Premio Tony® hilarantemente mortal basado en la película clásica de 1992 con dirección y coreografía de Tony win",
-          "pt": "Algumas pessoas farão qualquer coisa para parecer eternamente fabulosas. Mas a famosa atriz Madeline Ashton e sua melhor rival Helen Sharp estão prestes a ir longe demais... graças a uma mulher misteriosa chamada Viola Van Horn e uma poção secreta que é de morrer. DEATH BECOMES HER é o musical de comédia vencedor do Tony Award® hilarantemente mortal baseado no filme clássico de 1992 com direção e coreografia de Tony win",
-          "fr": "Certaines personnes feront n'importe quoi pour rester éternellement fabuleuses. Mais la célèbre actrice Madeline Ashton et sa meilleure ennemie Helen Sharp sont sur le point d'aller trop loin... grâce à une femme mystérieuse nommée Viola Van Horn et une potion secrète à mourir pour. DEATH BECOMES HER est la comédie musicale hilariante primée aux Tony Awards® basée sur le film classique de 1992 avec la direction et la chorégraphie de Tony win"
-        },
-        "source": "Ticketmaster",
-        "category": "arts",
-        "lat": 26.1193,
-        "lng": -80.149426
-      },
-      {
-        "id": "tm_1797697637965_6xno",
-        "title": {
-          "en": "Arts Ballet Theatre presents The Nutcracker",
-          "es": "Arts Ballet Theatre presenta El Cascanueces",
-          "pt": "Arts Ballet Theatre apresenta O Quebra-Nozes",
-          "fr": "Arts Ballet Theatre présente Le Casse-Noisette"
-        },
-        "date": "2026-12-19",
-        "venue": "Wells Hall at The Parker",
-        "address": "707 NE 8th Street, Ft Lauderdale, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Farts-ballet-theatre-presents-the-nutcracker-ft-lauderdale-florida-12-19-2026%2Fevent%2F0D0064E6E70DE6FF&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/a/8c7/48c28ba3-a025-41c0-8d05-5b745e88d8c7_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "Whether you are discovering The Nutcracker for the very first time or continuing a cherished holiday tradition, Arts Ballet Theatre of Florida's 29th Anniversary production promises an unforgettable experience for audiences of all ages. Journey into a magical world of dancing snowflakes, the enchanting Waltz of the Flowers, the dazzling Sugar Plum Fairy, and Tchaikovsky's timeless score, brought t",
-          "es": "Ya sea que descubras El Cascanueces por primera vez o continúes una tradición navideña querida, la producción del 29º Aniversario de Arts Ballet Theatre of Florida promete una experiencia inolvidable para audiencias de todas las edades. Viaja a un mundo mágico de copos de nieve danzantes, el encantador Vals de las Flores, la deslumbrante Hada de Azúcar y la partitura atemporal de Tchaikovsky, llevada",
-          "pt": "Quer você esteja descobrindo O Quebra-Nozes pela primeira vez ou continuando uma tradição natalina querida, a produção do 29º Aniversário da Arts Ballet Theatre of Florida promete uma experiência inesquecível para públicos de todas as idades. Viaje para um mundo mágico de flocos de neve dançantes, o encantador Valsa das Flores, a deslumbrante Fada do Açúcar e a partitura atemporal de Tchaikovsky, trazida",
-          "fr": "Que vous découvriez Le Casse-Noisette pour la première fois ou que vous poursuiviez une tradition des fêtes chère, la production du 29e anniversaire de l'Arts Ballet Theatre of Florida promet une expérience inoubliable pour les publics de tous les âges. Voyagez dans un monde magique de flocons de neige dansants, la Valse enchantée des Fleurs, la Fée Dragée éblouissante et la partition intemporelle de Tchaïkovski, apportée"
-        },
-        "source": "Ticketmaster",
-        "category": "arts",
-        "lat": 26.134246,
-        "lng": -80.136172
       },
       {
         "id": "tm_1797697637965_0pfz",
@@ -3820,6 +3274,420 @@
         },
         "source": "Oakland Park",
         "category": "community"
+      },
+      {
+        "id": "rss_1797785054419_fc25",
+        "title": {
+          "en": "Women’s Empowerment Market at The Goodtime Hotel 1/3/27",
+          "es": "Mercado de Empoderamiento Femenino en The Goodtime Hotel 1/3/27",
+          "pt": "Mercado de Empoderamento Feminino no The Goodtime Hotel 1/3/27",
+          "fr": "Marché d'Autonomisation des Femmes au The Goodtime Hotel 1/3/27"
+        },
+        "date": "2027-01-03",
+        "venue": "The Goodtime Hotel, Miami Beach",
+        "address": "601 Washington Ave., Miami Beach, Florida, 33139",
+        "url": "https://www.soulofmiami.org/2026/12/19/womens-empowerment-market-at-the-goodtime-hotel-1-3-27/",
+        "free": true,
+        "price": "",
+        "image": "https://www.soulofmiami.org/wp-content/uploads/2026/12/JAN_SUNDAY_MARKET_IG_POST_5_18-350x438.png",
+        "description": {
+          "en": "The Goodtime Hotel, Miami Beach will host a sunday artesian market on Sunday,",
+          "es": "The Goodtime Hotel en Miami Beach albergará un mercado artesanal el domingo,",
+          "pt": "The Goodtime Hotel em Miami Beach sediará um mercado artesanal no domingo,",
+          "fr": "The Goodtime Hotel à Miami Beach accueillera un marché artisanal le dimanche,"
+        },
+        "source": "Soul of Miami",
+        "lat": 25.7763327,
+        "lng": -80.1334166,
+        "category": "community"
+      },
+      {
+        "id": "rss_1797785054419_rdii",
+        "title": {
+          "en": "Cirque Musica Holiday Wonderland 12/27/26",
+          "es": "Cirque Musica Holiday Wonderland 12/27/26",
+          "pt": "Cirque Musica Holiday Wonderland 12/27/26",
+          "fr": "Cirque Musica Holiday Wonderland 12/27/26"
+        },
+        "date": "2026-12-27",
+        "venue": "Lillian S. Wells Hall at The Parker",
+        "address": "707 NE 8th St, Fort Lauderdale, Florida, 33304",
+        "url": "https://www.soulofmiami.org/2026/12/19/cirque-musica-holiday-wonderland-12-27-26/",
+        "free": false,
+        "price": "",
+        "image": "",
+        "description": {
+          "en": "holiday date with genuine wow: Cirque Musica pairs world-class acrobatics and aerial work with",
+          "es": "cita festiva con un auténtico espectáculo: Cirque Musica combina acrobacias de clase mundial y trabajo aéreo con",
+          "pt": "encontro festivo com um verdadeiro espetáculo: Cirque Musica combina acrobacias de classe mundial e trabalho aéreo com",
+          "fr": "rendez-vous festif avec un véritable spectacle : Cirque Musica associe l'acrobatie de classe mondiale et le travail aérien avec"
+        },
+        "source": "Soul of Miami",
+        "lat": 26.1343283,
+        "lng": -80.1361866,
+        "category": "community"
+      },
+      {
+        "id": "rss_1797785054419_4dhh",
+        "title": {
+          "en": "Ultra Music Festival Miami 2027 3/26/27 – 3/28/27",
+          "es": "Ultra Music Festival Miami 2027 3/26/27 – 3/28/27",
+          "pt": "Ultra Music Festival Miami 2027 3/26/27 – 3/28/27",
+          "fr": "Ultra Music Festival Miami 2027 3/26/27 – 3/28/27"
+        },
+        "date": "2027-03-26",
+        "venue": "Soul of Miami",
+        "address": "",
+        "url": "https://www.soulofmiami.org/2026/12/19/ultra-music-festival-miami-2027-3-26-27-3-28-27/",
+        "free": false,
+        "price": "$400",
+        "image": "",
+        "description": {
+          "en": "GA base ($479.16 w/ fees) Ultra Music Festival returns to Bayfront Park in downtown Miami Friday, March",
+          "es": "Entrada general ($479.16 con cargos) Ultra Music Festival regresa a Bayfront Park en el centro de Miami el viernes, marzo",
+          "pt": "Entrada geral ($479.16 com taxas) Ultra Music Festival retorna ao Bayfront Park no centro de Miami na sexta-feira, março",
+          "fr": "Entrée générale ($479,16 avec frais) Ultra Music Festival revient au Bayfront Park au centre-ville de Miami vendredi, mars"
+        },
+        "source": "Soul of Miami",
+        "category": "community"
+      },
+      {
+        "id": "rss_1797785054419_40q4",
+        "title": {
+          "en": "Celtic Angels Christmas at The Parker 12/23/26",
+          "es": "Celtic Angels Christmas en The Parker 12/23/26",
+          "pt": "Celtic Angels Christmas no The Parker 12/23/26",
+          "fr": "Celtic Angels Christmas au The Parker 12/23/26"
+        },
+        "date": "2026-12-23",
+        "venue": "Lillian S. Wells Hall at The Parker",
+        "address": "707 NE 8th St, Fort Lauderdale, Florida, 33304",
+        "url": "https://www.soulofmiami.org/2026/12/19/celtic-angels-christmas-at-the-parker-12-23-26/",
+        "free": false,
+        "price": "",
+        "image": "",
+        "description": {
+          "en": "nights before Christmas, Celtic Angels Christmas fills The Parker on Wednesday, Dec",
+          "es": "noches antes de Navidad, Celtic Angels Christmas llena The Parker el miércoles, dic",
+          "pt": "noites antes do Natal, Celtic Angels Christmas preenche The Parker na quarta-feira, dez",
+          "fr": "nuits avant Noël, Celtic Angels Christmas remplit The Parker le mercredi, déc"
+        },
+        "source": "Soul of Miami",
+        "lat": 26.1343283,
+        "lng": -80.1361866,
+        "category": "community"
+      },
+      {
+        "id": "tm_1797785055168_46rl",
+        "title": {
+          "en": "Miami City Ballet Presents George Balanchine's The Nutcracker (Recommended for ages 4 and Up)",
+          "es": "Miami City Ballet presenta El Cascanueces de George Balanchine (Recomendado para mayores de 4 años)",
+          "pt": "Miami City Ballet apresenta O Quebra-Nozes de George Balanchine (Recomendado para 4 anos ou mais)",
+          "fr": "Miami City Ballet présente Le Casse-Noisette de George Balanchine (Recommandé à partir de 4 ans)"
+        },
+        "date": "2026-12-20",
+        "venue": "Ziff Ballet Opera House-Adrienne Arsht PAC",
+        "address": "1444 Biscayne Blvd, Miami, FL",
+        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fevent%2FZ7r9jZ1A7J719&utm_medium=affiliate",
+        "free": false,
+        "price": "",
+        "image": "https://s1.ticketm.net/dam/a/3da/37082eeb-0f73-4c40-a344-e344ac2063da_1569201_RETINA_PORTRAIT_16_9.jpg",
+        "description": {
+          "en": "Arts & Theatre · Starts 12:00 · Ziff Ballet Opera House-Adrienne Arsht PAC",
+          "es": "Artes y Teatro · Comienza a las 12:00 · Ziff Ballet Opera House-Adrienne Arsht PAC",
+          "pt": "Artes e Teatro · Começa às 12:00 · Ziff Ballet Opera House-Adrienne Arsht PAC",
+          "fr": "Arts et Théâtre · Commence à 12h00 · Ziff Ballet Opera House-Adrienne Arsht PAC"
+        },
+        "source": "Ticketmaster",
+        "category": "arts",
+        "lat": 25.784901,
+        "lng": -80.189598
+      },
+      {
+        "id": "tm_1797785055168_u13s",
+        "title": {
+          "en": "Death Becomes Her (Touring)",
+          "es": "La Muerte le Sienta Bien (Gira)",
+          "pt": "A Morte Fica Bem em Você (Turnê)",
+          "fr": "La Mort lui va si bien (Tournée)"
+        },
+        "date": "2026-12-20",
+        "venue": "Au-Rene Theater at the Broward Center",
+        "address": "201 SW 5th Avenue, Ft Lauderdale, FL",
+        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fdeath-becomes-her-touring-ft-lauderdale-florida-12-20-2026%2Fevent%2F0D00651BD7C3ADDB&utm_medium=affiliate",
+        "free": false,
+        "price": "",
+        "image": "https://s1.ticketm.net/dam/a/247/0d5e0eb9-b130-418a-878f-53bf08b55247_RETINA_PORTRAIT_16_9.jpg",
+        "description": {
+          "en": "Some people will do anything to look eternally fabulous. But famous actress Madeline Ashton and her best frenemy Helen Sharp are about to go too far... thanks to a mysterious woman named Viola Van Horn and a secret potion that's to die for. DEATH BECOMES HER is the Tony Award® -winning drop-dead hilarious new musical comedy based on the classic 1992 film with direction and choreography by Tony win",
+          "es": "Algunas personas harían cualquier cosa para verse eternamente fabulosas. Pero la famosa actriz Madeline Ashton y su mejor enemiga Helen Sharp están a punto de llegar demasiado lejos... gracias a una mujer misteriosa llamada Viola Van Horn y una poción secreta que es para morirse. DEATH BECOMES HER es el musical de comedia ganador del Premio Tony® que es absolutamente hilariante, basado en la película clásica de 1992 con dirección y coreografía de ganador de Tony",
+          "pt": "Algumas pessoas fariam qualquer coisa para parecer eternamente fabulosas. Mas a famosa atriz Madeline Ashton e sua melhor inimiga Helen Sharp estão prestes a ir longe demais... graças a uma mulher misteriosa chamada Viola Van Horn e uma poção secreta que é de morrer. DEATH BECOMES HER é o musical de comédia vencedor do Tony Award® que é absolutamente hilariante, baseado no filme clássico de 1992 com direção e coreografia de vencedor do Tony",
+          "fr": "Certaines personnes feraient n'importe quoi pour rester éternellement fabuleuses. Mais la célèbre actrice Madeline Ashton et sa meilleure ennemie Helen Sharp sont sur le point d'aller trop loin... grâce à une femme mystérieuse nommée Viola Van Horn et une potion secrète qui vaut la peine de mourir. DEATH BECOMES HER est la comédie musicale hilarante gagnante du Tony Award® basée sur le film classique de 1992 avec direction et chorégraphie par un gagnant du Tony"
+        },
+        "source": "Ticketmaster",
+        "category": "arts",
+        "lat": 26.1193,
+        "lng": -80.149426
+      },
+      {
+        "id": "tm_1797785055168_gg2p",
+        "title": {
+          "en": "Slow Burn Theatre Co: Roald Dahl's Charlie and the Chocolate Factory",
+          "es": "Slow Burn Theatre Co: Charlie y la Fábrica de Chocolate de Roald Dahl",
+          "pt": "Slow Burn Theatre Co: Charlie e a Fábrica de Chocolate de Roald Dahl",
+          "fr": "Slow Burn Theatre Co: Charlie et la Chocolaterie de Roald Dahl"
+        },
+        "date": "2026-12-20",
+        "venue": "Amaturo Theater at Broward Center",
+        "address": "201 SW 5th Avenue, Ft Lauderdale, FL",
+        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fslow-burn-theatre-co-roald-dahls-ft-lauderdale-florida-12-20-2026%2Fevent%2F0D006437B466CD22&utm_medium=affiliate",
+        "free": false,
+        "price": "",
+        "image": "https://s1.ticketm.net/dam/a/af7/831bd0b4-083f-4f48-a93f-2573b31a5af7_RETINA_PORTRAIT_16_9.jpg",
+        "description": {
+          "en": "This fantastical musical follows young Charlie Bucket and his Grandpa Joe as they join four other Golden Ticket winners to tour the magical and mysterious chocolate factory of eccentric \"Candy Man\" Willy Wonka. When the factory gates are opened, experience the lifechanging journey through a world of \"Pure Imagination,\" revealed with Wonka's army of curious \"Oompa-Loompas.\" Who will win the lifetim",
+          "es": "Este musical fantástico sigue al joven Charlie Bucket y su abuelo Joe mientras se unen a otros cuatro ganadores de Boletos Dorados para recorrer la mágica y misteriosa fábrica de chocolate del excéntrico \"Hombre de Caramelo\" Willy Wonka. Cuando se abren las puertas de la fábrica, experimenta el viaje que cambia la vida a través de un mundo de \"Pura Imaginación\", revelado con el ejército de curiosas \"Oompa-Loompas\" de Wonka. ¿Quién ganará la vida?",
+          "pt": "Este musical fantástico segue o jovem Charlie Bucket e seu avô Joe enquanto se unem a outros quatro vencedores do Bilhete Dourado para fazer um tour pela fábrica de chocolate mágica e misteriosa do excêntrico \"Homem de Doces\" Willy Wonka. Quando os portões da fábrica são abertos, experimente a jornada que muda a vida através de um mundo de \"Pura Imaginação\", revelado com o exército de curiosas \"Oompa-Loompas\" de Wonka. Quem ganhará a vida?",
+          "fr": "Ce musical fantastique suit le jeune Charlie Bucket et son grand-père Joe alors qu'ils se joignent à quatre autres gagnants du Ticket d'Or pour visiter l'usine de chocolat magique et mystérieuse de l'excentrique \"Bonbon\" Willy Wonka. Lorsque les portes de l'usine s'ouvrent, découvrez le voyage qui change la vie à travers un monde d'\"Imagination Pure\", révélé avec l'armée de curieuses \"Oompa-Loompas\" de Wonka. Qui remportera la vie?"
+        },
+        "source": "Ticketmaster",
+        "category": "arts",
+        "lat": 26.1193,
+        "lng": -80.149426
+      },
+      {
+        "id": "tm_1797785055168_m1c7",
+        "title": {
+          "en": "Arts Ballet Theatre presents The Nutcracker",
+          "es": "Arts Ballet Theatre presenta El Cascanueces",
+          "pt": "Arts Ballet Theatre apresenta O Quebra-Nozes",
+          "fr": "Arts Ballet Theatre présente Le Casse-Noisette"
+        },
+        "date": "2026-12-20",
+        "venue": "Wells Hall at The Parker",
+        "address": "707 NE 8th Street, Ft Lauderdale, FL",
+        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Farts-ballet-theatre-presents-the-nutcracker-ft-lauderdale-florida-12-20-2026%2Fevent%2F0D0064E6E710E707&utm_medium=affiliate",
+        "free": false,
+        "price": "",
+        "image": "https://s1.ticketm.net/dam/a/8c7/48c28ba3-a025-41c0-8d05-5b745e88d8c7_RETINA_PORTRAIT_16_9.jpg",
+        "description": {
+          "en": "Whether you are discovering The Nutcracker for the very first time or continuing a cherished holiday tradition, Arts Ballet Theatre of Florida's 29th Anniversary production promises an unforgettable experience for audiences of all ages. Journey into a magical world of dancing snowflakes, the enchanting Waltz of the Flowers, the dazzling Sugar Plum Fairy, and Tchaikovsky's timeless score, brought t",
+          "es": "Ya sea que esté descubriendo El Cascanueces por primera vez o continuando una tradición navideña querida, la producción del 29º Aniversario del Arts Ballet Theatre de Florida promete una experiencia inolvidable para audiencias de todas las edades. Viaje a un mundo mágico de copos de nieve danzantes, el encantador Vals de las Flores, el deslumbrante Hada de Azúcar, y la partitura atemporal de Chaikovski, llevada",
+          "pt": "Quer você esteja descobrindo O Quebra-Nozes pela primeira vez ou continuando uma tradição natalina querida, a produção do 29º Aniversário do Arts Ballet Theatre da Flórida promete uma experiência inesquecível para audiências de todas as idades. Viaje para um mundo mágico de flocos de neve dançantes, o encantador Valsas das Flores, a deslumbrante Fada de Açúcar, e a partitura atemporal de Tchaikovsky, trazida",
+          "fr": "Que vous découvriez Le Casse-Noisette pour la première fois ou que vous poursuiviez une tradition des fêtes chère, la production du 29e anniversaire d'Arts Ballet Theatre de Floride promet une expérience inoubliable pour les audiences de tous les âges. Voyagez dans un monde magique de flocons de neige dansants, la Valse des Fleurs enchanteresse, la fée du Sucre éblouissante, et la partition intemporelle de Tchaïkovski, apportée"
+        },
+        "source": "Ticketmaster",
+        "category": "arts",
+        "lat": 26.134246,
+        "lng": -80.136172
+      },
+      {
+        "id": "tm_1797785055168_0i3h",
+        "title": {
+          "en": "Offset",
+          "es": "Offset",
+          "pt": "Offset",
+          "fr": "Offset"
+        },
+        "date": "2026-12-20",
+        "venue": "LIV Nightclub Miami",
+        "address": "4441 Collins Ave, Miami Beach, FL",
+        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Foffset-liv-nightclub-miami-tickets%2F15131263&utm_medium=affiliate",
+        "free": false,
+        "price": "",
+        "image": "https://s1.ticketm.net/dam/a/1a2/48eec5fb-5ec8-42da-9576-36cfc31ea1a2_RETINA_PORTRAIT_16_9.jpg",
+        "description": {
+          "en": "This event is 21 and over. Any ticket holder unable to present valid identification indicating that they are at least 21 years of age will not be admitted to this event, and will not be eligible for a refund. · Starts 23:30 · LIV Nightclub Miami",
+          "es": "Este evento es solo para mayores de 21 años. Cualquier titular de boleto que no pueda presentar una identificación válida que indique que tiene al menos 21 años de edad no será admitido en este evento y no será elegible para un reembolso. · Comienza 23:30 · LIV Nightclub Miami",
+          "pt": "Este evento é apenas para maiores de 21 anos. Qualquer titular de ingresso que não puder apresentar uma identificação válida indicando que tem pelo menos 21 anos de idade não será admitido neste evento e não será elegível para reembolso. · Começa 23:30 · LIV Nightclub Miami",
+          "fr": "Cet événement est réservé aux 21 ans et plus. Tout titulaire de billet qui ne peut pas présenter une pièce d'identité valide indiquant qu'il a au moins 21 ans ne sera pas admis à cet événement et ne sera pas admissible à un remboursement. · Commence 23:30 · LIV Nightclub Miami"
+        },
+        "source": "Ticketmaster",
+        "category": "music",
+        "lat": 25.817805,
+        "lng": -80.122143
+      },
+      {
+        "id": "tm_1797785055168_6ji7",
+        "title": {
+          "en": "Miami Dolphins v Los Angeles Chargers",
+          "es": "Miami Dolphins v Los Angeles Chargers",
+          "pt": "Miami Dolphins v Los Angeles Chargers",
+          "fr": "Miami Dolphins v Los Angeles Chargers"
+        },
+        "date": "2026-12-27",
+        "venue": "Hard Rock Stadium",
+        "address": "347 Don Shula Drive, Miami, FL",
+        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fmiami-dolphins-v-los-angeles-chargers-miami-florida-12-27-2026%2Fevent%2F0D00646CE5781340&utm_medium=affiliate",
+        "free": false,
+        "price": "",
+        "image": "https://s1.ticketm.net/dam/a/d39/4b18e97c-4544-448e-8163-8c158d23bd39_1325311_RETINA_PORTRAIT_16_9.jpg",
+        "description": {
+          "en": "Flex Schedule: Please be aware that there are certain games that are subject to flexible scheduling and the date and time of those games may be changed from what is currently reflected on the schedule and what may appear on the ticket. For more detailed information about NFL flexible scheduling procedures for the 2026 NFL Season please visit: https://www.nfl.com/ways-to-watch/flexible-scheduling-p",
+          "es": "Horario Flexible: Tenga en cuenta que hay ciertos juegos que están sujetos a programación flexible y la fecha y hora de esos juegos pueden cambiar de lo que actualmente se refleja en el horario y lo que puede aparecer en el boleto. Para obtener información más detallada sobre los procedimientos de programación flexible de la NFL para la Temporada 2026 de la NFL, visite: https://www.nfl.com/ways-to-watch/flexible-scheduling-p",
+          "pt": "Cronograma Flexível: Esteja ciente de que há certos jogos sujeitos a agendamento flexível e a data e hora desses jogos podem ser alteradas do que está atualmente refletido no cronograma e o que pode aparecer no ingresso. Para informações mais detalhadas sobre os procedimentos de agendamento flexível da NFL para a Temporada 2026 da NFL, visite: https://www.nfl.com/ways-to-watch/flexible-scheduling-p",
+          "fr": "Calendrier Flexible: Veuillez noter que certains matchs sont sujets à une programmation flexible et la date et l'heure de ces matchs peuvent être modifiées par rapport à ce qui est actuellement indiqué au calendrier et ce qui peut apparaître sur le billet. Pour des informations plus détaillées sur les procédures de programmation flexible de la NFL pour la saison 2026 de la NFL, veuillez visiter: https://www.nfl.com/ways-to-watch/flexible-scheduling-p"
+        },
+        "source": "Ticketmaster",
+        "category": "sports",
+        "lat": 25.957928,
+        "lng": -80.238866
+      },
+      {
+        "id": "tm_1797785055168_wjhv",
+        "title": {
+          "en": "Cirque Musica Holiday Wonderland - Produced by TCG Entertainment",
+          "es": "Cirque Musica Holiday Wonderland - Producido por TCG Entertainment",
+          "pt": "Cirque Musica Holiday Wonderland - Produzido por TCG Entertainment",
+          "fr": "Cirque Musica Holiday Wonderland - Produit par TCG Entertainment"
+        },
+        "date": "2026-12-27",
+        "venue": "Wells Hall at The Parker",
+        "address": "707 NE 8th Street, Ft Lauderdale, FL",
+        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fcirque-musica-holiday-wonderland-produced-by-ft-lauderdale-florida-12-27-2026%2Fevent%2F0D0064E2C31186D7&utm_medium=affiliate",
+        "free": false,
+        "price": "",
+        "image": "https://s1.ticketm.net/dam/a/b5c/53a0549e-068e-42f4-ac7c-ebcdaa592b5c_RETINA_PORTRAIT_16_9.jpg",
+        "description": {
+          "en": "This holiday season, experience the magic of cirque like never before with the all-new Cirque Musica Holiday Wonderland! A thrilling blend of world-class circus artistry and your favorite holiday music, this spectacular production will transport you to a winter wonderland of awe and enchantment. With breathtaking acrobatics, soaring aerial performances, and an all-new production for this year, Cir",
+          "es": "Esta temporada festiva, experimenta la magia del circo como nunca antes con el nuevo Cirque Musica Holiday Wonderland. Una emocionante mezcla de acrobacias circenses de clase mundial y tu música navideña favorita, esta producción espectacular te transportará a un país de las maravillas invernal lleno de asombro y encanto. Con acrobacias impresionantes, actuaciones aéreas soaring y una nueva producción para este año, Cir",
+          "pt": "Esta temporada festiva, experimente a magia do circo como nunca antes com o novo Cirque Musica Holiday Wonderland. Uma mistura emocionante de acrobacias circenses de classe mundial e sua música natalina favorita, esta produção espetacular o transportará a um país das maravilhas invernal cheio de admiração e encanto. Com acrobacias impressionantes, performances aéreas soaring e uma nova produção para este ano, Cir",
+          "fr": "Cette saison festive, découvrez la magie du cirque comme jamais auparavant avec le nouveau Cirque Musica Holiday Wonderland. Un mélange passionnant d'acrobaties circenses de classe mondiale et de votre musique de vacances préférée, cette production spectaculaire vous transportera dans un pays des merveilles hivernal rempli d'émerveillement et d'enchantement. Avec des acrobaties à couper le souffle, des performances aériennes soaring et une nouvelle production pour cette année, Cir"
+        },
+        "source": "Ticketmaster",
+        "category": "arts",
+        "lat": 26.134246,
+        "lng": -80.136172
+      },
+      {
+        "id": "tm_1797785055168_78v3",
+        "title": {
+          "en": "Miami Heat vs. Charlotte Hornets",
+          "es": "Miami Heat vs. Charlotte Hornets",
+          "pt": "Miami Heat vs. Charlotte Hornets",
+          "fr": "Miami Heat vs. Charlotte Hornets"
+        },
+        "date": "2026-12-27",
+        "venue": "Kaseya Center",
+        "address": "601 Biscayne Blvd, Miami, FL",
+        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fmiami-heat-vs-charlotte-hornets-miami-florida-12-27-2026%2Fevent%2F0D00650C8C26377D&utm_medium=affiliate",
+        "free": false,
+        "price": "",
+        "image": "https://s1.ticketm.net/dam/a/599/f9331497-7667-4f9d-9d26-d144cb25a599_1339911_RETINA_PORTRAIT_16_9.jpg",
+        "description": {
+          "en": "Sports · Basketball · Starts 18:00 · Kaseya Center",
+          "es": "Deportes · Baloncesto · Comienza 18:00 · Kaseya Center",
+          "pt": "Esportes · Basquete · Começa 18:00 · Kaseya Center",
+          "fr": "Sports · Basket-ball · Commence 18:00 · Kaseya Center"
+        },
+        "source": "Ticketmaster",
+        "category": "sports",
+        "lat": 25.781232,
+        "lng": -80.187805
+      },
+      {
+        "id": "tm_1797785055168_dp0p",
+        "title": {
+          "en": "Nights of Lights Miami",
+          "es": "Nights of Lights Miami",
+          "pt": "Nights of Lights Miami",
+          "fr": "Nights of Lights Miami"
+        },
+        "date": "2026-12-27",
+        "venue": "Miami Dade County Fair and Expo Center",
+        "address": "10901 SW 24 Street, Miami, FL",
+        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fevent%2FZ7r9jZ1AAAzjK&utm_medium=affiliate",
+        "free": false,
+        "price": "",
+        "image": "https://s1.ticketm.net/dam/c/8cf/a6653880-7899-4f67-8067-1f95f4d158cf_124761_RETINA_PORTRAIT_16_9.jpg",
+        "description": {
+          "en": "Starts 18:00 · Miami Dade County Fair and Expo Center",
+          "es": "Comienza 18:00 · Miami Dade County Fair and Expo Center",
+          "pt": "Começa 18:00 · Miami Dade County Fair and Expo Center",
+          "fr": "Commence 18:00 · Miami Dade County Fair and Expo Center"
+        },
+        "source": "Ticketmaster",
+        "lat": 25.7365,
+        "lng": -80.360603,
+        "category": "community"
+      },
+      {
+        "id": "tm_1797785055168_nzg7",
+        "title": {
+          "en": "NUTCRACKER! Magical Christmas Ballet",
+          "es": "NUTCRACKER! Ballet de Navidad Mágico",
+          "pt": "NUTCRACKER! Ballet de Natal Mágico",
+          "fr": "NUTCRACKER! Ballet de Noël Magique"
+        },
+        "date": "2026-12-28",
+        "venue": "Au-Rene Theater at the Broward Center",
+        "address": "201 SW 5th Avenue, Ft Lauderdale, FL",
+        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fnutcracker-magical-christmas-ballet-ft-lauderdale-florida-12-28-2026%2Fevent%2F0D0064D7E142E693&utm_medium=affiliate",
+        "free": false,
+        "price": "",
+        "image": "https://s1.ticketm.net/dam/a/cc1/0e35525a-c00e-494a-b080-a31c3deaccc1_RETINA_PORTRAIT_16_9.jpg",
+        "description": {
+          "en": "Share the joy of NUTCRACKER! Magical Christmas Ballet with family and friends. Give the gift of a spectacular holiday experience featuring an international cast, whimsical puppetry and opulent costumes and sets, hand-crafted by the finest artisans of Europe. Go back to a simpler time and make memories your family will cherish forever. Celebrate the season with America's most beloved Nutcracker tra",
+          "es": "Comparte la alegría del NUTCRACKER! Ballet de Navidad Mágico con familia y amigos. Regala la experiencia de un espectáculo navideño impresionante con un elenco internacional, titiritería caprichosa y trajes y escenarios opulentos, elaborados a mano por los mejores artesanos de Europa. Viaja a un tiempo más simple y crea recuerdos que tu familia atesorará para siempre. Celebra la temporada con el Cascanueces más amado de América tra",
+          "pt": "Compartilhe a alegria do NUTCRACKER! Ballet de Natal Mágico com família e amigos. Ofereça o presente de um espetáculo natalino espetacular apresentando um elenco internacional, marionetes caprichosas e figurinos e cenários opulentos, feitos à mão pelos melhores artesãos da Europa. Volte a um tempo mais simples e crie memórias que sua família vai apreciar para sempre. Celebre a temporada com o quebra-nozes mais amado da América tra",
+          "fr": "Partagez la joie du NUTCRACKER! Ballet de Noël Magique avec la famille et les amis. Offrez le cadeau d'un spectacle de vacances spectaculaire mettant en vedette une distribution internationale, des marionnettes fantaisistes et des costumes et décors somptueux, fabriqués à la main par les meilleurs artisans d'Europe. Revenez à une époque plus simple et créez des souvenirs que votre famille chérira pour toujours. Célébrez la saison avec le Casse-Noisette le plus aimé d'Amérique tra"
+        },
+        "source": "Ticketmaster",
+        "category": "arts",
+        "lat": 26.1193,
+        "lng": -80.149426
+      },
+      {
+        "id": "tm_1797785055168_xhl6",
+        "title": {
+          "en": "Jen Kramer's Magical Holiday Show",
+          "es": "Espectáculo Mágico Navideño de Jen Kramer",
+          "pt": "Show de Magia Natalina de Jen Kramer",
+          "fr": "Spectacle de Magie des Fêtes de Jen Kramer"
+        },
+        "date": "2026-12-28",
+        "venue": "Wells Hall at The Parker",
+        "address": "707 NE 8th Street, Ft Lauderdale, FL",
+        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fjen-kramers-magical-holiday-show-ft-lauderdale-florida-12-28-2026%2Fevent%2F0D0064D9B4F89933&utm_medium=affiliate",
+        "free": false,
+        "price": "",
+        "image": "https://s1.ticketm.net/dam/a/0e4/99501568-059f-44d0-8120-a8652bc730e4_1019271_RETINA_PORTRAIT_16_9.jpg",
+        "description": {
+          "en": "Celebrate the most magical time of the year at Jen Kramer's Magical Holiday Show as she turns the impossible into the impossible-to-ignore, wowing audiences with her contagious smile and world-class sleight-of-hand. A member of the Society of American Magicians, the International Brotherhood of Magicians, the Academy of Magical Arts and Hollywood's world-famous Magic Castle, Jen has performed for ",
+          "es": "Celebra la época más mágica del año en el Espectáculo Mágico Navideño de Jen Kramer mientras convierte lo imposible en algo imposible de ignorar, maravillando a las audiencias con su sonrisa contagiosa y su técnica de manipulación de clase mundial. Miembro de la Sociedad de Magos Estadounidenses, la Hermandad Internacional de Magos, la Academia de Artes Mágicas y la famosa Magic Castle de Hollywood, Jen ha actuado para",
+          "pt": "Celebre a época mais mágica do ano no Show de Magia Natalina de Jen Kramer, enquanto ela transforma o impossível em algo impossível de ignorar, maravilhando o público com seu sorriso contagiante e sua destreza de classe mundial. Membro da Sociedade de Mágicos Americanos, da Fraternidade Internacional de Mágicos, da Academia de Artes Mágicas e do famoso Magic Castle de Hollywood, Jen atuou para",
+          "fr": "Célébrez la période la plus magique de l'année au Spectacle de Magie des Fêtes de Jen Kramer alors qu'elle transforme l'impossible en quelque chose d'impossible à ignorer, émerveillant le public avec son sourire contagieux et son savoir-faire de classe mondiale. Membre de la Société des Magiciens Américains, de la Fraternité Internationale des Magiciens, de l'Académie des Arts Magiques et du célèbre Magic Castle d'Hollywood, Jen a performé pour"
+        },
+        "source": "Ticketmaster",
+        "category": "arts",
+        "lat": 26.134246,
+        "lng": -80.136172
+      },
+      {
+        "id": "tm_1797785055168_v037",
+        "title": {
+          "en": "Florida Panthers vs. Nashville Predators",
+          "es": "Florida Panthers vs. Nashville Predators",
+          "pt": "Florida Panthers vs. Nashville Predators",
+          "fr": "Florida Panthers vs. Nashville Predators"
+        },
+        "date": "2026-12-28",
+        "venue": "Amerant Bank Arena",
+        "address": "1 Panther Parkway, Sunrise, FL",
+        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fevent%2FZ7r9jZ1A7J484&utm_medium=affiliate",
+        "free": false,
+        "price": "",
+        "image": "https://s1.ticketm.net/dam/a/abe/d0744d86-45bf-4bb5-b1c2-9b3d73d66abe_RETINA_PORTRAIT_16_9.jpg",
+        "description": {
+          "en": "Sports · Hockey · Starts 19:00 · Amerant Bank Arena",
+          "es": "Deportes · Hockey · Comienza 19:00 · Amerant Bank Arena",
+          "pt": "Esportes · Hóquei · Começa 19:00 · Amerant Bank Arena",
+          "fr": "Sports · Hockey · Commence 19:00 · Amerant Bank Arena"
+        },
+        "source": "Ticketmaster",
+        "category": "sports",
+        "lat": 26.238701,
+        "lng": -80.370499
       }
     ]
   },
@@ -4723,7 +4591,7 @@
     ]
   },
   "advisories": {
-    "fetchedAt": "2026-12-19T16:28:26.854Z",
+    "fetchedAt": "2026-12-20T16:45:20.795Z",
     "items": []
   }
 }
