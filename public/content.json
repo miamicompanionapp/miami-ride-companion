@@ -1,58 +1,32 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-21T20:44:58.888Z",
+    "lastUpdated": "2026-12-22T18:41:45.291Z",
     "publishedBy": "daily-refresh[bot]",
     "version": "1.0.0"
   },
   "weather": {
-    "fetchedAt": "2026-12-21T20:44:54.882Z",
+    "fetchedAt": "2026-12-22T18:41:41.130Z",
     "current": {
-      "temp_f": 74,
-      "feels_f": 75,
+      "temp_f": 77,
+      "feels_f": 82,
       "description": {
         "en": "Current conditions",
         "es": "Condiciones actuales",
         "pt": "Condições atuais",
         "fr": "Conditions actuelles"
       },
-      "humidity": 57,
-      "wind_mph": 4,
-      "rain_chance": 5,
+      "humidity": 75,
+      "wind_mph": 7,
+      "rain_chance": 36,
       "weathercode": 3
     },
     "forecast": [
       {
-        "date": "2026-12-21",
-        "high_f": 77,
-        "low_f": 64,
-        "weathercode": 53,
-        "rain_chance": 5,
-        "description": {
-          "en": "Partly cloudy",
-          "es": "Parcialmente nublado",
-          "pt": "Parcialmente nublado",
-          "fr": "Partiellement nuageux"
-        }
-      },
-      {
         "date": "2026-12-22",
-        "high_f": 78,
-        "low_f": 67,
-        "weathercode": 53,
-        "rain_chance": 30,
-        "description": {
-          "en": "Partly cloudy",
-          "es": "Parcialmente nublado",
-          "pt": "Parcialmente nublado",
-          "fr": "Partiellement nuageux"
-        }
-      },
-      {
-        "date": "2026-12-23",
         "high_f": 79,
-        "low_f": 72,
+        "low_f": 70,
         "weathercode": 51,
-        "rain_chance": 19,
+        "rain_chance": 36,
         "description": {
           "en": "Light drizzle",
           "es": "Llovizna ligera",
@@ -61,11 +35,24 @@
         }
       },
       {
+        "date": "2026-12-23",
+        "high_f": 78,
+        "low_f": 73,
+        "weathercode": 3,
+        "rain_chance": 15,
+        "description": {
+          "en": "Overcast",
+          "es": "Nublado",
+          "pt": "Encoberto",
+          "fr": "Couvert"
+        }
+      },
+      {
         "date": "2026-12-24",
         "high_f": 80,
         "low_f": 67,
-        "weathercode": 55,
-        "rain_chance": 70,
+        "weathercode": 53,
+        "rain_chance": 69,
         "description": {
           "en": "Partly cloudy",
           "es": "Parcialmente nublado",
@@ -76,161 +63,174 @@
       {
         "date": "2026-12-25",
         "high_f": 68,
-        "low_f": 61,
-        "weathercode": 51,
-        "rain_chance": 70,
+        "low_f": 60,
+        "weathercode": 55,
+        "rain_chance": 69,
         "description": {
-          "en": "Light drizzle",
-          "es": "Llovizna ligera",
-          "pt": "Chuvisco leve",
-          "fr": "Bruine légère"
+          "en": "Partly cloudy",
+          "es": "Parcialmente nublado",
+          "pt": "Parcialmente nublado",
+          "fr": "Partiellement nuageux"
+        }
+      },
+      {
+        "date": "2026-12-26",
+        "high_f": 75,
+        "low_f": 68,
+        "weathercode": 53,
+        "rain_chance": 14,
+        "description": {
+          "en": "Partly cloudy",
+          "es": "Parcialmente nublado",
+          "pt": "Parcialmente nublado",
+          "fr": "Partiellement nuageux"
         }
       }
     ],
     "hourly": [
       {
-        "hour": "15:00",
-        "temp_f": 76,
-        "weathercode": 3,
-        "rain_chance": 1
-      },
-      {
-        "hour": "16:00",
-        "temp_f": 74,
-        "weathercode": 3,
-        "rain_chance": 2
-      },
-      {
-        "hour": "17:00",
-        "temp_f": 72,
-        "weathercode": 3,
-        "rain_chance": 2
-      },
-      {
-        "hour": "18:00",
-        "temp_f": 71,
-        "weathercode": 53,
-        "rain_chance": 1
-      },
-      {
-        "hour": "19:00",
-        "temp_f": 70,
-        "weathercode": 3,
-        "rain_chance": 2
-      },
-      {
-        "hour": "20:00",
-        "temp_f": 69,
-        "weathercode": 3,
-        "rain_chance": 4
-      },
-      {
-        "hour": "21:00",
-        "temp_f": 68,
-        "weathercode": 3,
-        "rain_chance": 3
-      },
-      {
-        "hour": "22:00",
-        "temp_f": 67,
-        "weathercode": 3,
-        "rain_chance": 5
-      },
-      {
-        "hour": "23:00",
-        "temp_f": 68,
-        "weathercode": 3,
-        "rain_chance": 5
-      },
-      {
-        "hour": "00:00",
-        "temp_f": 68,
-        "weathercode": 3,
-        "rain_chance": 4
-      },
-      {
-        "hour": "01:00",
-        "temp_f": 69,
-        "weathercode": 51,
-        "rain_chance": 4
-      },
-      {
-        "hour": "02:00",
-        "temp_f": 69,
-        "weathercode": 51,
-        "rain_chance": 6
-      },
-      {
-        "hour": "03:00",
-        "temp_f": 69,
-        "weathercode": 3,
-        "rain_chance": 12
-      },
-      {
-        "hour": "04:00",
-        "temp_f": 69,
-        "weathercode": 2,
-        "rain_chance": 12
-      },
-      {
-        "hour": "05:00",
-        "temp_f": 69,
+        "hour": "13:00",
+        "temp_f": 79,
         "weathercode": 3,
         "rain_chance": 11
       },
       {
-        "hour": "06:00",
-        "temp_f": 68,
-        "weathercode": 53,
-        "rain_chance": 12
-      },
-      {
-        "hour": "07:00",
-        "temp_f": 68,
-        "weathercode": 51,
-        "rain_chance": 19
-      },
-      {
-        "hour": "08:00",
-        "temp_f": 69,
+        "hour": "14:00",
+        "temp_f": 77,
         "weathercode": 3,
         "rain_chance": 24
       },
       {
-        "hour": "09:00",
+        "hour": "15:00",
+        "temp_f": 77,
+        "weathercode": 3,
+        "rain_chance": 36
+      },
+      {
+        "hour": "16:00",
+        "temp_f": 77,
+        "weathercode": 51,
+        "rain_chance": 29
+      },
+      {
+        "hour": "17:00",
+        "temp_f": 74,
+        "weathercode": 3,
+        "rain_chance": 22
+      },
+      {
+        "hour": "18:00",
+        "temp_f": 73,
+        "weathercode": 51,
+        "rain_chance": 21
+      },
+      {
+        "hour": "19:00",
+        "temp_f": 72,
+        "weathercode": 51,
+        "rain_chance": 16
+      },
+      {
+        "hour": "20:00",
+        "temp_f": 72,
+        "weathercode": 3,
+        "rain_chance": 11
+      },
+      {
+        "hour": "21:00",
+        "temp_f": 73,
+        "weathercode": 2,
+        "rain_chance": 7
+      },
+      {
+        "hour": "22:00",
+        "temp_f": 73,
+        "weathercode": 0,
+        "rain_chance": 5
+      },
+      {
+        "hour": "23:00",
+        "temp_f": 73,
+        "weathercode": 0,
+        "rain_chance": 4
+      },
+      {
+        "hour": "00:00",
+        "temp_f": 73,
+        "weathercode": 0,
+        "rain_chance": 4
+      },
+      {
+        "hour": "01:00",
+        "temp_f": 73,
+        "weathercode": 0,
+        "rain_chance": 3
+      },
+      {
+        "hour": "02:00",
+        "temp_f": 73,
+        "weathercode": 0,
+        "rain_chance": 4
+      },
+      {
+        "hour": "03:00",
         "temp_f": 73,
         "weathercode": 3,
-        "rain_chance": 19
+        "rain_chance": 5
+      },
+      {
+        "hour": "04:00",
+        "temp_f": 73,
+        "weathercode": 0,
+        "rain_chance": 7
+      },
+      {
+        "hour": "05:00",
+        "temp_f": 73,
+        "weathercode": 1,
+        "rain_chance": 7
+      },
+      {
+        "hour": "06:00",
+        "temp_f": 73,
+        "weathercode": 0,
+        "rain_chance": 5
+      },
+      {
+        "hour": "07:00",
+        "temp_f": 73,
+        "weathercode": 0,
+        "rain_chance": 5
+      },
+      {
+        "hour": "08:00",
+        "temp_f": 75,
+        "weathercode": 1,
+        "rain_chance": 4
+      },
+      {
+        "hour": "09:00",
+        "temp_f": 77,
+        "weathercode": 0,
+        "rain_chance": 4
       },
       {
         "hour": "10:00",
-        "temp_f": 76,
-        "weathercode": 2,
-        "rain_chance": 17
+        "temp_f": 78,
+        "weathercode": 0,
+        "rain_chance": 4
       },
       {
         "hour": "11:00",
         "temp_f": 78,
-        "weathercode": 2,
-        "rain_chance": 22
+        "weathercode": 1,
+        "rain_chance": 10
       },
       {
         "hour": "12:00",
         "temp_f": 78,
-        "weathercode": 2,
-        "rain_chance": 30
-      },
-      {
-        "hour": "13:00",
-        "temp_f": 76,
-        "weathercode": 3,
-        "rain_chance": 19
-      },
-      {
-        "hour": "14:00",
-        "temp_f": 77,
-        "weathercode": 2,
-        "rain_chance": 20
+        "weathercode": 1,
+        "rain_chance": 7
       }
     ]
   },
@@ -2480,84 +2480,6 @@
         "category": "music"
       },
       {
-        "id": "tm_1797528922229_kwhg",
-        "title": {
-          "en": "Miami Hurricanes Men's Basketball vs. USC Upstate Spartans",
-          "es": "Baloncesto Masculino de Miami Hurricanes vs. USC Upstate Spartans",
-          "pt": "Basquete Masculino do Miami Hurricanes vs. USC Upstate Spartans",
-          "fr": "Basketball Hommes Miami Hurricanes vs. USC Upstate Spartans"
-        },
-        "date": "2026-12-21",
-        "venue": "Watsco Center at the University of Miami",
-        "address": "1245 Dauer Dr, Coral Gables, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fmiami-hurricanes-mens-basketball-vs-usc-coral-gables-florida-12-21-2026%2Fevent%2F0D0065478FBD4A1F&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/a/f63/7413cf43-4e17-412d-b3d2-e88a96294f63_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "Sports · Basketball · Starts 13:00 · Watsco Center at the University of Miami",
-          "es": "Deportes · Baloncesto · Comienza 13:00 · Watsco Center en la Universidad de Miami",
-          "pt": "Esportes · Basquete · Começa 13:00 · Watsco Center na Universidade de Miami",
-          "fr": "Sports · Basketball · Commence 13:00 · Watsco Center à l'Université de Miami"
-        },
-        "source": "Ticketmaster",
-        "category": "sports",
-        "lat": 25.7150805,
-        "lng": -80.2791777
-      },
-      {
-        "id": "tm_1797528922229_zzft",
-        "title": {
-          "en": "Florida Panthers vs. St. Louis Blues",
-          "es": "Florida Panthers vs. St. Louis Blues",
-          "pt": "Florida Panthers vs. St. Louis Blues",
-          "fr": "Florida Panthers vs. St. Louis Blues"
-        },
-        "date": "2026-12-21",
-        "venue": "Amerant Bank Arena",
-        "address": "1 Panther Parkway, Sunrise, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fevent%2FZ7r9jZ1A7J48K&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/a/abe/d0744d86-45bf-4bb5-b1c2-9b3d73d66abe_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "Sports · Hockey · Starts 19:00 · Amerant Bank Arena",
-          "es": "Deportes · Hockey · Comienza 19:00 · Amerant Bank Arena",
-          "pt": "Esportes · Hóquei · Começa 19:00 · Amerant Bank Arena",
-          "fr": "Sports · Hockey · Commence 19:00 · Amerant Bank Arena"
-        },
-        "source": "Ticketmaster",
-        "category": "sports",
-        "lat": 26.238701,
-        "lng": -80.370499
-      },
-      {
-        "id": "tm_1797528922229_uqba",
-        "title": {
-          "en": "Miami Heat vs. Chicago Bulls",
-          "es": "Miami Heat vs. Chicago Bulls",
-          "pt": "Miami Heat vs. Chicago Bulls",
-          "fr": "Miami Heat vs. Chicago Bulls"
-        },
-        "date": "2026-12-21",
-        "venue": "Kaseya Center",
-        "address": "601 Biscayne Blvd, Miami, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fmiami-heat-vs-chicago-bulls-miami-florida-12-21-2026%2Fevent%2F0D00650C8D2F38AE&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/a/599/f9331497-7667-4f9d-9d26-d144cb25a599_1339911_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "Sports · Basketball · Starts 19:30 · Kaseya Center",
-          "es": "Deportes · Baloncesto · Comienza 19:30 · Kaseya Center",
-          "pt": "Esportes · Basquete · Começa 19:30 · Kaseya Center",
-          "fr": "Sports · Basketball · Commence 19:30 · Kaseya Center"
-        },
-        "source": "Ticketmaster",
-        "category": "sports",
-        "lat": 25.781232,
-        "lng": -80.187805
-      },
-      {
         "id": "tm_1797528922229_wals",
         "title": {
           "en": "Miami Hurricanes Women's Basketball vs. Boston College Eagles",
@@ -3500,32 +3422,6 @@
         "category": "community"
       },
       {
-        "id": "tm_1797885831538_ozv6",
-        "title": {
-          "en": "Death Becomes Her (Touring)",
-          "es": "La Muerte le Sienta Bien (Gira)",
-          "pt": "A Morte Fica Bem Nela (Turnê)",
-          "fr": "La Mort lui va si bien (Tournée)"
-        },
-        "date": "2026-12-21",
-        "venue": "Au-Rene Theater at the Broward Center",
-        "address": "201 SW 5th Avenue, Ft Lauderdale, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fdeath-becomes-her-touring-ft-lauderdale-florida-12-21-2026%2Fevent%2F0D00651BD7CDADE8&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/a/247/0d5e0eb9-b130-418a-878f-53bf08b55247_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "Some people will do anything to look eternally fabulous. But famous actress Madeline Ashton and her best frenemy Helen Sharp are about to go too far... thanks to a mysterious woman named Viola Van Horn and a secret potion that's to die for. DEATH BECOMES HER is the Tony Award® -winning drop-dead hilarious new musical comedy based on the classic 1992 film with direction and choreography by Tony win",
-          "es": "Algunas personas harán cualquier cosa para verse eternamente fabulosas. Pero la famosa actriz Madeline Ashton y su mejor enemiga Helen Sharp están a punto de llegar demasiado lejos... gracias a una mujer misteriosa llamada Viola Van Horn y una poción secreta que es de morirse. DEATH BECOMES HER es el musical de comedia ganador del Premio Tony® que te dejará sin aliento, basado en la película clásica de 1992 con dirección y coreografía de ganador del Tony",
-          "pt": "Algumas pessoas farão qualquer coisa para parecer eternamente fabulosas. Mas a famosa atriz Madeline Ashton e sua melhor inimiga Helen Sharp estão prestes a ir longe demais... graças a uma mulher misteriosa chamada Viola Van Horn e uma poção secreta que é de morrer. DEATH BECOMES HER é o musical de comédia vencedor do Tony Award® que te deixará sem fôlego, baseado no filme clássico de 1992 com direção e coreografia de vencedor do Tony",
-          "fr": "Certaines personnes feront n'importe quoi pour rester éternellement fabuleuses. Mais la célèbre actrice Madeline Ashton et sa meilleure ennemie Helen Sharp sont sur le point d'aller trop loin... grâce à une femme mystérieuse nommée Viola Van Horn et une potion secrète qui tue. DEATH BECOMES HER est la comédie musicale hilare lauréate du Tony Award® basée sur le film classique de 1992 avec la direction et la chorégraphie du gagnant du Tony"
-        },
-        "source": "Ticketmaster",
-        "category": "arts",
-        "lat": 26.1193,
-        "lng": -80.149426
-      },
-      {
         "id": "tm_1797885831538_1e63",
         "title": {
           "en": "Miami City Ballet Presents George Balanchine's The Nutcracker (Recommended for ages 4 and Up)",
@@ -3862,6 +3758,134 @@
         "category": "music",
         "lat": 25.817805,
         "lng": -80.122143
+      },
+      {
+        "id": "rss_1797964871274_7izr",
+        "title": {
+          "en": "Final Weekend: Pinecrest Gardens Nights of Lights",
+          "es": "Fin de Semana Final: Noches de Luces en Pinecrest Gardens",
+          "pt": "Fim de Semana Final: Noites de Luzes no Pinecrest Gardens",
+          "fr": "Dernier Weekend : Nuits des Lumières aux Jardins de Pinecrest"
+        },
+        "date": "2026-12-22",
+        "venue": "Miami on the Cheap",
+        "address": "",
+        "url": "https://miamionthecheap.com/pinecrest-gardens-nights-of-lights/",
+        "free": false,
+        "price": "",
+        "image": "https://miamionthecheap.com/lotc-cms/wp-content/uploads/2025/11/pinecrest-gardens-nights-of-lights-728x485.jpg",
+        "description": {
+          "en": "South Florida on the Cheap Pinecrest Gardens' Nights of Lights features glittering, larger-than-life installations to celebrate the season in style. Peruse thousands of lights and wander through a holiday-themed maze. This year's edition is scheduled... Copyright South Florida on the Cheap. The post Final Weekend: Pinecrest Gardens Nights of Lights appeared first on South Florida on the Cheap.",
+          "es": "South Florida on the Cheap Pinecrest Gardens' Nights of Lights presenta instalaciones brillantes de gran tamaño para celebrar la temporada con estilo. Recorre miles de luces y pasea por un laberinto temático navideño. La edición de este año está programada... Copyright South Florida on the Cheap. El artículo Fin de Semana Final: Noches de Luces en Pinecrest Gardens apareció primero en South Florida on the Cheap.",
+          "pt": "South Florida on the Cheap Pinecrest Gardens' Nights of Lights apresenta instalações brilhantes e gigantes para celebrar a temporada com estilo. Percorra milhares de luzes e caminhe por um labirinto temático de férias. A edição deste ano está programada... Copyright South Florida on the Cheap. O artigo Fim de Semana Final: Noites de Luzes no Pinecrest Gardens apareceu primeiro em South Florida on the Cheap.",
+          "fr": "Les Nuits des Lumières du Pinecrest Gardens de South Florida on the Cheap présentent des installations brillantes de grande envergure pour célébrer la saison avec style. Parcourez des milliers de lumières et déambulez dans un labyrinthe sur le thème des vacances. L'édition de cette année est prévue... Copyright South Florida on the Cheap. L'article Dernier Weekend : Nuits des Lumières aux Jardins de Pinecrest a été publié en premier sur South Florida on the Cheap."
+        },
+        "source": "Miami on the Cheap",
+        "category": "community"
+      },
+      {
+        "id": "tm_1797964871801_fxro",
+        "title": {
+          "en": "Death Becomes Her (Touring)",
+          "es": "Death Becomes Her (Gira)",
+          "pt": "Death Becomes Her (Turnê)",
+          "fr": "Death Becomes Her (Tournée)"
+        },
+        "date": "2026-12-22",
+        "venue": "Au-Rene Theater at the Broward Center",
+        "address": "201 SW 5th Avenue, Ft Lauderdale, FL",
+        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fdeath-becomes-her-touring-ft-lauderdale-florida-12-22-2026%2Fevent%2F0D00651BD7D2ADF6&utm_medium=affiliate",
+        "free": false,
+        "price": "",
+        "image": "https://s1.ticketm.net/dam/a/247/0d5e0eb9-b130-418a-878f-53bf08b55247_RETINA_PORTRAIT_16_9.jpg",
+        "description": {
+          "en": "Some people will do anything to look eternally fabulous. But famous actress Madeline Ashton and her best frenemy Helen Sharp are about to go too far... thanks to a mysterious woman named Viola Van Horn and a secret potion that's to die for. DEATH BECOMES HER is the Tony Award® -winning drop-dead hilarious new musical comedy based on the classic 1992 film with direction and choreography by Tony win",
+          "es": "Algunos harían cualquier cosa para verse eternamente fabulosos. Pero la famosa actriz Madeline Ashton y su mejor enemiga Helen Sharp están a punto de ir demasiado lejos... gracias a una misteriosa mujer llamada Viola Van Horn y una poción secreta que es de morirse. DEATH BECOMES HER es el musical de comedia ganador del Premio Tony® hilarante e innovador basado en la película clásica de 1992 con dirección y coreografía de ganador Tony",
+          "pt": "Algumas pessoas fariam qualquer coisa para parecer eternamente fabulosas. Mas a famosa atriz Madeline Ashton e sua melhor inimiga Helen Sharp estão prestes a ir longe demais... graças a uma mulher misteriosa chamada Viola Van Horn e uma poção secreta que é de morrer. DEATH BECOMES HER é o musical de comédia vencedor do Tony Award® novo e hilariante baseado no filme clássico de 1992 com direção e coreografia de vencedor Tony",
+          "fr": "Certaines personnes feraient n'importe quoi pour rester éternellement fabuleuses. Mais la célèbre actrice Madeline Ashton et sa meilleure ennemie Helen Sharp sont sur le point d'aller trop loin... grâce à une femme mystérieuse nommée Viola Van Horn et une potion secrète à tomber. DEATH BECOMES HER est la nouvelle comédie musicale hilarante gagnante du Tony Award® basée sur le film classique de 1992 avec direction et chorégraphie par un gagnant Tony"
+        },
+        "source": "Ticketmaster",
+        "category": "arts",
+        "lat": 26.1193,
+        "lng": -80.149426
+      },
+      {
+        "id": "tm_1797964871801_ib1e",
+        "title": {
+          "en": "Miami Heat vs. Chicago Bulls",
+          "es": "Miami Heat vs. Chicago Bulls",
+          "pt": "Miami Heat vs. Chicago Bulls",
+          "fr": "Miami Heat vs. Chicago Bulls"
+        },
+        "date": "2026-12-23",
+        "venue": "Kaseya Center",
+        "address": "601 Biscayne Blvd, Miami, FL",
+        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fmiami-heat-vs-chicago-bulls-miami-florida-12-23-2026%2Fevent%2F0D00650C8C213777&utm_medium=affiliate",
+        "free": false,
+        "price": "",
+        "image": "https://s1.ticketm.net/dam/a/599/f9331497-7667-4f9d-9d26-d144cb25a599_1339911_RETINA_PORTRAIT_16_9.jpg",
+        "description": {
+          "en": "Sports · Basketball · Starts 19:30 · Kaseya Center",
+          "es": "Deportes · Baloncesto · Comienza 19:30 · Kaseya Center",
+          "pt": "Esportes · Basquete · Começa 19:30 · Kaseya Center",
+          "fr": "Sports · Basket-ball · Commence 19:30 · Kaseya Center"
+        },
+        "source": "Ticketmaster",
+        "category": "sports",
+        "lat": 25.781232,
+        "lng": -80.187805
+      },
+      {
+        "id": "tm_1797964871802_q7dz",
+        "title": {
+          "en": "John Oliver",
+          "es": "John Oliver",
+          "pt": "John Oliver",
+          "fr": "John Oliver"
+        },
+        "date": "2026-12-31",
+        "venue": "Au-Rene Theater at the Broward Center",
+        "address": "201 SW 5th Avenue, Ft Lauderdale, FL",
+        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fjohn-oliver-ft-lauderdale-florida-12-31-2026%2Fevent%2F0D006503C3867B92&utm_medium=affiliate",
+        "free": false,
+        "price": "",
+        "image": "https://s1.ticketm.net/dam/a/298/d6ce65e1-6739-4fa6-a7af-4c9b5334d298_RETINA_PORTRAIT_16_9.jpg",
+        "description": {
+          "en": "John Oliver is an Emmy and Writer's Guild award-winning writer, comedian and host of the HBO show, Last Week Tonight with John Oliver. On his occasional breaks from television, Oliver returns to his first love of stand-up, performing to sold-out venues around the world. From 2006 to 2013, Oliver was a correspondent on the multi-award winning The Daily Show with Jon Stewart, guest-hosting the show ",
+          "es": "John Oliver es un escritor ganador de un Emmy y un Premio de la Escritores Guild, comediante y anfitrión del programa de HBO, Last Week Tonight con John Oliver. En sus ocasionales descansos de la televisión, Oliver regresa a su primer amor del stand-up, presentándose en lugares agotados alrededor del mundo. De 2006 a 2013, Oliver fue corresponsal en el multi-premiado The Daily Show con Jon Stewart, siendo anfitrión invitado del programa",
+          "pt": "John Oliver é um escritor premiado com Emmy e Writer's Guild, comediante e apresentador do programa da HBO, Last Week Tonight com John Oliver. Em seus ocasionais intervalos da televisão, Oliver retorna ao seu primeiro amor do stand-up, apresentando-se em locais esgotados em todo o mundo. De 2006 a 2013, Oliver foi correspondente no multi-premiado The Daily Show com Jon Stewart, apresentando como convidado do programa",
+          "fr": "John Oliver est un écrivain primé aux Emmy et à la Writer's Guild, comédien et animateur de l'émission HBO, Last Week Tonight avec John Oliver. Lors de ses pauses occasionnelles à la télévision, Oliver revient à son premier amour du stand-up, se produisant dans des salles combles du monde entier. De 2006 à 2013, Oliver a été correspondant sur le multi-récompensé The Daily Show avec Jon Stewart, animant occasionnellement l'émission"
+        },
+        "source": "Ticketmaster",
+        "category": "comedy",
+        "lat": 26.1193,
+        "lng": -80.149426
+      },
+      {
+        "id": "tm_1797964871802_d95f",
+        "title": {
+          "en": "Murray the Magician",
+          "es": "Murray el Mago",
+          "pt": "Murray, o Mágico",
+          "fr": "Murray le Magicien"
+        },
+        "date": "2026-12-31",
+        "venue": "The Studio at Mizner Park",
+        "address": "201 W Plaza Real, Boca Raton, FL",
+        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fmurray-the-magician-boca-raton-florida-12-31-2026%2Fevent%2F0D00652EAAA47891&utm_medium=affiliate",
+        "free": false,
+        "price": "",
+        "image": "https://s1.ticketm.net/dam/a/54c/3646d1d6-c6b9-4b31-b799-2b6e7606654c_1395321_RETINA_PORTRAIT_16_9.jpg",
+        "description": {
+          "en": "Murray SawChuck, Hairlarious Deceptions - Mind-Blowing Magic - Hilarious Comedy Direct from the bright lights of Las Vegas Strip, Murray SawChuck Hall of Fame Magician brings his wildly entertaining show to YOU! Known for his unforgettable personality and gravity-defying hair, Murray blends jaw-dropping magic with fast-paced comedy that keeps audiences laughing and guessing the entire time. You ma",
+          "es": "Murray SawChuck, Engaños Hilarantes - Magia Alucinante - Comedia Hilarante Directo de las brillantes luces de Las Vegas Strip, el Mago del Salón de la Fama Murray SawChuck trae su espectáculo salvajemente entretenido a TI. Conocido por su personalidad inolvidable y su cabello que desafía la gravedad, Murray mezcla magia impresionante con comedia rápida que mantiene a la audiencia riendo y adivinando todo el tiempo. Puedes",
+          "pt": "Murray SawChuck, Enganos Hilarantes - Magia de Tirar o Fôlego - Comédia Hilariante Direto das luzes brilhantes da Las Vegas Strip, o Mago do Hall da Fama Murray SawChuck traz seu espetáculo selvagemente entretido para VOCÊ! Conhecido por sua personalidade inesquecível e cabelo que desafia a gravidade, Murray mistura magia impressionante com comédia de ritmo acelerado que mantém o público rindo e adivinhando o tempo todo. Você pode",
+          "fr": "Murray SawChuck, Tromperies Hilarantes - Magie Vertigineuse - Comédie Hilarante Directement des lumières brillantes de la bande de Las Vegas, le Magicien du Hall of Fame Murray SawChuck apporte son spectacle sauvagement divertissant à VOUS! Connu pour sa personnalité inoubliable et ses cheveux qui défient la gravité, Murray mélange la magie époustouflante avec une comédie au rythme rapide qui garde le public riant et devinant tout le temps. Vous pouvez"
+        },
+        "source": "Ticketmaster",
+        "category": "arts",
+        "lat": 26.35289,
+        "lng": -80.08569
       }
     ]
   },
@@ -4765,10 +4789,10 @@
     ]
   },
   "advisories": {
-    "fetchedAt": "2026-12-21T20:44:54.882Z",
+    "fetchedAt": "2026-12-22T18:41:41.130Z",
     "items": [
       {
-        "id": "nws_urn-oid-2.49.0.1.840.0.43cc5c01aed3d90ea389956497bdcb7d21f4077c.002.1",
+        "id": "nws_urn-oid-2.49.0.1.840.0.6109decd3ec2417b076e4b40600657c1c319b899.002.1",
         "type": "weather",
         "severity": "moderate",
         "title": {
@@ -4778,15 +4802,15 @@
           "fr": "Avis de Courants de Baïn"
         },
         "detail": {
-          "en": "* WHAT...Dangerous rip currents expected.\n\n* WHERE...Coastal Broward County and Coastal Miami Dade County.\n\n* WHEN...From this evening through Wednesday evening.\n\n* IMPACTS...Rip currents can sweep even the best swimmers away\nfrom shore into deeper water.",
-          "es": "* QUÉ...Se esperan corrientes de resaca peligrosas.\n\n* DÓNDE...Condado costero de Broward y Condado costero de Miami Dade.\n\n* CUÁNDO...Desde esta tarde hasta el miércoles por la tarde.\n\n* IMPACTOS...Las corrientes de resaca pueden arrastrar incluso a los mejores nadadores lejos de la costa hacia aguas más profundas.",
-          "pt": "* O QUÊ...Correntes de retorno perigosas esperadas.\n\n* ONDE...Condado costeiro de Broward e Condado costeiro de Miami Dade.\n\n* QUANDO...Desde esta noite até quarta-feira à noite.\n\n* IMPACTOS...Correntes de retorno podem arrastar até mesmo os melhores nadadores para longe da costa em água mais profunda.",
-          "fr": "* QUOI...Courants de retour dangereux attendus.\n\n* OÙ...Comté côtier de Broward et Comté côtier de Miami Dade.\n\n* QUAND...À partir de ce soir jusqu'à mercredi soir.\n\n* IMPACTS...Les courants de retour peuvent entraîner même les meilleurs nageurs loin du rivage vers des eaux plus profondes."
+          "en": "* WHAT...Dangerous rip currents expected.\n\n* WHERE...Coastal Broward County and Coastal Miami Dade County.\n\n* WHEN...Through Thursday morning.\n\n* IMPACTS...Rip currents can sweep even the best swimmers away\nfrom shore into deeper water.",
+          "es": "* QUÉ...Se esperan corrientes de resaca peligrosas.\n\n* DÓNDE...Zona costera del Condado de Broward y Zona costera del Condado de Miami Dade.\n\n* CUÁNDO...Hasta la mañana del jueves.\n\n* IMPACTOS...Las corrientes de resaca pueden arrastrar incluso a los mejores nadadores lejos de la orilla hacia aguas más profundas.",
+          "pt": "* O QUÊ...Perigosas correntes de retorno esperadas.\n\n* ONDE...Litoral do Condado de Broward e Litoral do Condado de Miami Dade.\n\n* QUANDO...Até quinta-feira pela manhã.\n\n* IMPACTOS...Correntes de retorno podem arrastar até os melhores nadadores para longe da costa em direção a águas mais profundas.",
+          "fr": "* QUOI...Dangereux courants de retour attendus.\n\n* OÙ...Zone côtière du comté de Broward et zone côtière du comté de Miami Dade.\n\n* QUAND...Jusqu'à jeudi matin.\n\n* IMPACTS...Les courants de retour peuvent entraîner même les meilleurs nageurs loin du rivage vers les eaux plus profondes."
         },
         "source": "National Weather Service",
-        "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.43cc5c01aed3d90ea389956497bdcb7d21f4077c.002.1",
-        "effectiveAt": "2026-12-21T01:25:00-05:00",
-        "expiresAt": "2026-12-22T20:44:54.882Z"
+        "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.6109decd3ec2417b076e4b40600657c1c319b899.002.1",
+        "effectiveAt": "2026-12-22T01:06:00-05:00",
+        "expiresAt": "2026-12-23T07:00:00.000Z"
       }
     ]
   }
