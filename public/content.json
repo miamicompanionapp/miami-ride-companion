@@ -1,58 +1,45 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-24T18:14:57.965Z",
+    "lastUpdated": "2026-12-25T18:15:45.501Z",
     "publishedBy": "daily-refresh[bot]",
     "version": "1.0.0"
   },
   "weather": {
-    "fetchedAt": "2026-12-24T18:14:54.309Z",
+    "fetchedAt": "2026-12-25T18:15:41.617Z",
     "current": {
-      "temp_f": 79,
-      "feels_f": 85,
+      "temp_f": 61,
+      "feels_f": 53,
       "description": {
         "en": "Current conditions",
         "es": "Condiciones actuales",
         "pt": "Condições atuais",
         "fr": "Conditions actuelles"
       },
-      "humidity": 91,
-      "wind_mph": 16,
-      "rain_chance": 46,
+      "humidity": 37,
+      "wind_mph": 14,
+      "rain_chance": 68,
       "weathercode": 0
     },
     "forecast": [
       {
-        "date": "2026-12-24",
-        "high_f": 80,
-        "low_f": 74,
-        "weathercode": 55,
-        "rain_chance": 46,
-        "description": {
-          "en": "Partly cloudy",
-          "es": "Parcialmente nublado",
-          "pt": "Parcialmente nublado",
-          "fr": "Partiellement nuageux"
-        }
-      },
-      {
         "date": "2026-12-25",
-        "high_f": 74,
-        "low_f": 47,
-        "weathercode": 65,
-        "rain_chance": 58,
+        "high_f": 75,
+        "low_f": 49,
+        "weathercode": 61,
+        "rain_chance": 68,
         "description": {
-          "en": "Heavy rain",
-          "es": "Lluvia intensa",
-          "pt": "Chuva forte",
-          "fr": "Pluie forte"
+          "en": "Light rain",
+          "es": "Lluvia ligera",
+          "pt": "Chuva leve",
+          "fr": "Pluie légère"
         }
       },
       {
         "date": "2026-12-26",
-        "high_f": 74,
-        "low_f": 46,
+        "high_f": 71,
+        "low_f": 51,
         "weathercode": 3,
-        "rain_chance": 4,
+        "rain_chance": 1,
         "description": {
           "en": "Overcast",
           "es": "Nublado",
@@ -63,9 +50,9 @@
       {
         "date": "2026-12-27",
         "high_f": 77,
-        "low_f": 71,
+        "low_f": 62,
         "weathercode": 51,
-        "rain_chance": 45,
+        "rain_chance": 28,
         "description": {
           "en": "Light drizzle",
           "es": "Llovizna ligera",
@@ -75,161 +62,174 @@
       },
       {
         "date": "2026-12-28",
-        "high_f": 75,
-        "low_f": 70,
-        "weathercode": 51,
-        "rain_chance": 12,
+        "high_f": 72,
+        "low_f": 65,
+        "weathercode": 0,
+        "rain_chance": 2,
         "description": {
-          "en": "Light drizzle",
-          "es": "Llovizna ligera",
-          "pt": "Chuvisco leve",
-          "fr": "Bruine légère"
+          "en": "Clear skies",
+          "es": "Cielo despejado",
+          "pt": "Céu limpo",
+          "fr": "Ciel dégagé"
+        }
+      },
+      {
+        "date": "2026-12-29",
+        "high_f": 70,
+        "low_f": 64,
+        "weathercode": 3,
+        "rain_chance": 8,
+        "description": {
+          "en": "Overcast",
+          "es": "Nublado",
+          "pt": "Encoberto",
+          "fr": "Couvert"
         }
       }
     ],
     "hourly": [
       {
         "hour": "13:00",
-        "temp_f": 79,
+        "temp_f": 60,
         "weathercode": 0,
-        "rain_chance": 1
+        "rain_chance": 0
       },
       {
         "hour": "14:00",
-        "temp_f": 79,
-        "weathercode": 0,
-        "rain_chance": 1
+        "temp_f": 62,
+        "weathercode": 1,
+        "rain_chance": 0
       },
       {
         "hour": "15:00",
-        "temp_f": 79,
-        "weathercode": 1,
-        "rain_chance": 2
+        "temp_f": 61,
+        "weathercode": 3,
+        "rain_chance": 0
       },
       {
         "hour": "16:00",
-        "temp_f": 78,
-        "weathercode": 0,
-        "rain_chance": 2
+        "temp_f": 59,
+        "weathercode": 1,
+        "rain_chance": 0
       },
       {
         "hour": "17:00",
-        "temp_f": 77,
+        "temp_f": 55,
         "weathercode": 0,
-        "rain_chance": 3
+        "rain_chance": 0
       },
       {
         "hour": "18:00",
-        "temp_f": 76,
+        "temp_f": 52,
         "weathercode": 0,
-        "rain_chance": 6
+        "rain_chance": 0
       },
       {
         "hour": "19:00",
-        "temp_f": 76,
+        "temp_f": 50,
         "weathercode": 0,
-        "rain_chance": 8
+        "rain_chance": 0
       },
       {
         "hour": "20:00",
-        "temp_f": 76,
+        "temp_f": 49,
         "weathercode": 1,
-        "rain_chance": 13
+        "rain_chance": 0
       },
       {
         "hour": "21:00",
-        "temp_f": 76,
-        "weathercode": 55,
-        "rain_chance": 32
+        "temp_f": 50,
+        "weathercode": 3,
+        "rain_chance": 0
       },
       {
         "hour": "22:00",
-        "temp_f": 76,
-        "weathercode": 0,
-        "rain_chance": 46
+        "temp_f": 51,
+        "weathercode": 3,
+        "rain_chance": 0
       },
       {
         "hour": "23:00",
-        "temp_f": 75,
-        "weathercode": 1,
-        "rain_chance": 18
+        "temp_f": 51,
+        "weathercode": 3,
+        "rain_chance": 0
       },
       {
         "hour": "00:00",
-        "temp_f": 74,
-        "weathercode": 65,
-        "rain_chance": 31
+        "temp_f": 51,
+        "weathercode": 3,
+        "rain_chance": 0
       },
       {
         "hour": "01:00",
-        "temp_f": 62,
+        "temp_f": 51,
         "weathercode": 3,
-        "rain_chance": 58
+        "rain_chance": 0
       },
       {
         "hour": "02:00",
-        "temp_f": 59,
+        "temp_f": 52,
         "weathercode": 3,
-        "rain_chance": 35
+        "rain_chance": 0
       },
       {
         "hour": "03:00",
-        "temp_f": 59,
+        "temp_f": 52,
         "weathercode": 3,
-        "rain_chance": 22
+        "rain_chance": 0
       },
       {
         "hour": "04:00",
-        "temp_f": 58,
-        "weathercode": 2,
-        "rain_chance": 11
+        "temp_f": 55,
+        "weathercode": 3,
+        "rain_chance": 0
       },
       {
         "hour": "05:00",
-        "temp_f": 58,
+        "temp_f": 57,
         "weathercode": 3,
-        "rain_chance": 9
+        "rain_chance": 0
       },
       {
         "hour": "06:00",
-        "temp_f": 56,
-        "weathercode": 2,
-        "rain_chance": 4
+        "temp_f": 55,
+        "weathercode": 3,
+        "rain_chance": 0
       },
       {
         "hour": "07:00",
-        "temp_f": 56,
+        "temp_f": 58,
         "weathercode": 3,
-        "rain_chance": 3
+        "rain_chance": 0
       },
       {
         "hour": "08:00",
-        "temp_f": 55,
-        "weathercode": 0,
-        "rain_chance": 11
+        "temp_f": 59,
+        "weathercode": 3,
+        "rain_chance": 0
       },
       {
         "hour": "09:00",
-        "temp_f": 55,
-        "weathercode": 0,
-        "rain_chance": 1
+        "temp_f": 65,
+        "weathercode": 3,
+        "rain_chance": 0
       },
       {
         "hour": "10:00",
-        "temp_f": 54,
-        "weathercode": 1,
-        "rain_chance": 1
+        "temp_f": 68,
+        "weathercode": 3,
+        "rain_chance": 0
       },
       {
         "hour": "11:00",
-        "temp_f": 54,
-        "weathercode": 2,
+        "temp_f": 70,
+        "weathercode": 3,
         "rain_chance": 0
       },
       {
         "hour": "12:00",
-        "temp_f": 56,
-        "weathercode": 0,
+        "temp_f": 70,
+        "weathercode": 3,
         "rain_chance": 0
       }
     ]
@@ -1648,30 +1648,6 @@
         "category": "community"
       },
       {
-        "id": "rss_1792600229760_xois",
-        "title": {
-          "en": "Christmas Eve Dinner at OCEAN2000 12/24/26",
-          "es": "Cena de Nochebuena en OCEAN2000 12/24/26",
-          "pt": "Jantar de Véspera de Natal na OCEAN2000 12/24/26",
-          "fr": "Dîner de Réveillon de Noël à OCEAN2000 12/24/26"
-        },
-        "date": "2026-12-24",
-        "venue": "OCEAN",
-        "address": "2000 2000 N Ocean Blvd, Fort Lauderdale, Florida, 33305",
-        "url": "https://www.soulofmiami.org/2026/10/20/christmas-eve-dinner-at-ocean2000-12-24-26/",
-        "free": false,
-        "price": "$80",
-        "image": "https://www.soulofmiami.org/wp-content/uploads/2026/10/ocean2000-2-dd-350x263.jpg",
-        "description": {
-          "en": "Celebrate Christmas Eve at OCEAN2000 with an unforgettable evening of exceptional cuisine, holiday cheer and an oceanfront backdrop.",
-          "es": "Celebra Nochebuena en OCEAN2000 con una noche inolvidable de cocina excepcional, alegría navideña y un telón de fondo frente al océano.",
-          "pt": "Celebre a Véspera de Natal na OCEAN2000 com uma noite inesquecível de culinária excepcional, alegria das festas e um cenário à beira-mar.",
-          "fr": "Célébrez la Veille de Noël à OCEAN2000 avec une soirée inoubliable de cuisine exceptionnelle, joie des fêtes et une toile de fond en bord de mer."
-        },
-        "source": "Soul of Miami",
-        "category": "community"
-      },
-      {
         "id": "rss_1792686686296_a6d1",
         "title": {
           "en": "New Years Eve at O2K Lounge 12/31/26",
@@ -1721,32 +1697,6 @@
         "source": "Soul of Miami",
         "lat": 25.9940918,
         "lng": -80.1426914,
-        "category": "community"
-      },
-      {
-        "id": "rss_1793654363175_8vx9",
-        "title": {
-          "en": "7th Annual Holiday Cookie Throwdown at The Marker Key West 12/24/26",
-          "es": "7º Competencia Anual de Galletas Navideñas en The Marker Key West 12/24/26",
-          "pt": "7º Concurso Anual de Biscoitos de Férias no The Marker Key West 12/24/26",
-          "fr": "7e Compétition Annuelle de Biscuits de Noël au The Marker Key West 12/24/26"
-        },
-        "date": "2026-12-24",
-        "venue": "The Marker Key West Harbor Resort",
-        "address": "200 William Street,, Key West, Florida, 33040",
-        "url": "https://www.soulofmiami.org/2026/11/02/7th-annual-holiday-cookie-throwdown-at-the-marker-key-west-12-24-26/",
-        "free": true,
-        "price": "",
-        "image": "https://www.soulofmiami.org/wp-content/uploads/2026/11/Marker-Hotel_Pool-and-Palms-350x280.jpg",
-        "description": {
-          "en": "Swap cold weather for sunshine and tropical island charm this",
-          "es": "Cambia el clima frío por sol y encanto tropical de isla",
-          "pt": "Troque o tempo frio por sol e charme tropical da ilha",
-          "fr": "Échangez le temps froid contre le soleil et le charme tropical de l'île"
-        },
-        "source": "Soul of Miami",
-        "lat": 24.5604537,
-        "lng": -81.8017143,
         "category": "community"
       },
       {
@@ -2352,56 +2302,6 @@
         "category": "community"
       },
       {
-        "id": "rss_1797217678443_n2eg",
-        "title": {
-          "en": "Matzoball 2026 12/24/26",
-          "es": "Matzoball 2026 12/24/26",
-          "pt": "Matzoball 2026 12/24/26",
-          "fr": "Matzoball 2026 12/24/26"
-        },
-        "date": "2026-12-24",
-        "venue": "Soul of Miami",
-        "address": "",
-        "url": "https://www.soulofmiami.org/2026/12/13/matzoball-2026-12-24-26/",
-        "free": false,
-        "price": "",
-        "image": "https://www.soulofmiami.org/wp-content/uploads/2026/12/miami_soul_of_miami_1150-350x126.jpg",
-        "description": {
-          "en": "and details Matzoball returns to Miami on December 24, bringing Jewish singles together for music, nightlife, and in-person",
-          "es": "y detalles Matzoball regresa a Miami el 24 de diciembre, reuniendo a solteros judíos para música, vida nocturna y en persona",
-          "pt": "e detalhes Matzoball retorna a Miami em 24 de dezembro, reunindo solteiros judeus para música, vida noturna e em pessoa",
-          "fr": "et détails Matzoball revient à Miami le 24 décembre, réunissant des célibataires juifs pour la musique, la vie nocturne et en personne"
-        },
-        "source": "Soul of Miami",
-        "category": "music"
-      },
-      {
-        "id": "rss_1797217678443_vg2o",
-        "title": {
-          "en": "Matzoball Miami 12/24/26",
-          "es": "Matzoball Miami 12/24/26",
-          "pt": "Matzoball Miami 12/24/26",
-          "fr": "Matzoball Miami 12/24/26"
-        },
-        "date": "2026-12-24",
-        "venue": "LIV Nightclub Miami",
-        "address": "4441 Collins Ave, Miami Beach, Florida, 33140",
-        "url": "https://www.soulofmiami.org/2026/12/13/matzoball-miami-12-24-26/",
-        "free": false,
-        "price": "$60",
-        "image": "",
-        "description": {
-          "en": "Matzoball returns to Miami, bringing Jewish singles and young professionals together in person for a December 24 holiday party at",
-          "es": "Matzoball regresa a Miami, reuniendo a solteros judíos y profesionales jóvenes en persona para una fiesta navideña el 24 de diciembre en",
-          "pt": "Matzoball retorna a Miami, reunindo solteiros judeus e jovens profissionais em pessoa para uma festa de férias em 24 de dezembro em",
-          "fr": "Matzoball revient à Miami, réunissant des célibataires juifs et de jeunes professionnels en personne pour une fête des fêtes le 24 décembre à"
-        },
-        "source": "Soul of Miami",
-        "lat": 25.8168369,
-        "lng": -80.1213894,
-        "category": "music"
-      },
-      {
         "id": "rss_1797326598808_716g",
         "title": {
           "en": "5th Annual Bay Harbor Islands Arts Festival 1/17/27",
@@ -2504,32 +2404,6 @@
         "lat": 25.7480397,
         "lng": -80.2633559,
         "category": "community"
-      },
-      {
-        "id": "tm_1797614351733_38z5",
-        "title": {
-          "en": "Matzoball x Disco Dreidel",
-          "es": "Matzoball x Disco Dreidel",
-          "pt": "Matzoball x Disco Dreidel",
-          "fr": "Matzoball x Disco Dreidel"
-        },
-        "date": "2026-12-24",
-        "venue": "LIV Nightclub Miami",
-        "address": "4441 Collins Ave, Miami Beach, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fmatzoball-x-disco-dreidel-liv-nightclub-miami-tickets%2F15116993&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/c/df8/81eadad8-4449-412e-a2b1-3d8bbb78edf8_106181_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "Music · Dance/Electronic · Starts 23:00 · LIV Nightclub Miami",
-          "es": "Música · Danza/Electrónica · Comienza 23:00 · LIV Nightclub Miami",
-          "pt": "Música · Dança/Eletrônica · Começa 23:00 · LIV Nightclub Miami",
-          "fr": "Musique · Danse/Électronique · Commence 23:00 · LIV Nightclub Miami"
-        },
-        "source": "Ticketmaster",
-        "category": "music",
-        "lat": 25.817805,
-        "lng": -80.122143
       },
       {
         "id": "cp_1797614352634_f29p",
@@ -3244,30 +3118,6 @@
         "category": "community"
       },
       {
-        "id": "rss_1797885831034_l58z",
-        "title": {
-          "en": "The Great Christmas Quest GeoRace at South Beach 12/24/26, 12/25/26, 12/26/26, 12/27/26",
-          "es": "La Gran Búsqueda de Navidad GeoRace en South Beach 12/24/26, 12/25/26, 12/26/26, 12/27/26",
-          "pt": "A Grande Busca de Natal GeoRace em South Beach 12/24/26, 12/25/26, 12/26/26, 12/27/26",
-          "fr": "La Grande Quête de Noël GeoRace à South Beach 12/24/26, 12/25/26, 12/26/26, 12/27/26"
-        },
-        "date": "2026-12-24",
-        "venue": "South Beach 12th Street and Ocean Drive, Miami Beach, Florida, 33139",
-        "address": "",
-        "url": "https://www.soulofmiami.org/2026/12/21/the-great-christmas-quest-georace-at-south-beach-12-24-26-12-25-26-12-26-26-12-27-26/",
-        "free": true,
-        "price": "",
-        "image": "https://www.soulofmiami.org/wp-content/uploads/2026/12/social-350x184.jpg",
-        "description": {
-          "en": "Join The Great Christmas Quest, a GPS-powered GeoRace outdoor challenge at South Beach",
-          "es": "Únete a La Gran Búsqueda de Navidad, un desafío de GeoRace al aire libre impulsado por GPS en South Beach",
-          "pt": "Junte-se à Grande Busca de Natal, um desafio GeoRace ao ar livre movido por GPS em South Beach",
-          "fr": "Rejoignez la Grande Quête de Noël, un défi GeoRace en plein air alimenté par GPS à South Beach"
-        },
-        "source": "Soul of Miami",
-        "category": "community"
-      },
-      {
         "id": "tm_1797885831538_9r4y",
         "title": {
           "en": "Maroon 5",
@@ -3736,30 +3586,6 @@
         "lng": -80.106093
       },
       {
-        "id": "rss_1798136043171_cedm",
-        "title": {
-          "en": "Free admission to Technique Records takeover at Las Rosas End of Year Party",
-          "es": "Entrada gratuita a la takeover de Technique Records en la fiesta de fin de año de Las Rosas",
-          "pt": "Entrada gratuita para a takeover do Technique Records na festa de fim de ano do Las Rosas",
-          "fr": "Entrée gratuite à la prise de contrôle de Technique Records à la fête de fin d'année de Las Rosas"
-        },
-        "date": "2026-12-24",
-        "venue": "Miami on the Cheap",
-        "address": "",
-        "url": "https://miamionthecheap.com/free-admission-to-technique-records-takeover-at-las-rosas-end-of-year-party/",
-        "free": false,
-        "price": "",
-        "image": "https://miamionthecheap.com/lotc-cms/wp-content/uploads/2026/12/unnamed-546x728.jpg",
-        "description": {
-          "en": "South Florida on the Cheap They're closing out the last weekend of 2026 with a bang at local hangout Las Rosas in Allapattah with an End of Year bash on Saturday, Dec. 26 starting at... Copyright South Florida on the Cheap. The post Free admission to Technique Records takeover at Las Rosas End of Year Party appeared first on South Florida on the Cheap.",
-          "es": "South Florida on the Cheap Cierran el último fin de semana de 2026 con una celebración en el local favorito Las Rosas en Allapattah con una fiesta de fin de año el sábado, 26 de diciembre a partir de... Copyright South Florida on the Cheap. Este artículo Entrada gratuita a la takeover de Technique Records en la fiesta de fin de año de Las Rosas apareció primero en South Florida on the Cheap.",
-          "pt": "South Florida on the Cheap Eles estão fechando o último fim de semana de 2026 com um evento em Las Rosas em Allapattah com uma festa de fim de ano no sábado, 26 de dezembro começando em... Copyright South Florida on the Cheap. O post Entrada gratuita para a takeover do Technique Records na festa de fim de ano do Las Rosas apareceu primeiro em South Florida on the Cheap.",
-          "fr": "South Florida on the Cheap Ils ferment le dernier week-end de 2026 avec un événement au local Las Rosas à Allapattah avec une fête de fin d'année le samedi 26 décembre à partir de... Copyright South Florida on the Cheap. L'article Entrée gratuite à la prise de contrôle de Technique Records à la fête de fin d'année de Las Rosas est apparu en premier sur South Florida on the Cheap."
-        },
-        "source": "Miami on the Cheap",
-        "category": "music"
-      },
-      {
         "id": "rss_1798136043171_k7pt",
         "title": {
           "en": "New Years Eve Five Course Dinner at Mayami Wynwood 12/31/2026",
@@ -4068,6 +3894,156 @@
         "category": "music",
         "lat": 25.811899,
         "lng": -80.238998
+      },
+      {
+        "id": "rss_1798222512365_84f5",
+        "title": {
+          "en": "Here are the best things to do in Miami this weekend, Dec. 25 to 27",
+          "es": "Las mejores cosas para hacer en Miami este fin de semana, 25 al 27 de diciembre",
+          "pt": "As melhores coisas para fazer em Miami neste fim de semana, 25 a 27 de dezembro",
+          "fr": "Les meilleures choses à faire à Miami ce week-end, du 25 au 27 décembre"
+        },
+        "date": "2026-12-25",
+        "venue": "Miami New Times",
+        "address": "",
+        "url": "https://www.miaminewtimes.com/arts-culture/things-to-do-in-miami-this-weekend-16253144/",
+        "free": false,
+        "price": "",
+        "image": "https://www.miaminewtimes.com/wp-content/uploads/sites/4/2026/10/Miccosukee-Indian-Village-entrance-Nick-FoxAdobeStock.jpeg",
+        "description": {
+          "en": "Marcello Hernandez, Bebeshito, Miccosukee Indian Arts & Crafts Festival and other events in Miami this weekend that you won't want to miss.",
+          "es": "Marcello Hernandez, Bebeshito, Festival de Artes y Artesanías Indígenas Miccosukee y otros eventos en Miami este fin de semana que no querrás perderte.",
+          "pt": "Marcello Hernandez, Bebeshito, Festival de Artes e Artesanato Indígena Miccosukee e outros eventos em Miami neste fim de semana que você não vai querer perder.",
+          "fr": "Marcello Hernandez, Bebeshito, Festival d'arts et d'artisanat des Indiens Miccosukee et autres événements à Miami ce week-end que vous ne voudrez pas manquer."
+        },
+        "source": "Miami New Times",
+        "category": "community"
+      },
+      {
+        "id": "rss_1798222512365_rmcv",
+        "title": {
+          "en": "An Elegant New Year’s Eve Celebration at Lenox Room 12/31/26",
+          "es": "Una elegante celebración de Año Nuevo en Lenox Room 31/12/26",
+          "pt": "Uma elegante celebração de Ano Novo na Lenox Room 31/12/26",
+          "fr": "Une élégante célébration du Nouvel An à Lenox Room 31/12/26"
+        },
+        "date": "2026-12-31",
+        "venue": "Soul of Miami",
+        "address": "",
+        "url": "https://www.soulofmiami.org/2026/12/24/an-elegant-new-years-eve-celebration-at-lenox-room-12-31-26/",
+        "free": false,
+        "price": "$175",
+        "image": "https://www.soulofmiami.org/wp-content/uploads/2026/12/lenox-room-nye-350x438.png",
+        "description": {
+          "en": "New Year’s Eve Celebration The evening will feature a DJ, festive",
+          "es": "Celebración de Año Nuevo. La velada contará con un DJ y decoraciones festivas.",
+          "pt": "Celebração de Ano Novo. A noite contará com DJ e decorações festivas.",
+          "fr": "Célébration du Nouvel An. La soirée sera animée par un DJ et des décorations festives."
+        },
+        "source": "Soul of Miami",
+        "category": "music"
+      },
+      {
+        "id": "rss_1798222512365_yam5",
+        "title": {
+          "en": "Damon Wayans Jr on New Years Eve 12/31/26",
+          "es": "Damon Wayans Jr en Nochevieja 31/12/26",
+          "pt": "Damon Wayans Jr na Noite de Ano Novo 31/12/26",
+          "fr": "Damon Wayans Jr le réveillon du Nouvel An 31/12/26"
+        },
+        "date": "2026-12-31",
+        "venue": "Miami Improv",
+        "address": "3450 NW 83 Avenue, Suite 224, Doral, Florida, 33122",
+        "url": "https://www.soulofmiami.org/2026/12/24/damon-wayans-jr-on-new-years-eve-12-31-26/",
+        "free": false,
+        "price": "",
+        "image": "",
+        "description": {
+          "en": "Wayans Jr. opens his New Year’s Eve run at Miami Improv in Doral on Thursday,",
+          "es": "Wayans Jr. abre su temporada de Año Nuevo en Miami Improv en Doral el jueves.",
+          "pt": "Wayans Jr. abre sua temporada de Ano Novo no Miami Improv em Doral na quinta-feira.",
+          "fr": "Wayans Jr. ouvre sa série du Nouvel An au Miami Improv à Doral jeudi."
+        },
+        "source": "Soul of Miami",
+        "category": "comedy"
+      },
+      {
+        "id": "rss_1798222512365_1b17",
+        "title": {
+          "en": "Mood RNB Miami Wynwood Grand Opening 1/16/27",
+          "es": "Gran apertura de Mood RNB Miami Wynwood 16/01/27",
+          "pt": "Grande abertura de Mood RNB Miami Wynwood 16/01/27",
+          "fr": "Grande ouverture de Mood RNB Miami Wynwood 16/01/27"
+        },
+        "date": "2027-01-16",
+        "venue": "PHATZ Wynwood",
+        "address": "144 NW 23rd St, Miami, Florida, 33127",
+        "url": "https://www.soulofmiami.org/2026/12/24/mood-rnb-miami-wynwood-grand-opening-1-16-27/",
+        "free": false,
+        "price": "",
+        "image": "",
+        "description": {
+          "en": "$22.67 including fees It is not a party. It is a Mood. Celebrate the Miami grand opening",
+          "es": "$22.67 incluyendo tarifas. No es una fiesta. Es un Mood. Celebra la gran apertura de Miami.",
+          "pt": "$22,67 incluindo taxas. Não é uma festa. É um Mood. Celebre a grande abertura de Miami.",
+          "fr": "$22,67 frais inclus. Ce n'est pas une fête. C'est un Mood. Célébrez la grande ouverture de Miami."
+        },
+        "source": "Soul of Miami",
+        "lat": 25.7990127,
+        "lng": -80.1980315,
+        "category": "community"
+      },
+      {
+        "id": "rss_1798222512365_1l19",
+        "title": {
+          "en": "ZimSculpt at Bonnet House Museum & Gardens 1/19/27",
+          "es": "ZimSculpt en el Museo y Jardines Bonnet House 19/01/27",
+          "pt": "ZimSculpt no Museu e Jardins Bonnet House 19/01/27",
+          "fr": "ZimSculpt au musée et jardins Bonnet House 19/01/27"
+        },
+        "date": "2027-01-19",
+        "venue": "Bonnet House Museum & Gardens",
+        "address": "900 North Birch Road, Fort Lauderdale, Florida, 33304",
+        "url": "https://www.soulofmiami.org/2026/12/24/zimsculpt-at-bonnet-house-museum-gardens-1-19-27/",
+        "free": true,
+        "price": "",
+        "image": "https://www.soulofmiami.org/wp-content/uploads/2026/12/BHZimSculpt2027SOCIAL-350x438.jpg",
+        "description": {
+          "en": "From January 19 through April 11, 2027, Bonnet House Museum & Gardens",
+          "es": "Del 19 de enero al 11 de abril de 2027, Museo y Jardines Bonnet House.",
+          "pt": "De 19 de janeiro a 11 de abril de 2027, Museu e Jardins Bonnet House.",
+          "fr": "Du 19 janvier au 11 avril 2027, Musée et jardins Bonnet House."
+        },
+        "source": "Soul of Miami",
+        "lat": 26.1350689,
+        "lng": -80.1047217,
+        "category": "arts"
+      },
+      {
+        "id": "tm_1798222513211_dgyt",
+        "title": {
+          "en": "Fontainebleau Presents: DAVID GUETTA - NEW YEAR'S EVE 2027",
+          "es": "Fontainebleau Presenta: DAVID GUETTA - VÍSPERA DE AÑO NUEVO 2027",
+          "pt": "Fontainebleau Apresenta: DAVID GUETTA - VÉSPERA DE ANO NOVO 2027",
+          "fr": "Fontainebleau Présente: DAVID GUETTA - RÉVEILLON 2027"
+        },
+        "date": "2026-12-31",
+        "venue": "Fontainebleau Miami Beach",
+        "address": "4441 Collins Ave, Miami Beach, FL",
+        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Ffontainebleau-presents-david-guetta-fontainebleau-miami-beach-tickets%2F14413824&utm_medium=affiliate",
+        "free": false,
+        "price": "",
+        "image": "https://s1.ticketm.net/dam/a/8ab/2e13526f-6233-48d1-9e2d-9ee6f96bc8ab_RETINA_PORTRAIT_16_9.jpg",
+        "description": {
+          "en": "Music · Dance/Electronic · Starts 21:00 · Fontainebleau Miami Beach",
+          "es": "Música · Danza/Electrónica · Comienza 21:00 · Fontainebleau Miami Beach",
+          "pt": "Música · Dança/Eletrônica · Começa 21:00 · Fontainebleau Miami Beach",
+          "fr": "Musique · Danse/Électronique · Début 21:00 · Fontainebleau Miami Beach"
+        },
+        "source": "Ticketmaster",
+        "category": "music",
+        "lat": 25.817864,
+        "lng": -80.12208
       }
     ]
   },
@@ -4971,10 +4947,10 @@
     ]
   },
   "advisories": {
-    "fetchedAt": "2026-12-24T18:14:54.310Z",
+    "fetchedAt": "2026-12-25T18:15:41.618Z",
     "items": [
       {
-        "id": "nws_urn-oid-2.49.0.1.840.0.7e00cf4eb49f602f2d082f89cd587663ce8bdbf0.003.1",
+        "id": "nws_urn-oid-2.49.0.1.840.0.85daee2f6e521dae7dfc62f375680e0f1afa762d.002.1",
         "type": "weather",
         "severity": "moderate",
         "title": {
@@ -4985,14 +4961,14 @@
         },
         "detail": {
           "en": "* WHAT...Dangerous rip currents expected.\n\n* WHERE...Coastal Broward County and Coastal Miami Dade County.\n\n* WHEN...Through Saturday evening.\n\n* IMPACTS...Rip currents can sweep even the best swimmers away\nfrom shore into deeper water.",
-          "es": "* QUÉ...Se esperan corrientes de resaca peligrosas.\n\n* DÓNDE...Condado costero de Broward y Condado costero de Miami Dade.\n\n* CUÁNDO...Hasta el sábado por la noche.\n\n* IMPACTOS...Las corrientes de resaca pueden arrastrar incluso a los mejores nadadores lejos de la costa hacia aguas más profundas.",
-          "pt": "* O QUÊ...Correntes de retorno perigosas esperadas.\n\n* ONDE...Condado costeiro de Broward e Condado costeiro de Miami Dade.\n\n* QUANDO...Até sábado à noite.\n\n* IMPACTOS...Correntes de retorno podem arrastar até os melhores nadadores para longe da costa em águas mais profundas.",
-          "fr": "* QUOI...Des courants de baïne dangereux prévus.\n\n* OÙ...Comté côtier de Broward et Comté côtier de Miami Dade.\n\n* QUAND...Jusqu'à samedi soir.\n\n* IMPACTS...Les courants de baïne peuvent entraîner même les meilleurs nageurs loin du rivage vers des eaux plus profondes."
+          "es": "* QUÉ...Se esperan corrientes de resaca peligrosas.\n\n* DÓNDE...Costas del Condado de Broward y Costas del Condado de Miami-Dade.\n\n* CUÁNDO...Hasta el sábado por la noche.\n\n* IMPACTOS...Las corrientes de resaca pueden arrastrar incluso a los mejores nadadores lejos de la orilla hacia aguas más profundas.",
+          "pt": "* O QUÊ...Perigosas correntes de retorno esperadas.\n\n* ONDE...Litoral do Condado de Broward e Litoral do Condado de Miami-Dade.\n\n* QUANDO...Até sábado à noite.\n\n* IMPACTOS...Correntes de retorno podem arrastar até mesmo os melhores nadadores para longe da costa em águas mais profundas.",
+          "fr": "* QUOI...Des courants de retour dangereux attendus.\n\n* OÙ...Littoral du comté de Broward et littoral du comté de Miami-Dade.\n\n* QUAND...Jusqu'à samedi soir.\n\n* IMPACTS...Les courants de retour peuvent entraîner même les meilleurs nageurs loin du rivage vers des eaux plus profondes."
         },
         "source": "National Weather Service",
-        "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7e00cf4eb49f602f2d082f89cd587663ce8bdbf0.003.1",
-        "effectiveAt": "2026-12-24T01:19:00-05:00",
-        "expiresAt": "2026-12-24T20:00:00.000Z"
+        "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.85daee2f6e521dae7dfc62f375680e0f1afa762d.002.1",
+        "effectiveAt": "2026-12-25T01:28:00-05:00",
+        "expiresAt": "2026-12-25T20:00:00.000Z"
       }
     ]
   }
