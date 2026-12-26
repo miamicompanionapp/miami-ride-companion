@@ -1,45 +1,32 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-25T18:15:45.501Z",
+    "lastUpdated": "2026-12-26T17:15:31.767Z",
     "publishedBy": "daily-refresh[bot]",
     "version": "1.0.0"
   },
   "weather": {
-    "fetchedAt": "2026-12-25T18:15:41.617Z",
+    "fetchedAt": "2026-12-26T17:15:27.954Z",
     "current": {
-      "temp_f": 61,
-      "feels_f": 53,
+      "temp_f": 72,
+      "feels_f": 72,
       "description": {
         "en": "Current conditions",
         "es": "Condiciones actuales",
         "pt": "Condições atuais",
         "fr": "Conditions actuelles"
       },
-      "humidity": 37,
-      "wind_mph": 14,
-      "rain_chance": 68,
-      "weathercode": 0
+      "humidity": 70,
+      "wind_mph": 10,
+      "rain_chance": 0,
+      "weathercode": 2
     },
     "forecast": [
       {
-        "date": "2026-12-25",
-        "high_f": 75,
-        "low_f": 49,
-        "weathercode": 61,
-        "rain_chance": 68,
-        "description": {
-          "en": "Light rain",
-          "es": "Lluvia ligera",
-          "pt": "Chuva leve",
-          "fr": "Pluie légère"
-        }
-      },
-      {
         "date": "2026-12-26",
-        "high_f": 71,
+        "high_f": 74,
         "low_f": 51,
         "weathercode": 3,
-        "rain_chance": 1,
+        "rain_chance": 0,
         "description": {
           "en": "Overcast",
           "es": "Nublado",
@@ -49,10 +36,10 @@
       },
       {
         "date": "2026-12-27",
-        "high_f": 77,
-        "low_f": 62,
+        "high_f": 76,
+        "low_f": 66,
         "weathercode": 51,
-        "rain_chance": 28,
+        "rain_chance": 29,
         "description": {
           "en": "Light drizzle",
           "es": "Llovizna ligera",
@@ -62,23 +49,36 @@
       },
       {
         "date": "2026-12-28",
-        "high_f": 72,
-        "low_f": 65,
-        "weathercode": 0,
-        "rain_chance": 2,
+        "high_f": 73,
+        "low_f": 62,
+        "weathercode": 3,
+        "rain_chance": 3,
         "description": {
-          "en": "Clear skies",
-          "es": "Cielo despejado",
-          "pt": "Céu limpo",
-          "fr": "Ciel dégagé"
+          "en": "Overcast",
+          "es": "Nublado",
+          "pt": "Encoberto",
+          "fr": "Couvert"
         }
       },
       {
         "date": "2026-12-29",
-        "high_f": 70,
-        "low_f": 64,
+        "high_f": 71,
+        "low_f": 61,
         "weathercode": 3,
-        "rain_chance": 8,
+        "rain_chance": 2,
+        "description": {
+          "en": "Overcast",
+          "es": "Nublado",
+          "pt": "Encoberto",
+          "fr": "Couvert"
+        }
+      },
+      {
+        "date": "2026-12-30",
+        "high_f": 70,
+        "low_f": 59,
+        "weathercode": 3,
+        "rain_chance": 18,
         "description": {
           "en": "Overcast",
           "es": "Nublado",
@@ -89,148 +89,148 @@
     ],
     "hourly": [
       {
-        "hour": "13:00",
-        "temp_f": 60,
-        "weathercode": 0,
+        "hour": "12:00",
+        "temp_f": 73,
+        "weathercode": 2,
         "rain_chance": 0
       },
       {
-        "hour": "14:00",
-        "temp_f": 62,
+        "hour": "13:00",
+        "temp_f": 73,
         "weathercode": 1,
         "rain_chance": 0
       },
       {
+        "hour": "14:00",
+        "temp_f": 73,
+        "weathercode": 2,
+        "rain_chance": 0
+      },
+      {
         "hour": "15:00",
-        "temp_f": 61,
+        "temp_f": 72,
         "weathercode": 3,
         "rain_chance": 0
       },
       {
         "hour": "16:00",
-        "temp_f": 59,
-        "weathercode": 1,
+        "temp_f": 70,
+        "weathercode": 3,
         "rain_chance": 0
       },
       {
         "hour": "17:00",
-        "temp_f": 55,
-        "weathercode": 0,
+        "temp_f": 70,
+        "weathercode": 3,
         "rain_chance": 0
       },
       {
         "hour": "18:00",
-        "temp_f": 52,
-        "weathercode": 0,
+        "temp_f": 69,
+        "weathercode": 2,
         "rain_chance": 0
       },
       {
         "hour": "19:00",
-        "temp_f": 50,
-        "weathercode": 0,
+        "temp_f": 68,
+        "weathercode": 1,
         "rain_chance": 0
       },
       {
         "hour": "20:00",
-        "temp_f": 49,
+        "temp_f": 68,
         "weathercode": 1,
         "rain_chance": 0
       },
       {
         "hour": "21:00",
-        "temp_f": 50,
-        "weathercode": 3,
+        "temp_f": 68,
+        "weathercode": 0,
         "rain_chance": 0
       },
       {
         "hour": "22:00",
-        "temp_f": 51,
-        "weathercode": 3,
+        "temp_f": 68,
+        "weathercode": 1,
         "rain_chance": 0
       },
       {
         "hour": "23:00",
-        "temp_f": 51,
-        "weathercode": 3,
+        "temp_f": 68,
+        "weathercode": 0,
         "rain_chance": 0
       },
       {
         "hour": "00:00",
-        "temp_f": 51,
-        "weathercode": 3,
+        "temp_f": 67,
+        "weathercode": 2,
         "rain_chance": 0
       },
       {
         "hour": "01:00",
-        "temp_f": 51,
-        "weathercode": 3,
+        "temp_f": 67,
+        "weathercode": 0,
         "rain_chance": 0
       },
       {
         "hour": "02:00",
-        "temp_f": 52,
-        "weathercode": 3,
+        "temp_f": 67,
+        "weathercode": 0,
         "rain_chance": 0
       },
       {
         "hour": "03:00",
-        "temp_f": 52,
-        "weathercode": 3,
-        "rain_chance": 0
+        "temp_f": 67,
+        "weathercode": 1,
+        "rain_chance": 1
       },
       {
         "hour": "04:00",
-        "temp_f": 55,
-        "weathercode": 3,
-        "rain_chance": 0
+        "temp_f": 66,
+        "weathercode": 0,
+        "rain_chance": 1
       },
       {
         "hour": "05:00",
-        "temp_f": 57,
-        "weathercode": 3,
-        "rain_chance": 0
+        "temp_f": 66,
+        "weathercode": 1,
+        "rain_chance": 2
       },
       {
         "hour": "06:00",
-        "temp_f": 55,
+        "temp_f": 66,
         "weathercode": 3,
-        "rain_chance": 0
+        "rain_chance": 4
       },
       {
         "hour": "07:00",
-        "temp_f": 58,
-        "weathercode": 3,
-        "rain_chance": 0
+        "temp_f": 66,
+        "weathercode": 0,
+        "rain_chance": 5
       },
       {
         "hour": "08:00",
-        "temp_f": 59,
-        "weathercode": 3,
-        "rain_chance": 0
+        "temp_f": 68,
+        "weathercode": 0,
+        "rain_chance": 6
       },
       {
         "hour": "09:00",
-        "temp_f": 65,
+        "temp_f": 72,
         "weathercode": 3,
-        "rain_chance": 0
+        "rain_chance": 7
       },
       {
         "hour": "10:00",
-        "temp_f": 68,
+        "temp_f": 75,
         "weathercode": 3,
-        "rain_chance": 0
+        "rain_chance": 14
       },
       {
         "hour": "11:00",
-        "temp_f": 70,
+        "temp_f": 75,
         "weathercode": 3,
-        "rain_chance": 0
-      },
-      {
-        "hour": "12:00",
-        "temp_f": 70,
-        "weathercode": 3,
-        "rain_chance": 0
+        "rain_chance": 27
       }
     ]
   },
@@ -3714,32 +3714,6 @@
         "category": "community"
       },
       {
-        "id": "tm_1798136043772_9lqw",
-        "title": {
-          "en": "Slow Burn Theatre Co: Roald Dahl's Charlie and the Chocolate Factory",
-          "es": "Slow Burn Theatre Co: Charlie y la Fábrica de Chocolate de Roald Dahl",
-          "pt": "Slow Burn Theatre Co: Charlie e a Fábrica de Chocolate de Roald Dahl",
-          "fr": "Slow Burn Theatre Co: Charlie et la Chocolaterie de Roald Dahl"
-        },
-        "date": "2026-12-25",
-        "venue": "Amaturo Theater at Broward Center",
-        "address": "201 SW 5th Avenue, Ft Lauderdale, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fslow-burn-theatre-co-roald-dahls-ft-lauderdale-florida-12-25-2026%2Fevent%2F0D006437B474CD51&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/a/af7/831bd0b4-083f-4f48-a93f-2573b31a5af7_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "This fantastical musical follows young Charlie Bucket and his Grandpa Joe as they join four other Golden Ticket winners to tour the magical and mysterious chocolate factory of eccentric \"Candy Man\" Willy Wonka. When the factory gates are opened, experience the lifechanging journey through a world of \"Pure Imagination,\" revealed with Wonka's army of curious \"Oompa-Loompas.\" Who will win the lifetim",
-          "es": "Este fantástico musical sigue al joven Charlie Bucket y su abuelo Joe mientras se unen a otros cuatro ganadores del Boleto Dorado para recorrer la mágica y misteriosa fábrica de chocolate del excéntrico \"Hombre de Caramelo\" Willy Wonka. Cuando se abren las puertas de la fábrica, experimenta el viaje que cambia la vida a través de un mundo de \"Pura Imaginación\", revelado con el ejército de curiosos \"Oompa-Loompas\" de Wonka. Quién ganará la vida",
-          "pt": "Este musical fantástico segue o jovem Charlie Bucket e seu avô Joe enquanto se juntam a outros quatro ganhadores do Bilhete Dourado para fazer um tour pela mágica e misteriosa fábrica de chocolate do excêntrico \"Homem de Doces\" Willy Wonka. Quando os portões da fábrica se abrem, experimente a jornada transformadora através de um mundo de \"Pura Imaginação\", revelado com o exército de curiosos \"Oompa-Loompas\" de Wonka. Quem ganhará a",
-          "fr": "Cette comédie musicale fantastique suit le jeune Charlie Bucket et son grand-père Joe alors qu'ils rejoignent quatre autres gagnants du Ticket d'Or pour visiter l'usine de chocolat magique et mystérieuse de l'excentrique \"Bonbon Man\" Willy Wonka. Lorsque les portes de l'usine s'ouvrent, vivez le voyage qui change la vie à travers un monde d'\"Imagination Pure\", révélé avec l'armée de curieux \"Oompa-Loompas\" de Wonka. Qui gagnera la"
-        },
-        "source": "Ticketmaster",
-        "category": "arts",
-        "lat": 26.1193,
-        "lng": -80.149426
-      },
-      {
         "id": "tm_1798136043772_uuz0",
         "title": {
           "en": "Miami City Ballet Presents George Balanchine's The Nutcracker (Recommended for ages 4 and Up)",
@@ -3896,30 +3870,6 @@
         "lng": -80.238998
       },
       {
-        "id": "rss_1798222512365_84f5",
-        "title": {
-          "en": "Here are the best things to do in Miami this weekend, Dec. 25 to 27",
-          "es": "Las mejores cosas para hacer en Miami este fin de semana, 25 al 27 de diciembre",
-          "pt": "As melhores coisas para fazer em Miami neste fim de semana, 25 a 27 de dezembro",
-          "fr": "Les meilleures choses à faire à Miami ce week-end, du 25 au 27 décembre"
-        },
-        "date": "2026-12-25",
-        "venue": "Miami New Times",
-        "address": "",
-        "url": "https://www.miaminewtimes.com/arts-culture/things-to-do-in-miami-this-weekend-16253144/",
-        "free": false,
-        "price": "",
-        "image": "https://www.miaminewtimes.com/wp-content/uploads/sites/4/2026/10/Miccosukee-Indian-Village-entrance-Nick-FoxAdobeStock.jpeg",
-        "description": {
-          "en": "Marcello Hernandez, Bebeshito, Miccosukee Indian Arts & Crafts Festival and other events in Miami this weekend that you won't want to miss.",
-          "es": "Marcello Hernandez, Bebeshito, Festival de Artes y Artesanías Indígenas Miccosukee y otros eventos en Miami este fin de semana que no querrás perderte.",
-          "pt": "Marcello Hernandez, Bebeshito, Festival de Artes e Artesanato Indígena Miccosukee e outros eventos em Miami neste fim de semana que você não vai querer perder.",
-          "fr": "Marcello Hernandez, Bebeshito, Festival d'arts et d'artisanat des Indiens Miccosukee et autres événements à Miami ce week-end que vous ne voudrez pas manquer."
-        },
-        "source": "Miami New Times",
-        "category": "community"
-      },
-      {
         "id": "rss_1798222512365_rmcv",
         "title": {
           "en": "An Elegant New Year’s Eve Celebration at Lenox Room 12/31/26",
@@ -4044,6 +3994,82 @@
         "category": "music",
         "lat": 25.817864,
         "lng": -80.12208
+      },
+      {
+        "id": "rss_1798305306265_11o6",
+        "title": {
+          "en": "AI for Small Business Pick Your First 3 Jobs to Automate 1/21/27",
+          "es": "IA para Pequeñas Empresas Elige tus Primeros 3 Trabajos para Automatizar 1/21/27",
+          "pt": "IA para Pequenas Empresas Escolha seus Primeiros 3 Trabalhos para Automatizar 1/21/27",
+          "fr": "IA pour les Petites Entreprises Choisissez vos 3 Premiers Emplois à Automatiser 1/21/27"
+        },
+        "date": "2027-01-21",
+        "venue": "Soul of Miami",
+        "address": "",
+        "url": "https://www.soulofmiami.org/2026/12/25/ai-for-small-business-pick-your-first-3-jobs-to-automate-1-21-27/",
+        "free": true,
+        "price": "",
+        "image": "https://www.soulofmiami.org/wp-content/uploads/2026/12/webinar-1000-350x197.jpg",
+        "description": {
+          "en": "Most small offices have tried an AI chatbot once and then gone back to doing the work by hand.",
+          "es": "La mayoría de las pequeñas oficinas han probado un chatbot de IA una vez y luego han vuelto a hacer el trabajo manualmente.",
+          "pt": "A maioria dos pequenos escritórios experimentou um chatbot de IA uma vez e depois voltou a fazer o trabalho manualmente.",
+          "fr": "La plupart des petits bureaux ont essayé un chatbot IA une fois et sont ensuite retournés au travail manuel."
+        },
+        "source": "Soul of Miami",
+        "category": "community"
+      },
+      {
+        "id": "rss_1798305306265_v6j2",
+        "title": {
+          "en": "Sunset Eats Night Market Jazz in the Park Kickoff Night 1/8/27",
+          "es": "Noche de Inauguración del Mercado Nocturno Sunset Eats Jazz en el Parque 1/8/27",
+          "pt": "Noite de Abertura do Mercado Noturno Sunset Eats Jazz no Parque 1/8/27",
+          "fr": "Soirée d'Ouverture du Marché Nocturne Sunset Eats Jazz dans le Parc 1/8/27"
+        },
+        "date": "2027-01-08",
+        "venue": "Palmetto Bay Park",
+        "address": "17535 SW 95th Ave, Palmetto Bay, Florida, 33157",
+        "url": "https://www.soulofmiami.org/2026/12/25/sunset-eats-night-market-jazz-in-the-park-kickoff-night-1-8-27/",
+        "free": true,
+        "price": "",
+        "image": "https://www.soulofmiami.org/wp-content/uploads/2026/12/flyer-1200x800-1-350x233.jpg",
+        "description": {
+          "en": "Kickoff night for Sunset Eats Night Market with live jazz by",
+          "es": "Noche de inauguración del Mercado Nocturno Sunset Eats con jazz en vivo por",
+          "pt": "Noite de abertura do Mercado Noturno Sunset Eats com jazz ao vivo por",
+          "fr": "Soirée d'ouverture du Marché Nocturne Sunset Eats avec jazz en direct par"
+        },
+        "source": "Soul of Miami",
+        "lat": 25.6070706,
+        "lng": -80.345553,
+        "category": "community"
+      },
+      {
+        "id": "tm_1798305306860_4eo1",
+        "title": {
+          "en": "Slow Burn Theatre Co: Roald Dahl's Charlie and the Chocolate Factory",
+          "es": "Slow Burn Theatre Co: Charlie y la Fábrica de Chocolate de Roald Dahl",
+          "pt": "Slow Burn Theatre Co: Charlie e a Fábrica de Chocolate de Roald Dahl",
+          "fr": "Slow Burn Theatre Co: Charlie et l'Usine de Chocolat de Roald Dahl"
+        },
+        "date": "2026-12-26",
+        "venue": "Amaturo Theater at Broward Center",
+        "address": "201 SW 5th Avenue, Ft Lauderdale, FL",
+        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fslow-burn-theatre-co-roald-dahls-ft-lauderdale-florida-12-26-2026%2Fevent%2F0D006437B478CD5F&utm_medium=affiliate",
+        "free": false,
+        "price": "",
+        "image": "https://s1.ticketm.net/dam/a/af7/831bd0b4-083f-4f48-a93f-2573b31a5af7_RETINA_PORTRAIT_16_9.jpg",
+        "description": {
+          "en": "This fantastical musical follows young Charlie Bucket and his Grandpa Joe as they join four other Golden Ticket winners to tour the magical and mysterious chocolate factory of eccentric \"Candy Man\" Willy Wonka. When the factory gates are opened, experience the lifechanging journey through a world of \"Pure Imagination,\" revealed with Wonka's army of curious \"Oompa-Loompas.\" Who will win the lifetim",
+          "es": "Este musical fantástico sigue a Charlie Bucket y su Abuelo Joe mientras se unen a otros cuatro ganadores de Boletos Dorados para recorrer la mágica y misteriosa fábrica de chocolates del excéntrico \"Hombre de Caramelo\" Willy Wonka. Cuando se abren las puertas de la fábrica, experimenta el viaje que cambia vidas a través de un mundo de \"Pura Imaginación\", revelado con el ejército de curiosos \"Oompa-Loompas\" de Wonka. ¿Quién ganará la vida?",
+          "pt": "Este musical fantástico segue Charlie Bucket e seu Avô Joe enquanto se unem a outros quatro vencedores de Bilhetes Dourados para visitar a fábrica de chocolate mágica e misteriosa do excêntrico \"Homem de Doces\" Willy Wonka. Quando os portões da fábrica abrem, experimente a jornada que muda vidas através de um mundo de \"Pura Imaginação\", revelado com o exército de curiosos \"Oompa-Loompas\" de Wonka. Quem ganhará o prêmio?",
+          "fr": "Cette comédie musicale fantastique suit jeune Charlie Bucket et son Grand-père Joe alors qu'ils rejoignent quatre autres gagnants de Billets d'Or pour visiter l'usine de chocolat magique et mystérieuse de l'excentrique \"Bonbon\" Willy Wonka. Lorsque les portes de l'usine s'ouvrent, vivez le voyage qui change les vies dans un monde d'\"Imagination Pure\", révélé avec l'armée des curieux \"Oompa-Loompas\" de Wonka. Qui gagnera le grand prix?"
+        },
+        "source": "Ticketmaster",
+        "category": "arts",
+        "lat": 26.1193,
+        "lng": -80.149426
       }
     ]
   },
@@ -4947,10 +4973,10 @@
     ]
   },
   "advisories": {
-    "fetchedAt": "2026-12-25T18:15:41.618Z",
+    "fetchedAt": "2026-12-26T17:15:27.955Z",
     "items": [
       {
-        "id": "nws_urn-oid-2.49.0.1.840.0.85daee2f6e521dae7dfc62f375680e0f1afa762d.002.1",
+        "id": "nws_urn-oid-2.49.0.1.840.0.7e293d13360244a260fddd4368d7ff131914186a.002.1",
         "type": "weather",
         "severity": "moderate",
         "title": {
@@ -4960,15 +4986,15 @@
           "fr": "Avis de Courants de Baïn"
         },
         "detail": {
-          "en": "* WHAT...Dangerous rip currents expected.\n\n* WHERE...Coastal Broward County and Coastal Miami Dade County.\n\n* WHEN...Through Saturday evening.\n\n* IMPACTS...Rip currents can sweep even the best swimmers away\nfrom shore into deeper water.",
-          "es": "* QUÉ...Se esperan corrientes de resaca peligrosas.\n\n* DÓNDE...Costas del Condado de Broward y Costas del Condado de Miami-Dade.\n\n* CUÁNDO...Hasta el sábado por la noche.\n\n* IMPACTOS...Las corrientes de resaca pueden arrastrar incluso a los mejores nadadores lejos de la orilla hacia aguas más profundas.",
-          "pt": "* O QUÊ...Perigosas correntes de retorno esperadas.\n\n* ONDE...Litoral do Condado de Broward e Litoral do Condado de Miami-Dade.\n\n* QUANDO...Até sábado à noite.\n\n* IMPACTOS...Correntes de retorno podem arrastar até mesmo os melhores nadadores para longe da costa em águas mais profundas.",
-          "fr": "* QUOI...Des courants de retour dangereux attendus.\n\n* OÙ...Littoral du comté de Broward et littoral du comté de Miami-Dade.\n\n* QUAND...Jusqu'à samedi soir.\n\n* IMPACTS...Les courants de retour peuvent entraîner même les meilleurs nageurs loin du rivage vers des eaux plus profondes."
+          "en": "* WHAT...Dangerous rip currents.\n\n* WHERE...Coastal Broward County and Coastal Miami Dade County.\n\n* WHEN...Through Saturday evening.\n\n* IMPACTS...Rip currents can sweep even the best swimmers away\nfrom shore into deeper water.",
+          "es": "* QUÉ...Corrientes de resaca peligrosas.\n\n* DÓNDE...Costas del Condado de Broward y Costas del Condado de Miami Dade.\n\n* CUÁNDO...Hasta el sábado por la noche.\n\n* IMPACTOS...Las corrientes de resaca pueden arrastrar incluso a los mejores nadadores hacia aguas más profundas, alejándolos de la costa.",
+          "pt": "* O QUÊ...Correntes de retorno perigosas.\n\n* ONDE...Litoral do Condado de Broward e Litoral do Condado de Miami Dade.\n\n* QUANDO...Até sábado à noite.\n\n* IMPACTOS...Correntes de retorno podem arrastar até mesmo os melhores nadadores para águas mais profundas, afastando-os da costa.",
+          "fr": "* QUOI...Courants de retour dangereux.\n\n* OÙ...Littoral du comté de Broward et littoral du comté de Miami Dade.\n\n* QUAND...Jusqu'à samedi soir.\n\n* IMPACTS...Les courants de retour peuvent entraîner même les meilleurs nageurs vers les eaux plus profondes, loin du rivage."
         },
         "source": "National Weather Service",
-        "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.85daee2f6e521dae7dfc62f375680e0f1afa762d.002.1",
-        "effectiveAt": "2026-12-25T01:28:00-05:00",
-        "expiresAt": "2026-12-25T20:00:00.000Z"
+        "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7e293d13360244a260fddd4368d7ff131914186a.002.1",
+        "effectiveAt": "2026-12-26T01:09:00-05:00",
+        "expiresAt": "2026-12-27T00:00:00.000Z"
       }
     ]
   }
