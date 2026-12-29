@@ -1,71 +1,58 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-28T21:56:55.547Z",
+    "lastUpdated": "2026-12-29T19:33:51.897Z",
     "publishedBy": "daily-refresh[bot]",
     "version": "1.0.0"
   },
   "weather": {
-    "fetchedAt": "2026-12-28T21:56:54.537Z",
+    "fetchedAt": "2026-12-29T19:33:51.188Z",
     "current": {
-      "temp_f": 66,
-      "feels_f": 64,
+      "temp_f": 61,
+      "feels_f": 60,
       "description": {
         "en": "Current conditions",
         "es": "Condiciones actuales",
         "pt": "Condições atuais",
         "fr": "Conditions actuelles"
       },
-      "humidity": 59,
-      "wind_mph": 4,
-      "rain_chance": 0,
-      "weathercode": 0
+      "humidity": 81,
+      "wind_mph": 7,
+      "rain_chance": 1,
+      "weathercode": 3
     },
     "forecast": [
       {
-        "date": "2026-12-28",
-        "high_f": 68,
-        "low_f": 53,
-        "weathercode": 3,
-        "rain_chance": 0,
-        "description": {
-          "en": "Overcast",
-          "es": "Nublado",
-          "pt": "Encoberto",
-          "fr": "Couvert"
-        }
-      },
-      {
         "date": "2026-12-29",
-        "high_f": 64,
-        "low_f": 50,
-        "weathercode": 3,
+        "high_f": 62,
+        "low_f": 53,
+        "weathercode": 45,
         "rain_chance": 1,
         "description": {
-          "en": "Overcast",
-          "es": "Nublado",
-          "pt": "Encoberto",
-          "fr": "Couvert"
+          "en": "Foggy",
+          "es": "Neblina",
+          "pt": "Nevoeiro",
+          "fr": "Brumeux"
         }
       },
       {
         "date": "2026-12-30",
-        "high_f": 71,
-        "low_f": 44,
-        "weathercode": 51,
-        "rain_chance": 16,
+        "high_f": 66,
+        "low_f": 49,
+        "weathercode": 3,
+        "rain_chance": 27,
         "description": {
-          "en": "Light drizzle",
-          "es": "Llovizna ligera",
-          "pt": "Chuvisco leve",
-          "fr": "Bruine légère"
+          "en": "Overcast",
+          "es": "Nublado",
+          "pt": "Encoberto",
+          "fr": "Couvert"
         }
       },
       {
         "date": "2026-12-31",
-        "high_f": 70,
-        "low_f": 69,
+        "high_f": 73,
+        "low_f": 55,
         "weathercode": 51,
-        "rain_chance": 16,
+        "rain_chance": 20,
         "description": {
           "en": "Light drizzle",
           "es": "Llovizna ligera",
@@ -76,9 +63,22 @@
       {
         "date": "2027-01-01",
         "high_f": 72,
-        "low_f": 68,
+        "low_f": 67,
+        "weathercode": 51,
+        "rain_chance": 4,
+        "description": {
+          "en": "Light drizzle",
+          "es": "Llovizna ligera",
+          "pt": "Chuvisco leve",
+          "fr": "Bruine légère"
+        }
+      },
+      {
+        "date": "2027-01-02",
+        "high_f": 72,
+        "low_f": 69,
         "weathercode": 3,
-        "rain_chance": 3,
+        "rain_chance": 1,
         "description": {
           "en": "Overcast",
           "es": "Nublado",
@@ -89,148 +89,148 @@
     ],
     "hourly": [
       {
+        "hour": "14:00",
+        "temp_f": 61,
+        "weathercode": 3,
+        "rain_chance": 0
+      },
+      {
+        "hour": "15:00",
+        "temp_f": 61,
+        "weathercode": 3,
+        "rain_chance": 0
+      },
+      {
         "hour": "16:00",
-        "temp_f": 67,
-        "weathercode": 0,
+        "temp_f": 61,
+        "weathercode": 2,
         "rain_chance": 0
       },
       {
         "hour": "17:00",
-        "temp_f": 65,
-        "weathercode": 0,
-        "rain_chance": 0
-      },
-      {
-        "hour": "18:00",
-        "temp_f": 62,
-        "weathercode": 0,
-        "rain_chance": 0
-      },
-      {
-        "hour": "19:00",
-        "temp_f": 59,
-        "weathercode": 0,
-        "rain_chance": 0
-      },
-      {
-        "hour": "20:00",
-        "temp_f": 57,
-        "weathercode": 0,
-        "rain_chance": 0
-      },
-      {
-        "hour": "21:00",
-        "temp_f": 56,
-        "weathercode": 0,
-        "rain_chance": 0
-      },
-      {
-        "hour": "22:00",
-        "temp_f": 54,
-        "weathercode": 0,
-        "rain_chance": 0
-      },
-      {
-        "hour": "23:00",
-        "temp_f": 53,
-        "weathercode": 0,
-        "rain_chance": 0
-      },
-      {
-        "hour": "00:00",
-        "temp_f": 53,
-        "weathercode": 0,
-        "rain_chance": 0
-      },
-      {
-        "hour": "01:00",
-        "temp_f": 52,
-        "weathercode": 0,
-        "rain_chance": 0
-      },
-      {
-        "hour": "02:00",
-        "temp_f": 51,
-        "weathercode": 0,
-        "rain_chance": 0
-      },
-      {
-        "hour": "03:00",
-        "temp_f": 51,
-        "weathercode": 0,
-        "rain_chance": 0
-      },
-      {
-        "hour": "04:00",
-        "temp_f": 50,
-        "weathercode": 0,
-        "rain_chance": 0
-      },
-      {
-        "hour": "05:00",
-        "temp_f": 50,
-        "weathercode": 0,
-        "rain_chance": 0
-      },
-      {
-        "hour": "06:00",
-        "temp_f": 50,
-        "weathercode": 1,
-        "rain_chance": 0
-      },
-      {
-        "hour": "07:00",
-        "temp_f": 50,
-        "weathercode": 0,
-        "rain_chance": 0
-      },
-      {
-        "hour": "08:00",
-        "temp_f": 51,
-        "weathercode": 0,
-        "rain_chance": 0
-      },
-      {
-        "hour": "09:00",
-        "temp_f": 53,
-        "weathercode": 3,
-        "rain_chance": 0
-      },
-      {
-        "hour": "10:00",
-        "temp_f": 54,
-        "weathercode": 3,
-        "rain_chance": 0
-      },
-      {
-        "hour": "11:00",
-        "temp_f": 56,
-        "weathercode": 3,
-        "rain_chance": 0
-      },
-      {
-        "hour": "12:00",
         "temp_f": 60,
         "weathercode": 0,
         "rain_chance": 0
       },
       {
-        "hour": "13:00",
-        "temp_f": 62,
+        "hour": "18:00",
+        "temp_f": 59,
         "weathercode": 0,
         "rain_chance": 0
       },
       {
-        "hour": "14:00",
-        "temp_f": 64,
+        "hour": "19:00",
+        "temp_f": 57,
+        "weathercode": 0,
+        "rain_chance": 0
+      },
+      {
+        "hour": "20:00",
+        "temp_f": 56,
+        "weathercode": 0,
+        "rain_chance": 0
+      },
+      {
+        "hour": "21:00",
+        "temp_f": 55,
+        "weathercode": 1,
+        "rain_chance": 0
+      },
+      {
+        "hour": "22:00",
+        "temp_f": 55,
+        "weathercode": 0,
+        "rain_chance": 0
+      },
+      {
+        "hour": "23:00",
+        "temp_f": 55,
         "weathercode": 0,
         "rain_chance": 1
       },
       {
-        "hour": "15:00",
-        "temp_f": 64,
+        "hour": "00:00",
+        "temp_f": 54,
+        "weathercode": 3,
+        "rain_chance": 1
+      },
+      {
+        "hour": "01:00",
+        "temp_f": 53,
         "weathercode": 0,
         "rain_chance": 1
+      },
+      {
+        "hour": "02:00",
+        "temp_f": 53,
+        "weathercode": 1,
+        "rain_chance": 1
+      },
+      {
+        "hour": "03:00",
+        "temp_f": 53,
+        "weathercode": 1,
+        "rain_chance": 1
+      },
+      {
+        "hour": "04:00",
+        "temp_f": 52,
+        "weathercode": 0,
+        "rain_chance": 1
+      },
+      {
+        "hour": "05:00",
+        "temp_f": 51,
+        "weathercode": 2,
+        "rain_chance": 2
+      },
+      {
+        "hour": "06:00",
+        "temp_f": 51,
+        "weathercode": 2,
+        "rain_chance": 2
+      },
+      {
+        "hour": "07:00",
+        "temp_f": 49,
+        "weathercode": 3,
+        "rain_chance": 2
+      },
+      {
+        "hour": "08:00",
+        "temp_f": 50,
+        "weathercode": 3,
+        "rain_chance": 3
+      },
+      {
+        "hour": "09:00",
+        "temp_f": 51,
+        "weathercode": 3,
+        "rain_chance": 3
+      },
+      {
+        "hour": "10:00",
+        "temp_f": 53,
+        "weathercode": 2,
+        "rain_chance": 4
+      },
+      {
+        "hour": "11:00",
+        "temp_f": 57,
+        "weathercode": 2,
+        "rain_chance": 6
+      },
+      {
+        "hour": "12:00",
+        "temp_f": 62,
+        "weathercode": 0,
+        "rain_chance": 6
+      },
+      {
+        "hour": "13:00",
+        "temp_f": 64,
+        "weathercode": 1,
+        "rain_chance": 7
       }
     ]
   },
@@ -2304,32 +2304,6 @@
         "category": "community"
       },
       {
-        "id": "rss_1797453802876_hiqe",
-        "title": {
-          "en": "Maroon 5 at Hard Rock Live 12/28/26",
-          "es": "Maroon 5 en Hard Rock Live 28/12/26",
-          "pt": "Maroon 5 no Hard Rock Live 28/12/26",
-          "fr": "Maroon 5 au Hard Rock Live 28/12/26"
-        },
-        "date": "2026-12-28",
-        "venue": "Hard Rock Live",
-        "address": "1 Seminole Way, Hollywood, Florida, 33314",
-        "url": "https://www.soulofmiami.org/2026/12/16/maroon-5-at-hard-rock-live-12-28-26/",
-        "free": false,
-        "price": "$105",
-        "image": "",
-        "description": {
-          "en": "Maroon 5 plays Hard Rock Live at Seminole Hard Rock Hotel and Casino in Hollywood on Monday, December",
-          "es": "Maroon 5 toca en Hard Rock Live en Seminole Hard Rock Hotel and Casino en Hollywood el lunes, 28 de diciembre",
-          "pt": "Maroon 5 toca no Hard Rock Live no Seminole Hard Rock Hotel and Casino em Hollywood na segunda-feira, 28 de dezembro",
-          "fr": "Maroon 5 joue au Hard Rock Live au Seminole Hard Rock Hotel and Casino à Hollywood lundi, 28 décembre"
-        },
-        "source": "Soul of Miami",
-        "lat": 26.0517276,
-        "lng": -80.2112423,
-        "category": "music"
-      },
-      {
         "id": "rss_1797614351190_4x5k",
         "title": {
           "en": "Capricho Español 2/5/27",
@@ -2526,84 +2500,6 @@
         "category": "community"
       },
       {
-        "id": "tm_1797785055168_nzg7",
-        "title": {
-          "en": "NUTCRACKER! Magical Christmas Ballet",
-          "es": "NUTCRACKER! Ballet de Navidad Mágico",
-          "pt": "NUTCRACKER! Ballet de Natal Mágico",
-          "fr": "NUTCRACKER! Ballet de Noël Magique"
-        },
-        "date": "2026-12-28",
-        "venue": "Au-Rene Theater at the Broward Center",
-        "address": "201 SW 5th Avenue, Ft Lauderdale, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fnutcracker-magical-christmas-ballet-ft-lauderdale-florida-12-28-2026%2Fevent%2F0D0064D7E142E693&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/a/cc1/0e35525a-c00e-494a-b080-a31c3deaccc1_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "Share the joy of NUTCRACKER! Magical Christmas Ballet with family and friends. Give the gift of a spectacular holiday experience featuring an international cast, whimsical puppetry and opulent costumes and sets, hand-crafted by the finest artisans of Europe. Go back to a simpler time and make memories your family will cherish forever. Celebrate the season with America's most beloved Nutcracker tra",
-          "es": "Comparte la alegría del NUTCRACKER! Ballet de Navidad Mágico con familia y amigos. Regala la experiencia de un espectáculo navideño impresionante con un elenco internacional, titiritería caprichosa y trajes y escenarios opulentos, elaborados a mano por los mejores artesanos de Europa. Viaja a un tiempo más simple y crea recuerdos que tu familia atesorará para siempre. Celebra la temporada con el Cascanueces más amado de América tra",
-          "pt": "Compartilhe a alegria do NUTCRACKER! Ballet de Natal Mágico com família e amigos. Ofereça o presente de um espetáculo natalino espetacular apresentando um elenco internacional, marionetes caprichosas e figurinos e cenários opulentos, feitos à mão pelos melhores artesãos da Europa. Volte a um tempo mais simples e crie memórias que sua família vai apreciar para sempre. Celebre a temporada com o quebra-nozes mais amado da América tra",
-          "fr": "Partagez la joie du NUTCRACKER! Ballet de Noël Magique avec la famille et les amis. Offrez le cadeau d'un spectacle de vacances spectaculaire mettant en vedette une distribution internationale, des marionnettes fantaisistes et des costumes et décors somptueux, fabriqués à la main par les meilleurs artisans d'Europe. Revenez à une époque plus simple et créez des souvenirs que votre famille chérira pour toujours. Célébrez la saison avec le Casse-Noisette le plus aimé d'Amérique tra"
-        },
-        "source": "Ticketmaster",
-        "category": "arts",
-        "lat": 26.1193,
-        "lng": -80.149426
-      },
-      {
-        "id": "tm_1797785055168_xhl6",
-        "title": {
-          "en": "Jen Kramer's Magical Holiday Show",
-          "es": "Espectáculo Mágico Navideño de Jen Kramer",
-          "pt": "Show de Magia Natalina de Jen Kramer",
-          "fr": "Spectacle de Magie des Fêtes de Jen Kramer"
-        },
-        "date": "2026-12-28",
-        "venue": "Wells Hall at The Parker",
-        "address": "707 NE 8th Street, Ft Lauderdale, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fjen-kramers-magical-holiday-show-ft-lauderdale-florida-12-28-2026%2Fevent%2F0D0064D9B4F89933&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/a/0e4/99501568-059f-44d0-8120-a8652bc730e4_1019271_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "Celebrate the most magical time of the year at Jen Kramer's Magical Holiday Show as she turns the impossible into the impossible-to-ignore, wowing audiences with her contagious smile and world-class sleight-of-hand. A member of the Society of American Magicians, the International Brotherhood of Magicians, the Academy of Magical Arts and Hollywood's world-famous Magic Castle, Jen has performed for ",
-          "es": "Celebra la época más mágica del año en el Espectáculo Mágico Navideño de Jen Kramer mientras convierte lo imposible en algo imposible de ignorar, maravillando a las audiencias con su sonrisa contagiosa y su técnica de manipulación de clase mundial. Miembro de la Sociedad de Magos Estadounidenses, la Hermandad Internacional de Magos, la Academia de Artes Mágicas y la famosa Magic Castle de Hollywood, Jen ha actuado para",
-          "pt": "Celebre a época mais mágica do ano no Show de Magia Natalina de Jen Kramer, enquanto ela transforma o impossível em algo impossível de ignorar, maravilhando o público com seu sorriso contagiante e sua destreza de classe mundial. Membro da Sociedade de Mágicos Americanos, da Fraternidade Internacional de Mágicos, da Academia de Artes Mágicas e do famoso Magic Castle de Hollywood, Jen atuou para",
-          "fr": "Célébrez la période la plus magique de l'année au Spectacle de Magie des Fêtes de Jen Kramer alors qu'elle transforme l'impossible en quelque chose d'impossible à ignorer, émerveillant le public avec son sourire contagieux et son savoir-faire de classe mondiale. Membre de la Société des Magiciens Américains, de la Fraternité Internationale des Magiciens, de l'Académie des Arts Magiques et du célèbre Magic Castle d'Hollywood, Jen a performé pour"
-        },
-        "source": "Ticketmaster",
-        "category": "arts",
-        "lat": 26.134246,
-        "lng": -80.136172
-      },
-      {
-        "id": "tm_1797785055168_v037",
-        "title": {
-          "en": "Florida Panthers vs. Nashville Predators",
-          "es": "Florida Panthers vs. Nashville Predators",
-          "pt": "Florida Panthers vs. Nashville Predators",
-          "fr": "Florida Panthers vs. Nashville Predators"
-        },
-        "date": "2026-12-28",
-        "venue": "Amerant Bank Arena",
-        "address": "1 Panther Parkway, Sunrise, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fevent%2FZ7r9jZ1A7J484&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/a/abe/d0744d86-45bf-4bb5-b1c2-9b3d73d66abe_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "Sports · Hockey · Starts 19:00 · Amerant Bank Arena",
-          "es": "Deportes · Hockey · Comienza 19:00 · Amerant Bank Arena",
-          "pt": "Esportes · Hóquei · Começa 19:00 · Amerant Bank Arena",
-          "fr": "Sports · Hockey · Commence 19:00 · Amerant Bank Arena"
-        },
-        "source": "Ticketmaster",
-        "category": "sports",
-        "lat": 26.238701,
-        "lng": -80.370499
-      },
-      {
         "id": "rss_1797885831034_piyc",
         "title": {
           "en": "Travels With My Aunt | Directed by Carla Zackson Heller 1/15/27, 1/16/27, 1/22/27, 1/23/27, 1/29/27, 1/30/27",
@@ -2676,32 +2572,6 @@
         "lat": 26.120308,
         "lng": -80.148574,
         "category": "community"
-      },
-      {
-        "id": "tm_1797885831538_9r4y",
-        "title": {
-          "en": "Maroon 5",
-          "es": "Maroon 5",
-          "pt": "Maroon 5",
-          "fr": "Maroon 5"
-        },
-        "date": "2026-12-28",
-        "venue": "Hard Rock Live",
-        "address": "1 Seminole Way, Hollywood, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fmaroon-5-hollywood-florida-12-28-2026%2Fevent%2F0D006532A1F78D5A&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/a/2ab/f42abc1a-368b-4c68-91f3-fa853004e2ab_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "Music · Pop · Starts 20:00 · Hard Rock Live",
-          "es": "Música · Pop · Comienza 20:00 · Hard Rock Live",
-          "pt": "Música · Pop · Começa 20:00 · Hard Rock Live",
-          "fr": "Musique · Pop · Commence 20:00 · Hard Rock Live"
-        },
-        "source": "Ticketmaster",
-        "category": "music",
-        "lat": 26.0503384,
-        "lng": -80.2109577
       },
       {
         "id": "tm_1797885831538_f085",
@@ -3812,78 +3682,6 @@
         "lng": -80.13458177
       },
       {
-        "id": "rss_1798494934960_vzlb",
-        "title": {
-          "en": "Ending Dec. 30: Holidays at Zoo Miami: Dazzling 'Zoo Lights'",
-          "es": "Hasta el 30 de diciembre: Vacaciones en Zoo Miami: Deslumbrantes 'Zoo Lights'",
-          "pt": "Até 30 de dezembro: Férias no Zoo Miami: Deslumbrantes 'Zoo Lights'",
-          "fr": "Jusqu'au 30 décembre : Vacances au Zoo Miami : Éblouissant 'Zoo Lights'"
-        },
-        "date": "2026-12-28",
-        "venue": "Miami on the Cheap",
-        "address": "",
-        "url": "https://miamionthecheap.com/zoo-lights-zoo-miami/",
-        "free": false,
-        "price": "",
-        "image": "https://miamionthecheap.com/lotc-cms/wp-content/uploads/2021/11/DSC_8131-scaled-728x486.jpg",
-        "description": {
-          "en": "South Florida on the Cheap Some resident \"animals\" at Zoo Miami get a holiday sprucing up during the attraction's annual Zoo Lights event, which is offered on select nights from November 27 through December 30,... Copyright South Florida on the Cheap. The post Ending Dec. 30: Holidays at Zoo Miami: Dazzling 'Zoo Lights' appeared first on South Florida on the Cheap.",
-          "es": "South Florida on the Cheap Algunos \"animales\" residentes del Zoo Miami reciben un toque festivo durante el evento anual Zoo Lights, que se ofrece en noches seleccionadas del 27 de noviembre al 30 de diciembre. Copyright South Florida on the Cheap.",
-          "pt": "South Florida on the Cheap Alguns \"animais\" residentes do Zoo Miami recebem um toque festivo durante o evento anual Zoo Lights, que é oferecido em noites selecionadas de 27 de novembro a 30 de dezembro. Copyright South Florida on the Cheap.",
-          "fr": "South Florida on the Cheap Certains \"animaux\" résidents du Zoo Miami reçoivent une touche festive pendant l'événement annuel Zoo Lights, qui est proposé certains soirs du 27 novembre au 30 décembre. Copyright South Florida on the Cheap."
-        },
-        "source": "Miami on the Cheap",
-        "category": "community"
-      },
-      {
-        "id": "rss_1798494934960_e06t",
-        "title": {
-          "en": "New Year's Eve fireworks on South Beach",
-          "es": "Fuegos artificiales de Año Nuevo en South Beach",
-          "pt": "Fogos de artifício de Ano Novo em South Beach",
-          "fr": "Feux d'artifice du Nouvel An à South Beach"
-        },
-        "date": "2026-12-28",
-        "venue": "Miami on the Cheap",
-        "address": "",
-        "url": "https://miamionthecheap.com/new-years-eve-fireworks-south-beach/",
-        "free": false,
-        "price": "",
-        "image": "https://miamionthecheap.com/lotc-cms/wp-content/uploads/2022/12/fireworks-g7a21c7f4c_1920-728x456.jpg",
-        "description": {
-          "en": "South Florida on the Cheap Party on Ocean Drive with a bang of fireworks at 11:59 p.m. to bring in the New Year on Thursday, Dec. 31. The New Year's Eve party is on Ocean... Copyright South Florida on the Cheap. The post New Year's Eve fireworks on South Beach appeared first on South Florida on the Cheap.",
-          "es": "South Florida on the Cheap Celebra en Ocean Drive con un espectáculo de fuegos artificiales a las 11:59 p.m. para recibir el Año Nuevo el jueves 31 de diciembre. La fiesta de Año Nuevo está en Ocean Drive. Copyright South Florida on the Cheap.",
-          "pt": "South Florida on the Cheap Celebre em Ocean Drive com um espetáculo de fogos de artifício às 23h59 para receber o Ano Novo na quinta-feira, 31 de dezembro. A festa de Ano Novo está em Ocean Drive. Copyright South Florida on the Cheap.",
-          "fr": "South Florida on the Cheap Célébrez sur Ocean Drive avec un spectacle de feux d'artifice à 23h59 pour accueillir la nouvelle année jeudi 31 décembre. La fête du Nouvel An est sur Ocean Drive. Copyright South Florida on the Cheap."
-        },
-        "source": "Miami on the Cheap",
-        "category": "community"
-      },
-      {
-        "id": "rss_1798494934960_0xpf",
-        "title": {
-          "en": "Free New Year's Eve party at Bayfront Park, Miami",
-          "es": "Fiesta gratuita de Año Nuevo en Bayfront Park, Miami",
-          "pt": "Festa gratuita de Ano Novo no Bayfront Park, Miami",
-          "fr": "Fête gratuite du Nouvel An au Bayfront Park, Miami"
-        },
-        "date": "2026-12-28",
-        "venue": "Miami on the Cheap",
-        "address": "",
-        "url": "https://miamionthecheap.com/free-bayfront-park-new-year-party/",
-        "free": false,
-        "price": "",
-        "image": "https://miamionthecheap.com/lotc-cms/wp-content/uploads/2025/12/BFP-NYE-2027-Lineup-Story-410x728.jpg",
-        "description": {
-          "en": "South Florida on the Cheap Once again, South Florida's largest New Year's Eve celebration will be at Bayfront Park in downtown Miami from 5 p.m. Dec. 31, 2026 to 2 a.m. Jan. 1, 2027, for... Copyright South Florida on the Cheap. The post Free New Year's Eve party at Bayfront Park, Miami appeared first on South Florida on the Cheap.",
-          "es": "South Florida on the Cheap Una vez más, la mayor celebración de Año Nuevo del Sur de Florida será en Bayfront Park en el centro de Miami desde las 5 p.m. del 31 de diciembre de 2026 hasta las 2 a.m. del 1 de enero de 2027. Copyright South Florida on the Cheap.",
-          "pt": "South Florida on the Cheap Mais uma vez, a maior celebração de Ano Novo do Sul da Flórida será no Bayfront Park no centro de Miami das 17h de 31 de dezembro de 2026 às 2h de 1º de janeiro de 2027. Copyright South Florida on the Cheap.",
-          "fr": "South Florida on the Cheap Une fois de plus, la plus grande célébration du Nouvel An du sud de la Floride sera au Bayfront Park au centre-ville de Miami de 17h le 31 décembre 2026 à 2h le 1er janvier 2027. Copyright South Florida on the Cheap."
-        },
-        "source": "Miami on the Cheap",
-        "category": "community"
-      },
-      {
         "id": "rss_1798494934960_130z",
         "title": {
           "en": "Chromeo at ZeyZey Miami 12/30/26",
@@ -4344,6 +4142,160 @@
         "category": "music",
         "lat": 25.82647681611792,
         "lng": -80.19169187791115
+      },
+      {
+        "id": "rss_1798572798657_4q3r",
+        "title": {
+          "en": "Free Sunday movie with RSVP, Riviera Beach, Jan. 3",
+          "es": "Película gratis los domingos con RSVP, Riviera Beach, 3 de enero",
+          "pt": "Filme grátis aos domingos com RSVP, Riviera Beach, 3 de janeiro",
+          "fr": "Film gratuit le dimanche avec RSVP, Riviera Beach, 3 janvier"
+        },
+        "date": "2026-12-29",
+        "venue": "Miami on the Cheap",
+        "address": "",
+        "url": "https://miamionthecheap.com/free-family-movies-with-rsvp-through-the-holidays-singer-island/",
+        "free": false,
+        "price": "",
+        "image": "https://miamionthecheap.com/lotc-cms/wp-content/uploads/2026/12/wonka2-728x544.jpg",
+        "description": {
+          "en": "South Florida on the Cheap Families can look forward to free Merry Movie Nights on Sundays featuring kid-friendly movie screenings under the stars. Plus, guests are not required to order from the menu; popcorn and... Copyright South Florida on the Cheap. The post Free Sunday movie with RSVP, Riviera Beach, Jan. 3 appeared first on South Florida on the Cheap.",
+          "es": "South Florida on the Cheap Las familias pueden disfrutar de las Noches de Películas Alegres gratuitas los domingos con proyecciones de películas aptas para niños bajo las estrellas. Además, los huéspedes no están obligados a ordenar del menú; palomitas de maíz y... Copyright South Florida on the Cheap. El artículo Película gratis los domingos con RSVP, Riviera Beach, 3 de enero apareció primero en South Florida on the Cheap.",
+          "pt": "South Florida on the Cheap As famílias podem aproveitar as Noites de Filmes Alegres gratuitas aos domingos com sessões de filmes adequados para crianças sob as estrelas. Além disso, os hóspedes não são obrigados a pedir do cardápio; pipoca e... Copyright South Florida on the Cheap. O artigo Filme grátis aos domingos com RSVP, Riviera Beach, 3 de janeiro apareceu primeiro em South Florida on the Cheap.",
+          "fr": "South Florida on the Cheap Les familles peuvent profiter des soirées cinéma joyeuses gratuites le dimanche avec des projections de films adaptés aux enfants sous les étoiles. De plus, les clients ne sont pas obligés de commander au menu; pop-corn et... Copyright South Florida on the Cheap. L'article Film gratuit le dimanche avec RSVP, Riviera Beach, 3 janvier est apparu en premier sur South Florida on the Cheap."
+        },
+        "source": "Miami on the Cheap",
+        "category": "arts"
+      },
+      {
+        "id": "tm_1798572799331_8bcj",
+        "title": {
+          "en": "Maroon 5",
+          "es": "Maroon 5",
+          "pt": "Maroon 5",
+          "fr": "Maroon 5"
+        },
+        "date": "2026-12-29",
+        "venue": "Hard Rock Live",
+        "address": "1 Seminole Way, Hollywood, FL",
+        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fmaroon-5-hollywood-florida-12-29-2026%2Fevent%2F0D006532A41B91DA&utm_medium=affiliate",
+        "free": false,
+        "price": "",
+        "image": "https://s1.ticketm.net/dam/a/2ab/f42abc1a-368b-4c68-91f3-fa853004e2ab_RETINA_PORTRAIT_16_9.jpg",
+        "description": {
+          "en": "Music · Pop · Starts 20:00 · Hard Rock Live",
+          "es": "Música · Pop · Comienza 20:00 · Hard Rock Live",
+          "pt": "Música · Pop · Começa 20:00 · Hard Rock Live",
+          "fr": "Musique · Pop · Débute 20:00 · Hard Rock Live"
+        },
+        "source": "Ticketmaster",
+        "category": "music",
+        "lat": 26.0503384,
+        "lng": -80.2109577
+      },
+      {
+        "id": "tm_1798572799331_gpeu",
+        "title": {
+          "en": "New Year's Eve 2027",
+          "es": "Noche de Año Nuevo 2027",
+          "pt": "Véspera de Ano Novo 2027",
+          "fr": "Réveillon 2027"
+        },
+        "date": "2026-12-31",
+        "venue": "Gekko Lounge",
+        "address": "8 SE 8th St, Miami, FL",
+        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.universe.com%2Fevents%2Fnew-years-eve-2027-tickets-XN1TFD%3Fref%3Dticketmaster&utm_medium=affiliate",
+        "free": false,
+        "price": "",
+        "image": "https://s1.ticketm.net/dam/c/ab4/6367448e-7474-4650-bd2d-02a8f7166ab4_106161_RETINA_PORTRAIT_16_9.jpg",
+        "description": {
+          "en": "Music · Starts 23:00 · Gekko Lounge",
+          "es": "Música · Comienza 23:00 · Gekko Lounge",
+          "pt": "Música · Começa 23:00 · Gekko Lounge",
+          "fr": "Musique · Débute 23:00 · Gekko Lounge"
+        },
+        "source": "Ticketmaster",
+        "category": "music",
+        "lat": 25.76618328,
+        "lng": -80.19276967
+      },
+      {
+        "id": "tm_1798572799331_9b43",
+        "title": {
+          "en": "Jim Florentine",
+          "es": "Jim Florentine",
+          "pt": "Jim Florentine",
+          "fr": "Jim Florentine"
+        },
+        "date": "2027-01-07",
+        "venue": "Boca Black Box",
+        "address": "8221 Glades Rd #10, Boca Raton, FL",
+        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fevent%2FZ7r9jZ1AA7z8x&utm_medium=affiliate",
+        "free": false,
+        "price": "",
+        "image": "https://s1.ticketm.net/dam/a/667/7cd77a35-90da-43bc-ae4a-d05b5f103667_444361_RETINA_PORTRAIT_16_9.jpg",
+        "description": {
+          "en": "Arts & Theatre · Miscellaneous · Starts 19:00 · Boca Black Box",
+          "es": "Artes y Teatro · Miscelánea · Comienza 19:00 · Boca Black Box",
+          "pt": "Artes e Teatro · Miscelânea · Começa 19:00 · Boca Black Box",
+          "fr": "Arts et Théâtre · Divers · Débute 19:00 · Boca Black Box"
+        },
+        "source": "Ticketmaster",
+        "category": "arts",
+        "lat": 26.381201,
+        "lng": -80.1707
+      },
+      {
+        "id": "tm_1798572799331_qqrg",
+        "title": {
+          "en": "The Haller Club prior to Herman's Hermits featuring Peter Noone",
+          "es": "The Haller Club previo a Herman's Hermits con Peter Noone",
+          "pt": "The Haller Club anterior a Herman's Hermits com Peter Noone",
+          "fr": "The Haller Club avant Herman's Hermits avec Peter Noone"
+        },
+        "date": "2027-01-07",
+        "venue": "The Haller Club at The Parker",
+        "address": "707 Northeast 8th Street, Fort Lauderdale, FL",
+        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fthe-haller-club-prior-to-hermans-fort-lauderdale-florida-01-07-2027%2Fevent%2F0D0064BABA1EADC7&utm_medium=affiliate",
+        "free": false,
+        "price": "",
+        "image": "https://s1.ticketm.net/dam/a/38d/17de9482-0436-4d70-9a53-c48b8ced538d_1454431_RETINA_PORTRAIT_16_9.jpg",
+        "description": {
+          "en": "Add to your experience at The Parker with The Haller Club. This all-new premium lounge, with its stylish retro design, features a spacious bar and ample seating. For one inclusive price, your admission to The Haller Club offers exclusive use starting one hour prior to show time and during intermission (when scheduled), complimentary soft drinks, premium beer and wine, coffee and tea (mixed drinks ",
+          "es": "Agregue a su experiencia en The Parker con The Haller Club. Este nuevo salón premium, con su elegante diseño retro, cuenta con un bar espacioso y amplia zona de asientos. Por un precio inclusivo, su admisión a The Haller Club ofrece uso exclusivo comenzando una hora antes de la hora del espectáculo y durante el intermedio (cuando esté programado), bebidas suaves gratuitas, cerveza y vino premium, café y té (cócteles",
+          "pt": "Agregue à sua experiência em The Parker com The Haller Club. Este novo lounge premium, com seu elegante design retrô, apresenta um bar espaçoso e amplo espaço de assentos. Por um preço inclusivo, sua admissão ao The Haller Club oferece uso exclusivo começando uma hora antes do horário do show e durante o intervalo (quando agendado), bebidas suaves gratuitas, cerveja e vinho premium, café e chá (coquetéis",
+          "fr": "Ajoutez à votre expérience au Parker avec The Haller Club. Ce nouveau lounge premium, avec son design rétro élégant, dispose d'un bar spacieux et d'un grand espace de sièges. Pour un prix forfaitaire, votre admission au Haller Club offre une utilisation exclusive commençant une heure avant le spectacle et pendant l'intermission (si prévue), boissons sans alcool gratuites, bière et vin premium, café et thé (cocktails"
+        },
+        "source": "Ticketmaster",
+        "lat": 26.13364,
+        "lng": -80.135769,
+        "category": "music"
+      },
+      {
+        "id": "tm_1798572799331_pkuz",
+        "title": {
+          "en": "The Place to Be prior to Herman's Hermits featuring Peter Noone",
+          "es": "El Lugar para Estar antes de Herman's Hermits con Peter Noone",
+          "pt": "O Lugar para Estar antes de Herman's Hermits com Peter Noone",
+          "fr": "L'endroit à être avant Herman's Hermits mettant en vedette Peter Noone"
+        },
+        "date": "2027-01-07",
+        "venue": "The Place To Be at The Parker",
+        "address": "707 Northeast 8th Street, Fort Lauderdale, FL",
+        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fthe-place-to-be-prior-to-fort-lauderdale-florida-01-07-2027%2Fevent%2F0D0064BABAAEB049&utm_medium=affiliate",
+        "free": false,
+        "price": "",
+        "image": "https://s1.ticketm.net/dam/a/707/13e833c8-d3b1-46c3-88ad-2115872c5707_RETINA_PORTRAIT_16_9.jpg",
+        "description": {
+          "en": "This is The Place To Be! The exclusive donor lounge at The Parker is offering a limited number of tickets for sale to the public on a space-available basis. $75.00 PER PERSON. This private club provides an ultra-premium experience - complimentary food and beverage service in a private hideaway downstairs at The Parker. Enjoy an open bar serving top-shelf spirits, a selection of hot and cold hors d",
+          "es": "¡Este es El Lugar para Estar! El salón exclusivo para donantes en The Parker ofrece un número limitado de entradas disponibles para el público en base a disponibilidad de espacio. $75.00 POR PERSONA. Este club privado proporciona una experiencia ultra premium - servicio complimentario de comida y bebidas en un refugio privado en el piso inferior de The Parker. Disfruta de un bar abierto con licores de primera calidad, una selección de camarones fríos y calientes.",
+          "pt": "Este é o Lugar para Estar! O lounge exclusivo para doadores no The Parker está oferecendo um número limitado de ingressos à venda ao público conforme disponibilidade de espaço. $75.00 POR PESSOA. Este clube privado oferece uma experiência ultra premium - serviço complimentar de comida e bebidas em um refúgio privado no andar inferior do The Parker. Desfrute de um bar aberto com destilados de primeira qualidade, uma seleção de camarões frios e quentes.",
+          "fr": "C'est l'endroit à être ! Le salon exclusif des donateurs au The Parker offre un nombre limité de billets à la vente au public selon la disponibilité de l'espace. $75.00 PAR PERSONNE. Ce club privé offre une expérience ultra premium - service complimentaire de nourriture et de boissons dans un refuge privé au sous-sol du The Parker. Profitez d'un bar ouvert avec les alcools de première qualité, une sélection de crevettes froides et chaudes."
+        },
+        "source": "Ticketmaster",
+        "lat": 26.13364,
+        "lng": -80.135769,
+        "category": "music"
       }
     ]
   },
@@ -5247,7 +5199,7 @@
     ]
   },
   "advisories": {
-    "fetchedAt": "2026-12-28T21:56:54.538Z",
+    "fetchedAt": "2026-12-29T19:33:51.188Z",
     "items": []
   }
 }
