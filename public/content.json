@@ -1,58 +1,45 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-30T23:31:55.377Z",
+    "lastUpdated": "2026-12-31T19:27:38.746Z",
     "publishedBy": "daily-refresh[bot]",
     "version": "1.0.0"
   },
   "weather": {
-    "fetchedAt": "2026-12-30T23:31:51.214Z",
+    "fetchedAt": "2026-12-31T19:27:34.348Z",
     "current": {
-      "temp_f": 63,
-      "feels_f": 63,
+      "temp_f": 71,
+      "feels_f": 69,
       "description": {
         "en": "Current conditions",
         "es": "Condiciones actuales",
         "pt": "Condições atuais",
         "fr": "Conditions actuelles"
       },
-      "humidity": 95,
-      "wind_mph": 8,
-      "rain_chance": 48,
-      "weathercode": 51
+      "humidity": 71,
+      "wind_mph": 13,
+      "rain_chance": 11,
+      "weathercode": 0
     },
     "forecast": [
       {
-        "date": "2026-12-30",
-        "high_f": 66,
-        "low_f": 54,
-        "weathercode": 55,
-        "rain_chance": 48,
-        "description": {
-          "en": "Partly cloudy",
-          "es": "Parcialmente nublado",
-          "pt": "Parcialmente nublado",
-          "fr": "Partiellement nuageux"
-        }
-      },
-      {
         "date": "2026-12-31",
-        "high_f": 67,
-        "low_f": 55,
-        "weathercode": 3,
-        "rain_chance": 24,
+        "high_f": 72,
+        "low_f": 57,
+        "weathercode": 45,
+        "rain_chance": 11,
         "description": {
-          "en": "Overcast",
-          "es": "Nublado",
-          "pt": "Encoberto",
-          "fr": "Couvert"
+          "en": "Foggy",
+          "es": "Neblina",
+          "pt": "Nevoeiro",
+          "fr": "Brumeux"
         }
       },
       {
         "date": "2027-01-01",
-        "high_f": 72,
-        "low_f": 53,
+        "high_f": 70,
+        "low_f": 54,
         "weathercode": 3,
-        "rain_chance": 1,
+        "rain_chance": 0,
         "description": {
           "en": "Overcast",
           "es": "Nublado",
@@ -63,174 +50,187 @@
       {
         "date": "2027-01-02",
         "high_f": 72,
-        "low_f": 66,
-        "weathercode": 0,
+        "low_f": 53,
+        "weathercode": 2,
         "rain_chance": 1,
         "description": {
-          "en": "Clear skies",
-          "es": "Cielo despejado",
-          "pt": "Céu limpo",
-          "fr": "Ciel dégagé"
+          "en": "Partly cloudy",
+          "es": "Parcialmente nublado",
+          "pt": "Parcialmente nublado",
+          "fr": "Partiellement nuageux"
         }
       },
       {
         "date": "2027-01-03",
-        "high_f": 71,
-        "low_f": 67,
-        "weathercode": 3,
-        "rain_chance": 2,
+        "high_f": 72,
+        "low_f": 65,
+        "weathercode": 1,
+        "rain_chance": 9,
         "description": {
-          "en": "Overcast",
-          "es": "Nublado",
-          "pt": "Encoberto",
-          "fr": "Couvert"
+          "en": "Mainly clear",
+          "es": "Mayormente despejado",
+          "pt": "Principalmente limpo",
+          "fr": "Principalement dégagé"
+        }
+      },
+      {
+        "date": "2027-01-04",
+        "high_f": 71,
+        "low_f": 68,
+        "weathercode": 80,
+        "rain_chance": 34,
+        "description": {
+          "en": "Rain showers",
+          "es": "Chubascos",
+          "pt": "Aguaceiros",
+          "fr": "Averses"
         }
       }
     ],
     "hourly": [
       {
+        "hour": "14:00",
+        "temp_f": 71,
+        "weathercode": 0,
+        "rain_chance": 1
+      },
+      {
+        "hour": "15:00",
+        "temp_f": 71,
+        "weathercode": 0,
+        "rain_chance": 1
+      },
+      {
+        "hour": "16:00",
+        "temp_f": 70,
+        "weathercode": 0,
+        "rain_chance": 11
+      },
+      {
+        "hour": "17:00",
+        "temp_f": 68,
+        "weathercode": 0,
+        "rain_chance": 7
+      },
+      {
         "hour": "18:00",
-        "temp_f": 63,
-        "weathercode": 53,
-        "rain_chance": 45
+        "temp_f": 66,
+        "weathercode": 2,
+        "rain_chance": 4
       },
       {
         "hour": "19:00",
         "temp_f": 64,
-        "weathercode": 55,
-        "rain_chance": 16
+        "weathercode": 2,
+        "rain_chance": 1
       },
       {
         "hour": "20:00",
-        "temp_f": 65,
-        "weathercode": 3,
-        "rain_chance": 8
+        "temp_f": 62,
+        "weathercode": 0,
+        "rain_chance": 1
       },
       {
         "hour": "21:00",
-        "temp_f": 66,
-        "weathercode": 3,
-        "rain_chance": 7
+        "temp_f": 61,
+        "weathercode": 0,
+        "rain_chance": 1
       },
       {
         "hour": "22:00",
-        "temp_f": 66,
-        "weathercode": 3,
-        "rain_chance": 9
+        "temp_f": 60,
+        "weathercode": 0,
+        "rain_chance": 0
       },
       {
         "hour": "23:00",
-        "temp_f": 66,
-        "weathercode": 51,
-        "rain_chance": 14
+        "temp_f": 59,
+        "weathercode": 0,
+        "rain_chance": 0
       },
       {
         "hour": "00:00",
-        "temp_f": 64,
-        "weathercode": 3,
-        "rain_chance": 13
+        "temp_f": 58,
+        "weathercode": 0,
+        "rain_chance": 0
       },
       {
         "hour": "01:00",
-        "temp_f": 63,
-        "weathercode": 3,
-        "rain_chance": 11
+        "temp_f": 57,
+        "weathercode": 0,
+        "rain_chance": 0
       },
       {
         "hour": "02:00",
-        "temp_f": 61,
-        "weathercode": 3,
-        "rain_chance": 13
+        "temp_f": 57,
+        "weathercode": 0,
+        "rain_chance": 0
       },
       {
         "hour": "03:00",
-        "temp_f": 62,
-        "weathercode": 3,
-        "rain_chance": 19
+        "temp_f": 56,
+        "weathercode": 0,
+        "rain_chance": 0
       },
       {
         "hour": "04:00",
-        "temp_f": 61,
-        "weathercode": 3,
-        "rain_chance": 22
+        "temp_f": 56,
+        "weathercode": 0,
+        "rain_chance": 0
       },
       {
         "hour": "05:00",
-        "temp_f": 61,
-        "weathercode": 3,
-        "rain_chance": 21
+        "temp_f": 56,
+        "weathercode": 0,
+        "rain_chance": 0
       },
       {
         "hour": "06:00",
-        "temp_f": 61,
-        "weathercode": 3,
-        "rain_chance": 24
+        "temp_f": 56,
+        "weathercode": 0,
+        "rain_chance": 0
       },
       {
         "hour": "07:00",
-        "temp_f": 61,
-        "weathercode": 3,
-        "rain_chance": 20
+        "temp_f": 54,
+        "weathercode": 0,
+        "rain_chance": 0
       },
       {
         "hour": "08:00",
-        "temp_f": 62,
-        "weathercode": 3,
-        "rain_chance": 10
+        "temp_f": 56,
+        "weathercode": 0,
+        "rain_chance": 0
       },
       {
         "hour": "09:00",
-        "temp_f": 62,
+        "temp_f": 59,
         "weathercode": 3,
-        "rain_chance": 8
+        "rain_chance": 0
       },
       {
         "hour": "10:00",
         "temp_f": 65,
-        "weathercode": 3,
-        "rain_chance": 8
+        "weathercode": 1,
+        "rain_chance": 0
       },
       {
         "hour": "11:00",
-        "temp_f": 64,
-        "weathercode": 3,
-        "rain_chance": 6
+        "temp_f": 69,
+        "weathercode": 0,
+        "rain_chance": 0
       },
       {
         "hour": "12:00",
-        "temp_f": 66,
-        "weathercode": 1,
-        "rain_chance": 5
+        "temp_f": 70,
+        "weathercode": 2,
+        "rain_chance": 0
       },
       {
         "hour": "13:00",
-        "temp_f": 67,
+        "temp_f": 70,
         "weathercode": 3,
-        "rain_chance": 4
-      },
-      {
-        "hour": "14:00",
-        "temp_f": 66,
-        "weathercode": 3,
-        "rain_chance": 5
-      },
-      {
-        "hour": "15:00",
-        "temp_f": 67,
-        "weathercode": 2,
-        "rain_chance": 2
-      },
-      {
-        "hour": "16:00",
-        "temp_f": 67,
-        "weathercode": 0,
-        "rain_chance": 1
-      },
-      {
-        "hour": "17:00",
-        "temp_f": 64,
-        "weathercode": 0,
-        "rain_chance": 1
+        "rain_chance": 0
       }
     ]
   },
@@ -2522,162 +2522,6 @@
         "category": "community"
       },
       {
-        "id": "rss_1797885831034_i9j5",
-        "title": {
-          "en": "Slavas Snowshow at the Broward Center 12/30/26",
-          "es": "Slavas Snowshow en el Broward Center 12/30/26",
-          "pt": "Slavas Snowshow no Broward Center 12/30/26",
-          "fr": "Slavas Snowshow au Broward Center 12/30/26"
-        },
-        "date": "2026-12-30",
-        "venue": "Au-Rene Theater at the Broward Center for the Performing Arts",
-        "address": "201 SW 5th Avenue, Fort Lauderdale, Florida, 33312",
-        "url": "https://www.soulofmiami.org/2026/12/21/slavas-snowshow-at-the-broward-center-12-30-26/",
-        "free": false,
-        "price": "$103",
-        "image": "",
-        "description": {
-          "en": "The Tony Award-nominated Slava’s Snowshow plays Fort Lauderdale for",
-          "es": "El Slava's Snowshow, nominado al Tony Award, se presenta en Fort Lauderdale para",
-          "pt": "O Slava's Snowshow, indicado ao Tony Award, se apresenta em Fort Lauderdale para",
-          "fr": "Le Slava's Snowshow, nominé aux Tony Awards, se joue à Fort Lauderdale pour"
-        },
-        "source": "Soul of Miami",
-        "lat": 26.120308,
-        "lng": -80.148574,
-        "category": "community"
-      },
-      {
-        "id": "tm_1797885831538_i4sm",
-        "title": {
-          "en": "Florida Panthers vs. Buffalo Sabres",
-          "es": "Florida Panthers vs. Buffalo Sabres",
-          "pt": "Florida Panthers vs. Buffalo Sabres",
-          "fr": "Florida Panthers vs. Buffalo Sabres"
-        },
-        "date": "2026-12-30",
-        "venue": "Amerant Bank Arena",
-        "address": "1 Panther Parkway, Sunrise, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fevent%2FZ7r9jZ1A7J48p&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/a/abe/d0744d86-45bf-4bb5-b1c2-9b3d73d66abe_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "Sports · Hockey · Starts 19:00 · Amerant Bank Arena",
-          "es": "Deportes · Hockey · Comienza a las 19:00 · Arena Amerant Bank",
-          "pt": "Esportes · Hóquei · Começa às 19:00 · Amerant Bank Arena",
-          "fr": "Sports · Hockey · Commence à 19:00 · Amerant Bank Arena"
-        },
-        "source": "Ticketmaster",
-        "category": "sports",
-        "lat": 26.238701,
-        "lng": -80.370499
-      },
-      {
-        "id": "tm_1797885831538_ax7q",
-        "title": {
-          "en": "Slavas Snowshow",
-          "es": "Slavas Snowshow",
-          "pt": "Slavas Snowshow",
-          "fr": "Slavas Snowshow"
-        },
-        "date": "2026-12-30",
-        "venue": "Au-Rene Theater at the Broward Center",
-        "address": "201 SW 5th Avenue, Ft Lauderdale, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fslavas-snowshow-ft-lauderdale-florida-12-30-2026%2Fevent%2F0D00652F8D144823&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/a/3a3/5eba1a8f-58cb-444a-ad40-afeeca8d93a3_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "Direct from France, Slava Polunin's International Company of Performers Celebrates 33 Years of World Tours, Having Introduced More Than 12 Million Audience Members to its Whimsical Wonders Slava Snowshow is a universal and timeless theatrical poetic spectacle which has unanimously enchanted and empowered the imagination of audiences and critics around the globe. It is a genre of it's own and remai",
-          "es": "Directo desde Francia, la Compañía Internacional de Artistas de Slava Polunin Celebra 33 Años de Giras Mundiales, Habiendo Presentado a Más de 12 Millones de Miembros de la Audiencia sus Maravillas Caprichosas Slava Snowshow es un espectáculo poético teatral universal e intemporal que ha encantado y potenciado unánimemente la imaginación de audiencias y críticos en todo el mundo. Es un género único y permanece",
-          "pt": "Direto da França, a Companhia Internacional de Artistas de Slava Polunin Celebra 33 Anos de Turnês Mundiais, Tendo Apresentado Mais de 12 Milhões de Membros da Audiência às Suas Maravilhas Caprichosas Slavas Snowshow é um espetáculo poético teatral universal e atemporal que tem encantado e potenciado unanimemente a imaginação de públicos e críticos em todo o mundo. É um gênero próprio e permanece",
-          "fr": "Directement de France, la Compagnie Internationale d'Artistes de Slava Polunin Célèbre 33 Ans de Tournées Mondiales, Ayant Présenté Plus de 12 Millions de Spectateurs à ses Merveilles Fantaisistes Slava Snowshow est un spectacle poétique théâtral universel et intemporel qui a unanimement enchanté et dynamisé l'imagination du public et des critiques du monde entier. C'est un genre qui lui est propre et demeure"
-        },
-        "source": "Ticketmaster",
-        "category": "arts",
-        "lat": 26.1193,
-        "lng": -80.149426
-      },
-      {
-        "id": "tm_1797885831538_c4we",
-        "title": {
-          "en": "Chromeo - Ages 18+",
-          "es": "Chromeo - Mayores de 18+",
-          "pt": "Chromeo - Maiores de 18+",
-          "fr": "Chromeo - 18 ans et plus"
-        },
-        "date": "2026-12-30",
-        "venue": "ZeyZey Miami",
-        "address": "353 NE 61st St, Miami, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fevent%2FZ7r9jZ1AA74qV&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/a/76f/82864818-52a0-4e30-b49a-39035277276f_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "Music · Dance/Electronic · Starts 20:00 · ZeyZey Miami",
-          "es": "Música · Danza/Electrónica · Comienza 20:00 · ZeyZey Miami",
-          "pt": "Música · Dança/Eletrônica · Começa 20:00 · ZeyZey Miami",
-          "fr": "Musique · Danse/Électronique · Commence 20:00 · ZeyZey Miami"
-        },
-        "source": "Ticketmaster",
-        "category": "music",
-        "lat": 25.8172,
-        "lng": -80.188797
-      },
-      {
-        "id": "tm_1797885831538_h1dl",
-        "title": {
-          "en": "Grahame Lesh & Friends featuring The Wolfpack",
-          "es": "Grahame Lesh & Friends presentando The Wolfpack",
-          "pt": "Grahame Lesh & Friends apresentando The Wolfpack",
-          "fr": "Grahame Lesh & Friends présentant The Wolfpack"
-        },
-        "date": "2026-12-30",
-        "venue": "Wells Hall at The Parker",
-        "address": "707 NE 8th Street, Ft Lauderdale, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fgrahame-lesh-friends-featuring-the-wolfpack-ft-lauderdale-florida-12-30-2026%2Fevent%2F0D006506C0AB796A&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/a/244/505153a7-e9f1-4f75-bbac-201f6dfc9244_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "Based in the musical hotbed of Marin County, California, Grahame Lesh is a guitar player and singer-songwriter for Midnight North, Phil Lesh & Friends, & the Terrapin Family Band. A mainstay in the scene that flowered from Terrapin Crossroads in San Rafael, Grahame has joined such luminaries as The Mother Hips, Twiddle, Amy Helm, The North Mississippi All Stars, Neal Casal, Jackie Greene, Eric Kra",
-          "es": "Basado en el centro musical de Marin County, California, Grahame Lesh es guitarrista y compositor para Midnight North, Phil Lesh & Friends, y la Terrapin Family Band. Un pilar de la escena que floreció en Terrapin Crossroads en San Rafael, Grahame se ha unido a luminarias como The Mother Hips, Twiddle, Amy Helm, The North Mississippi All Stars, Neal Casal, Jackie Greene, Eric Kra",
-          "pt": "Baseado no centro musical do Condado de Marin, Califórnia, Grahame Lesh é guitarrista e compositor para Midnight North, Phil Lesh & Friends e a Terrapin Family Band. Uma figura permanente na cena que floresceu em Terrapin Crossroads em San Rafael, Grahame se uniu a luminares como The Mother Hips, Twiddle, Amy Helm, The North Mississippi All Stars, Neal Casal, Jackie Greene, Eric Kra",
-          "fr": "Basé dans le centre musical du comté de Marin, en Californie, Grahame Lesh est un guitariste et compositeur pour Midnight North, Phil Lesh & Friends et le Terrapin Family Band. Un pilier de la scène qui a fleuri à Terrapin Crossroads à San Rafael, Grahame s'est joint à des luminaires tels que The Mother Hips, Twiddle, Amy Helm, The North Mississippi All Stars, Neal Casal, Jackie Greene, Eric Kra"
-        },
-        "source": "Ticketmaster",
-        "category": "music",
-        "lat": 26.134246,
-        "lng": -80.136172
-      },
-      {
-        "id": "tm_1797885831538_kznh",
-        "title": {
-          "en": "Lil Baby",
-          "es": "Lil Baby",
-          "pt": "Lil Baby",
-          "fr": "Lil Baby"
-        },
-        "date": "2026-12-30",
-        "venue": "LIV Nightclub Miami",
-        "address": "4441 Collins Ave, Miami Beach, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Flil-baby-liv-nightclub-miami-tickets%2F15131273&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/a/413/19c30ff1-3683-434d-ae08-37cd167c5413_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "This event is 21 and over. Any ticket holder unable to present valid identification indicating that they are at least 21 years of age will not be admitted to this event, and will not be eligible for a refund. · Starts 23:30 · LIV Nightclub Miami",
-          "es": "Este evento es solo para mayores de 21 años. Cualquier portador de entrada que no pueda presentar una identificación válida que indique que tiene al menos 21 años de edad no será admitido a este evento y no será elegible para un reembolso. · Comienza 23:30 · LIV Nightclub Miami",
-          "pt": "Este evento é apenas para maiores de 21 anos. Qualquer portador de ingresso que não pueda apresentar uma identificação válida indicando que tem pelo menos 21 anos de idade não será admitido neste evento e não será elegível para reembolso. · Começa 23:30 · LIV Nightclub Miami",
-          "fr": "Cet événement est réservé aux 21 ans et plus. Tout titulaire de billet incapable de présenter une pièce d'identité valide indiquant qu'il a au moins 21 ans ne sera pas admis à cet événement et ne sera pas admissible à un remboursement. · Commence 23:30 · LIV Nightclub Miami"
-        },
-        "source": "Ticketmaster",
-        "category": "music",
-        "lat": 25.817805,
-        "lng": -80.122143
-      },
-      {
         "id": "tm_1797964871802_q7dz",
         "title": {
           "en": "John Oliver",
@@ -3500,32 +3344,6 @@
         "lng": -80.13458177
       },
       {
-        "id": "rss_1798494934960_130z",
-        "title": {
-          "en": "Chromeo at ZeyZey Miami 12/30/26",
-          "es": "Chromeo en ZeyZey Miami 30/12/26",
-          "pt": "Chromeo em ZeyZey Miami 30/12/26",
-          "fr": "Chromeo au ZeyZey Miami 30/12/26"
-        },
-        "date": "2026-12-30",
-        "venue": "ZeyZey Miami",
-        "address": "353 NE 61st St, Miami, Florida, 33137",
-        "url": "https://www.soulofmiami.org/2026/12/28/chromeo-at-zeyzey-miami-12-30-26/",
-        "free": false,
-        "price": "",
-        "image": "",
-        "description": {
-          "en": "brings electro-funk with talk boxes, mirror-ball grooves and big choruses to ZeyZey Miami, the open-air Little River spot, on Wednesday",
-          "es": "Presenta electro-funk con cajas de talk, grooves de bola de espejo y grandes coros en ZeyZey Miami, el lugar al aire libre en Little River, el miércoles",
-          "pt": "Apresenta electro-funk com talk boxes, grooves de bola de discoteca e grandes refrões no ZeyZey Miami, o local ao ar livre em Little River, na quarta-feira",
-          "fr": "Apporte l'electro-funk avec des boîtes de talk, des grooves de boule disco et de grands refrains au ZeyZey Miami, le lieu en plein air à Little River, mercredi"
-        },
-        "source": "Soul of Miami",
-        "lat": 25.8327312,
-        "lng": -80.1890522,
-        "category": "community"
-      },
-      {
         "id": "rss_1798494934960_mrwn",
         "title": {
           "en": "The Midnight Countdown This Past Year in Trivia GeoRace at South Beach 12/31/26, 1/1/27, 1/2/27, 1/3/27",
@@ -4118,54 +3936,6 @@
         "category": "music"
       },
       {
-        "id": "rss_1798673464720_q4el",
-        "title": {
-          "en": "New Year's Eve fireworks on South Beach",
-          "es": "Fuegos artificiales de Año Nuevo en South Beach",
-          "pt": "Fogos de artifício de Ano Novo em South Beach",
-          "fr": "Feux d'artifice du Nouvel An à South Beach"
-        },
-        "date": "2026-12-30",
-        "venue": "Miami on the Cheap",
-        "address": "",
-        "url": "https://miamionthecheap.com/new-years-eve-fireworks-south-beach/",
-        "free": false,
-        "price": "",
-        "image": "https://miamionthecheap.com/lotc-cms/wp-content/uploads/2022/12/fireworks-g7a21c7f4c_1920-728x456.jpg",
-        "description": {
-          "en": "South Florida on the Cheap Party on Ocean Drive with a bang of fireworks at 11:59 p.m. to bring in the New Year on Thursday, Dec. 31. The New Year's Eve party is on Ocean... Copyright South Florida on the Cheap. The post New Year's Eve fireworks on South Beach appeared first on South Florida on the Cheap.",
-          "es": "Fiesta de Año Nuevo en Ocean Drive con fuegos artificiales a las 11:59 p.m. para recibir el Año Nuevo el jueves 31 de diciembre",
-          "pt": "Festa de Ano Novo em Ocean Drive com fogos de artifício às 23h59 para receber o Ano Novo na quinta-feira, 31 de dezembro",
-          "fr": "Fête du Réveillon sur Ocean Drive avec feux d'artifice à 23h59 pour accueillir la nouvelle année le jeudi 31 décembre"
-        },
-        "source": "Miami on the Cheap",
-        "category": "community"
-      },
-      {
-        "id": "rss_1798673464720_8b1o",
-        "title": {
-          "en": "$8 admission to Pinecrest Gardens Art & Design Fair",
-          "es": "Entrada de $8 a la Feria de Arte y Diseño de Pinecrest Gardens",
-          "pt": "Entrada de $8 para a Feira de Arte e Design do Pinecrest Gardens",
-          "fr": "Entrée à $8 à la Foire d'Art et Design de Pinecrest Gardens"
-        },
-        "date": "2026-12-30",
-        "venue": "Miami on the Cheap",
-        "address": "",
-        "url": "https://miamionthecheap.com/free-fine-arts-festival-pinecrest-gardens/",
-        "free": false,
-        "price": "",
-        "image": "https://miamionthecheap.com/lotc-cms/wp-content/uploads/2014/03/Pinecrest-Gardens-728x546.jpg",
-        "description": {
-          "en": "South Florida on the Cheap The Pinecrest Gardens Art & Design Fair will feature the work of dozens of artists, in all types of mediums, on Jan. 23-24, 2027. The two-day event, set for 10... Copyright South Florida on the Cheap. The post $8 admission to Pinecrest Gardens Art & Design Fair appeared first on South Florida on the Cheap.",
-          "es": "La Feria de Arte y Diseño de Pinecrest Gardens presenta el trabajo de docenas de artistas en diversos medios, del 23 al 24 de enero de 2027",
-          "pt": "A Feira de Arte e Design do Pinecrest Gardens apresenta o trabalho de dezenas de artistas em diversos meios, de 23 a 24 de janeiro de 2027",
-          "fr": "La Foire d'Art et Design de Pinecrest Gardens met en avant les œuvres de douzaines d'artistes utilisant divers médiums, du 23 au 24 janvier 2027"
-        },
-        "source": "Miami on the Cheap",
-        "category": "community"
-      },
-      {
         "id": "tm_1798673465253_acmo",
         "title": {
           "en": "Kaseya Center All-Access Tour",
@@ -4320,6 +4090,136 @@
         "category": "music",
         "lat": 26.166888,
         "lng": -80.117058
+      },
+      {
+        "id": "tm_1798745223813_c4kq",
+        "title": {
+          "en": "Grahame Lesh & Friends featuring The Wolfpack",
+          "es": "Grahame Lesh & Friends presentando The Wolfpack",
+          "pt": "Grahame Lesh & Friends apresentando The Wolfpack",
+          "fr": "Grahame Lesh & Friends présentant The Wolfpack"
+        },
+        "date": "2026-12-31",
+        "venue": "Wells Hall at The Parker",
+        "address": "707 NE 8th Street, Ft Lauderdale, FL",
+        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fgrahame-lesh-friends-featuring-the-wolfpack-ft-lauderdale-florida-12-31-2026%2Fevent%2F0D006506C0B0796D&utm_medium=affiliate",
+        "free": false,
+        "price": "",
+        "image": "https://s1.ticketm.net/dam/a/244/505153a7-e9f1-4f75-bbac-201f6dfc9244_RETINA_PORTRAIT_16_9.jpg",
+        "description": {
+          "en": "Based in the musical hotbed of Marin County, California, Grahame Lesh is a guitar player and singer-songwriter for Midnight North, Phil Lesh & Friends, & the Terrapin Family Band. A mainstay in the scene that flowered from Terrapin Crossroads in San Rafael, Grahame has joined such luminaries as The Mother Hips, Twiddle, Amy Helm, The North Mississippi All Stars, Neal Casal, Jackie Greene, Eric Kra",
+          "es": "Basado en el epicentro musical del Condado de Marin, California, Grahame Lesh es guitarrista y cantautor de Midnight North, Phil Lesh & Friends y la Terrapin Family Band. Un pilar de la escena que floreció en Terrapin Crossroads en San Rafael, Grahame se ha unido a luminarias como The Mother Hips, Twiddle, Amy Helm, The North Mississippi All Stars, Neal Casal, Jackie Greene, Eric Kra",
+          "pt": "Baseado no epicentro musical do Condado de Marin, Califórnia, Grahame Lesh é guitarrista e compositor para Midnight North, Phil Lesh & Friends e Terrapin Family Band. Um pilar da cena que floresceu em Terrapin Crossroads em San Rafael, Grahame se uniu a luminares como The Mother Hips, Twiddle, Amy Helm, The North Mississippi All Stars, Neal Casal, Jackie Greene, Eric Kra",
+          "fr": "Basé dans le centre musical du comté de Marin, Californie, Grahame Lesh est guitariste et auteur-compositeur pour Midnight North, Phil Lesh & Friends et Terrapin Family Band. Un pilier de la scène qui a fleuri à Terrapin Crossroads à San Rafael, Grahame s'est joint à des luminaires tels que The Mother Hips, Twiddle, Amy Helm, The North Mississippi All Stars, Neal Casal, Jackie Greene, Eric Kra"
+        },
+        "source": "Ticketmaster",
+        "category": "music",
+        "lat": 26.134246,
+        "lng": -80.136172
+      },
+      {
+        "id": "tm_1798745223813_bmfr",
+        "title": {
+          "en": "Slavas Snowshow",
+          "es": "El Espectáculo de Nieve de Slava",
+          "pt": "O Espetáculo de Neve de Slava",
+          "fr": "Le Spectacle de Neige de Slava"
+        },
+        "date": "2027-01-01",
+        "venue": "Au-Rene Theater at the Broward Center",
+        "address": "201 SW 5th Avenue, Ft Lauderdale, FL",
+        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fslavas-snowshow-ft-lauderdale-florida-01-01-2027%2Fevent%2F0D00652F8D024803&utm_medium=affiliate",
+        "free": false,
+        "price": "",
+        "image": "https://s1.ticketm.net/dam/a/3a3/5eba1a8f-58cb-444a-ad40-afeeca8d93a3_RETINA_PORTRAIT_16_9.jpg",
+        "description": {
+          "en": "Direct from France, Slava Polunin's International Company of Performers Celebrates 33 Years of World Tours, Having Introduced More Than 12 Million Audience Members to its Whimsical Wonders Slava Snowshow is a universal and timeless theatrical poetic spectacle which has unanimously enchanted and empowered the imagination of audiences and critics around the globe. It is a genre of it's own and remai",
+          "es": "Directo desde Francia, la Compañía Internacional de Artistas de Slava Polunin Celebra 33 Años de Giras Mundiales, Habiendo Presentado a Más de 12 Millones de Miembros de la Audiencia a Sus Maravillas Caprichosas. El Espectáculo de Nieve de Slava es un espectáculo teatral poético universal e intemporal que ha encantado y potenciado unánimemente la imaginación de audiencias y críticos en todo el mundo. Es un género propio y permanece",
+          "pt": "Direto da França, a Companhia Internacional de Artistas de Slava Polunin Celebra 33 Anos de Turnês Mundiais, Tendo Apresentado Mais de 12 Milhões de Membros da Audiência às Suas Maravilhas Caprichosas. O Espetáculo de Neve de Slava é um espetáculo teatral poético universal e atemporal que tem encantado e potencializado uniformemente a imaginação de públicos e críticos em todo o mundo. É um gênero próprio e permanece",
+          "fr": "Direct de France, la Compagnie Internationale d'Artistes de Slava Polunin Célèbre 33 Ans de Tournées Mondiales, Ayant Introduit Plus de 12 Millions de Membres du Public à Ses Merveilles Fantaisistes. Le Spectacle de Neige de Slava est un spectacle théâtral poétique universel et intemporel qui a unanimement enchanté et renforcé l'imagination des publics et des critiques du monde entier. C'est un genre en soi et demeure"
+        },
+        "source": "Ticketmaster",
+        "category": "arts",
+        "lat": 26.1193,
+        "lng": -80.149426
+      },
+      {
+        "id": "tm_1798745223813_8elf",
+        "title": {
+          "en": "An Evening with Norm Lewis",
+          "es": "Una Noche con Norm Lewis",
+          "pt": "Uma Noite com Norm Lewis",
+          "fr": "Une Soirée avec Norm Lewis"
+        },
+        "date": "2027-01-08",
+        "venue": "Aventura Arts & Cultural Center",
+        "address": "3385 NE 188th Street, Aventura, FL",
+        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fan-evening-with-norm-lewis-aventura-florida-01-08-2027%2Fevent%2F0D0064A1E9C272EF&utm_medium=affiliate",
+        "free": false,
+        "price": "",
+        "image": "https://s1.ticketm.net/dam/e/f16/afd05956-3f88-4f12-b667-3d065d910f16_RETINA_PORTRAIT_16_9.jpg",
+        "description": {
+          "en": "Renowned for his acting work onstage and screen, fans of musical theater best know Norm Lewis, the SAG, Grammy and Tony-Award nominated star for his booming baritone and the magnetic charisma that has marked every step of his nearly three decades of Broadway excellence. In his one-man show, An Evening with Norm Lewis, Lewis will present a revue of songs hand-picked from his impressive resumé of th",
+          "es": "Renombrado por su trabajo actoral en escena y pantalla, los fans del teatro musical mejor conocen a Norm Lewis, la estrella nominada a los premios SAG, Grammy y Tony por su profundo barítono y el carisma magnético que ha marcado cada paso de sus casi tres décadas de excelencia en Broadway. En su show de un solo hombre, Una Noche con Norm Lewis, Lewis presentará una revista de canciones cuidadosamente seleccionadas de su impresionante repertorio de",
+          "pt": "Renomado por seu trabalho atuante em palco e na tela, os fãs do teatro musical conhecem melhor Norm Lewis, a estrela indicada aos prêmios SAG, Grammy e Tony por seu profundo barítono e o carisma magnético que marcou cada passo de suas quase três décadas de excelência na Broadway. Em seu show solo, Uma Noite com Norm Lewis, Lewis apresentará uma revista de músicas cuidadosamente selecionadas de seu impressionante repertório de",
+          "fr": "Renommé pour son travail d'acteur sur scène et à l'écran, les fans du théâtre musical connaissent mieux Norm Lewis, la star nominée aux prix SAG, Grammy et Tony pour son baryton profond et le charisme magnétique qui a marqué chaque étape de ses près de trois décennies d'excellence à Broadway. Dans son spectacle solo, Une Soirée avec Norm Lewis, Lewis présentera une revue de chansons soigneusement sélectionnées de son impressionnant répertoire de"
+        },
+        "source": "Ticketmaster",
+        "category": "music",
+        "lat": 25.94960232,
+        "lng": -80.13458177
+      },
+      {
+        "id": "tm_1798745223814_8ldi",
+        "title": {
+          "en": "Tim Allen",
+          "es": "Tim Allen",
+          "pt": "Tim Allen",
+          "fr": "Tim Allen"
+        },
+        "date": "2027-01-08",
+        "venue": "Hard Rock Live",
+        "address": "1 Seminole Way, Hollywood, FL",
+        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Ftim-allen-hollywood-florida-01-08-2027%2Fevent%2F0D00652FA17C741F&utm_medium=affiliate",
+        "free": false,
+        "price": "",
+        "image": "https://s1.ticketm.net/dam/a/954/f9aa3156-5ae1-4f86-b7e9-892711c12954_RETINA_PORTRAIT_16_9.jpg",
+        "description": {
+          "en": "Arts & Theatre · Comedy · Starts 20:00 · Hard Rock Live",
+          "es": "Artes y Teatro · Comedia · Comienza 20:00 · Hard Rock Live",
+          "pt": "Artes e Teatro · Comédia · Começa 20:00 · Hard Rock Live",
+          "fr": "Arts et Théâtre · Comédie · Commence 20:00 · Hard Rock Live"
+        },
+        "source": "Ticketmaster",
+        "category": "comedy",
+        "lat": 26.0503384,
+        "lng": -80.2109577
+      },
+      {
+        "id": "tm_1798745223814_sjpf",
+        "title": {
+          "en": "CHRIS MACDONALD'S MEMORIES OF ELVIS ROCKIN' BIRTHDAY BASH",
+          "es": "RECUERDOS DE ELVIS DE CHRIS MACDONALD FIESTA DE CUMPLEAÑOS ROCKIN",
+          "pt": "MEMÓRIAS DE ELVIS DE CHRIS MACDONALD FESTA DE ANIVERSÁRIO ROCKIN",
+          "fr": "SOUVENIRS D'ELVIS DE CHRIS MACDONALD FÊTE D'ANNIVERSAIRE ROCKIN"
+        },
+        "date": "2027-01-08",
+        "venue": "Rose & Alfred Miniaci Performing Arts Center",
+        "address": "3100 Ray Ferrero Jr. Blvd., Ft Lauderdale, FL",
+        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fchris-macdonalds-memories-of-elvis-rockin-ft-lauderdale-florida-01-08-2027%2Fevent%2F0D006521DDABCB9F&utm_medium=affiliate",
+        "free": false,
+        "price": "",
+        "image": "https://s1.ticketm.net/dam/a/653/2288e12a-1874-4801-998d-66901500c653_477801_RETINA_PORTRAIT_16_9.jpg",
+        "description": {
+          "en": "THIS EVENT IS AT THE ROSE AND ALFRED MINIACI PERFORMING ARTS CENTER ON THE NOVA SOUTHEASTERN UNIVERSITY CAMPUS. Chris MacDonald's Memories of Elvis Rockin Birthday Bash is multi-media full production tribute celebrating the life and music of the King of Rock-n-Roll. This January 8th would have been the King's 92nd Birthday. Gone but never forgotten, his image, music, films and memories live on as ",
+          "es": "ESTE EVENTO ESTÁ EN EL CENTRO DE ARTES ESCÉNICAS ROSE Y ALFRED MINIACI EN EL CAMPUS DE LA UNIVERSIDAD NOVA SOUTHEASTERN. Los Recuerdos de Elvis de Chris MacDonald Fiesta de Cumpleaños Rockin es un tributo de producción completa multimedia que celebra la vida y la música del Rey del Rock and Roll. Este 8 de enero habría sido el cumpleaños número 92 del Rey. Desaparecido pero nunca olvidado, su imagen, música, películas y recuerdos permanecen como",
+          "pt": "ESTE EVENTO ESTÁ NO CENTRO DE ARTES CÊNICAS ROSE E ALFRED MINIACI NO CAMPUS DA UNIVERSIDADE NOVA SOUTHEASTERN. As Memórias de Elvis de Chris MacDonald Festa de Aniversário Rockin é um tributo de produção completa multimídia que celebra a vida e a música do Rei do Rock and Roll. Este 8 de janeiro teria sido o 92º aniversário do Rei. Desaparecido mas nunca esquecido, sua imagem, música, filmes e memórias permanecem como",
+          "fr": "CET ÉVÉNEMENT SE TROUVE AU CENTRE DES ARTS DE LA SCÈNE ROSE ET ALFRED MINIACI SUR LE CAMPUS DE L'UNIVERSITÉ NOVA SOUTHEASTERN. Les Souvenirs d'Elvis de Chris MacDonald Fête d'Anniversaire Rockin est un tribut de production complète multimédia célébrant la vie et la musique du Roi du Rock and Roll. Ce 8 janvier aurait été le 92e anniversaire du Roi. Disparu mais jamais oublié, son image, sa musique, ses films et ses souvenirs survivent en tant que"
+        },
+        "source": "Ticketmaster",
+        "category": "music",
+        "lat": 26.0884017,
+        "lng": -80.2461624
       }
     ]
   },
@@ -5223,10 +5123,10 @@
     ]
   },
   "advisories": {
-    "fetchedAt": "2026-12-30T23:31:51.214Z",
+    "fetchedAt": "2026-12-31T19:27:34.348Z",
     "items": [
       {
-        "id": "nws_urn-oid-2.49.0.1.840.0.b4d9deb0584284015bfa097a8d5f74e57265ea07.001.1",
+        "id": "nws_urn-oid-2.49.0.1.840.0.5857707cf77bc1544b37568e50a9b75bf0dd5fe8.001.1",
         "type": "weather",
         "severity": "moderate",
         "title": {
@@ -5236,15 +5136,15 @@
           "fr": "Avis de Courants de Baïn"
         },
         "detail": {
-          "en": "* WHAT...Dangerous rip currents expected.\n\n* WHERE...Coastal Palm Beach County, Coastal Broward County and\nCoastal Miami Dade County.\n\n* WHEN...Through Friday morning.\n\n* IMPACTS...Rip currents can sweep even the best swimmers away\nfrom shore into deeper water.",
-          "es": "* QUÉ...Se esperan corrientes de resaca peligrosas.\n\n* DÓNDE...Costas del Condado de Palm Beach, Condado de Broward y Condado de Miami Dade.\n\n* CUÁNDO...Hasta el viernes por la mañana.\n\n* IMPACTOS...Las corrientes de resaca pueden arrastrar incluso a los mejores nadadores lejos de la orilla hacia aguas más profundas.",
-          "pt": "* O QUÊ...Correntes de retorno perigosas esperadas.\n\n* ONDE...Litoral do Condado de Palm Beach, Condado de Broward e Condado de Miami Dade.\n\n* QUANDO...Até sexta-feira pela manhã.\n\n* IMPACTOS...Correntes de retorno podem arrastar até mesmo os melhores nadadores para longe da costa em águas mais profundas.",
-          "fr": "* QUOI...Courants d'arrachement dangereux prévus.\n\n* OÙ...Littoral du comté de Palm Beach, comté de Broward et comté de Miami Dade.\n\n* QUAND...Jusqu'à vendredi matin.\n\n* IMPACTS...Les courants d'arrachement peuvent entraîner même les meilleurs nageurs loin du rivage en eaux plus profondes."
+          "en": "* WHAT...Dangerous rip currents expected.\n\n* WHERE...Coastal Palm Beach County, Coastal Broward County and\nCoastal Miami Dade County.\n\n* WHEN...Through Friday afternoon.\n\n* IMPACTS...Rip currents can sweep even the best swimmers away\nfrom shore into deeper water.",
+          "es": "* QUÉ...Se esperan corrientes de resaca peligrosas.\n\n* DÓNDE...Costas del Condado de Palm Beach, Costas del Condado de Broward y Costas del Condado de Miami Dade.\n\n* CUÁNDO...Hasta el viernes por la tarde.\n\n* IMPACTOS...Las corrientes de resaca pueden arrastrar incluso a los mejores nadadores lejos de la orilla hacia aguas más profundas.",
+          "pt": "* O QUÊ...Correntes de retorno perigosas esperadas.\n\n* ONDE...Litoral do Condado de Palm Beach, Litoral do Condado de Broward e Litoral do Condado de Miami Dade.\n\n* QUANDO...Até sexta-feira à tarde.\n\n* IMPACTOS...Correntes de retorno podem arrastar até mesmo os melhores nadadores para longe da costa em águas mais profundas.",
+          "fr": "* QUOI...Des courants de retour dangereux attendus.\n\n* OÙ...Littoral du Comté de Palm Beach, Littoral du Comté de Broward et Littoral du Comté de Miami Dade.\n\n* QUAND...Jusqu'à vendredi après-midi.\n\n* IMPACTS...Les courants de retour peuvent entraîner même les meilleurs nageurs loin du rivage vers des eaux plus profondes."
         },
         "source": "National Weather Service",
-        "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b4d9deb0584284015bfa097a8d5f74e57265ea07.001.1",
-        "effectiveAt": "2026-12-30T16:28:00-05:00",
-        "expiresAt": "2026-12-31T09:30:00.000Z"
+        "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5857707cf77bc1544b37568e50a9b75bf0dd5fe8.001.1",
+        "effectiveAt": "2026-12-31T00:21:00-05:00",
+        "expiresAt": "2027-01-01T07:00:00.000Z"
       }
     ]
   }
