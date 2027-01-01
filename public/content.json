@@ -1,43 +1,30 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-31T19:27:38.746Z",
+    "lastUpdated": "2027-01-01T19:24:47.591Z",
     "publishedBy": "daily-refresh[bot]",
     "version": "1.0.0"
   },
   "weather": {
-    "fetchedAt": "2026-12-31T19:27:34.348Z",
+    "fetchedAt": "2027-01-01T19:24:46.982Z",
     "current": {
-      "temp_f": 71,
-      "feels_f": 69,
+      "temp_f": 72,
+      "feels_f": 70,
       "description": {
         "en": "Current conditions",
         "es": "Condiciones actuales",
         "pt": "Condições atuais",
         "fr": "Conditions actuelles"
       },
-      "humidity": 71,
-      "wind_mph": 13,
-      "rain_chance": 11,
+      "humidity": 55,
+      "wind_mph": 10,
+      "rain_chance": 0,
       "weathercode": 0
     },
     "forecast": [
       {
-        "date": "2026-12-31",
-        "high_f": 72,
-        "low_f": 57,
-        "weathercode": 45,
-        "rain_chance": 11,
-        "description": {
-          "en": "Foggy",
-          "es": "Neblina",
-          "pt": "Nevoeiro",
-          "fr": "Brumeux"
-        }
-      },
-      {
         "date": "2027-01-01",
-        "high_f": 70,
-        "low_f": 54,
+        "high_f": 72,
+        "low_f": 55,
         "weathercode": 3,
         "rain_chance": 0,
         "description": {
@@ -50,9 +37,9 @@
       {
         "date": "2027-01-02",
         "high_f": 72,
-        "low_f": 53,
+        "low_f": 55,
         "weathercode": 2,
-        "rain_chance": 1,
+        "rain_chance": 0,
         "description": {
           "en": "Partly cloudy",
           "es": "Parcialmente nublado",
@@ -63,78 +50,91 @@
       {
         "date": "2027-01-03",
         "high_f": 72,
-        "low_f": 65,
-        "weathercode": 1,
-        "rain_chance": 9,
+        "low_f": 52,
+        "weathercode": 53,
+        "rain_chance": 22,
         "description": {
-          "en": "Mainly clear",
-          "es": "Mayormente despejado",
-          "pt": "Principalmente limpo",
-          "fr": "Principalement dégagé"
+          "en": "Partly cloudy",
+          "es": "Parcialmente nublado",
+          "pt": "Parcialmente nublado",
+          "fr": "Partiellement nuageux"
         }
       },
       {
         "date": "2027-01-04",
-        "high_f": 71,
-        "low_f": 68,
+        "high_f": 70,
+        "low_f": 67,
         "weathercode": 80,
-        "rain_chance": 34,
+        "rain_chance": 55,
         "description": {
           "en": "Rain showers",
           "es": "Chubascos",
           "pt": "Aguaceiros",
           "fr": "Averses"
         }
+      },
+      {
+        "date": "2027-01-05",
+        "high_f": 73,
+        "low_f": 68,
+        "weathercode": 51,
+        "rain_chance": 11,
+        "description": {
+          "en": "Light drizzle",
+          "es": "Llovizna ligera",
+          "pt": "Chuvisco leve",
+          "fr": "Bruine légère"
+        }
       }
     ],
     "hourly": [
       {
         "hour": "14:00",
-        "temp_f": 71,
+        "temp_f": 72,
         "weathercode": 0,
-        "rain_chance": 1
+        "rain_chance": 0
       },
       {
         "hour": "15:00",
         "temp_f": 71,
         "weathercode": 0,
-        "rain_chance": 1
+        "rain_chance": 0
       },
       {
         "hour": "16:00",
-        "temp_f": 70,
+        "temp_f": 69,
         "weathercode": 0,
-        "rain_chance": 11
+        "rain_chance": 0
       },
       {
         "hour": "17:00",
-        "temp_f": 68,
+        "temp_f": 67,
         "weathercode": 0,
-        "rain_chance": 7
+        "rain_chance": 0
       },
       {
         "hour": "18:00",
-        "temp_f": 66,
-        "weathercode": 2,
-        "rain_chance": 4
+        "temp_f": 63,
+        "weathercode": 1,
+        "rain_chance": 0
       },
       {
         "hour": "19:00",
-        "temp_f": 64,
-        "weathercode": 2,
-        "rain_chance": 1
+        "temp_f": 62,
+        "weathercode": 0,
+        "rain_chance": 0
       },
       {
         "hour": "20:00",
-        "temp_f": 62,
+        "temp_f": 60,
         "weathercode": 0,
-        "rain_chance": 1
+        "rain_chance": 0
       },
       {
         "hour": "21:00",
-        "temp_f": 61,
-        "weathercode": 0,
-        "rain_chance": 1
+        "temp_f": 60,
+        "weathercode": 3,
+        "rain_chance": 0
       },
       {
         "hour": "22:00",
@@ -151,12 +151,12 @@
       {
         "hour": "00:00",
         "temp_f": 58,
-        "weathercode": 0,
+        "weathercode": 1,
         "rain_chance": 0
       },
       {
         "hour": "01:00",
-        "temp_f": 57,
+        "temp_f": 58,
         "weathercode": 0,
         "rain_chance": 0
       },
@@ -168,7 +168,7 @@
       },
       {
         "hour": "03:00",
-        "temp_f": 56,
+        "temp_f": 57,
         "weathercode": 0,
         "rain_chance": 0
       },
@@ -186,50 +186,50 @@
       },
       {
         "hour": "06:00",
-        "temp_f": 56,
+        "temp_f": 55,
         "weathercode": 0,
         "rain_chance": 0
       },
       {
         "hour": "07:00",
-        "temp_f": 54,
-        "weathercode": 0,
+        "temp_f": 56,
+        "weathercode": 2,
         "rain_chance": 0
       },
       {
         "hour": "08:00",
-        "temp_f": 56,
+        "temp_f": 57,
         "weathercode": 0,
         "rain_chance": 0
       },
       {
         "hour": "09:00",
-        "temp_f": 59,
-        "weathercode": 3,
+        "temp_f": 62,
+        "weathercode": 0,
         "rain_chance": 0
       },
       {
         "hour": "10:00",
         "temp_f": 65,
-        "weathercode": 1,
+        "weathercode": 0,
         "rain_chance": 0
       },
       {
         "hour": "11:00",
-        "temp_f": 69,
+        "temp_f": 67,
         "weathercode": 0,
         "rain_chance": 0
       },
       {
         "hour": "12:00",
-        "temp_f": 70,
-        "weathercode": 2,
+        "temp_f": 69,
+        "weathercode": 0,
         "rain_chance": 0
       },
       {
         "hour": "13:00",
-        "temp_f": 70,
-        "weathercode": 3,
+        "temp_f": 71,
+        "weathercode": 0,
         "rain_chance": 0
       }
     ]
@@ -1648,32 +1648,6 @@
         "category": "community"
       },
       {
-        "id": "rss_1792686686296_a6d1",
-        "title": {
-          "en": "New Years Eve at O2K Lounge 12/31/26",
-          "es": "Nochevieja en O2K Lounge 12/31/26",
-          "pt": "Véspera de Ano Novo no O2K Lounge 12/31/26",
-          "fr": "Réveillon du Nouvel An au O2K Lounge 12/31/26"
-        },
-        "date": "2026-12-31",
-        "venue": "O2k Lounge at LaPlaya Beach and Golf Resort",
-        "address": "2000 N Ocean Blvd, Fort Lauderdale, Florida, 33305",
-        "url": "https://www.soulofmiami.org/2026/10/21/new-years-eve-at-o2k-lounge-12-31-26/",
-        "free": false,
-        "price": "$49",
-        "image": "https://www.soulofmiami.org/wp-content/uploads/2026/10/lounge-vert-350x467.jpg",
-        "description": {
-          "en": "per adult, $25 per child (children under 4 complimentary) Enjoy",
-          "es": "por adulto, $25 por niño (niños menores de 4 años gratis) Disfruta",
-          "pt": "por adulto, $25 por criança (crianças menores de 4 anos cortesia) Aproveite",
-          "fr": "par adulte, $25 par enfant (enfants de moins de 4 ans gratuit) Profitez"
-        },
-        "source": "Soul of Miami",
-        "lat": 26.1546539,
-        "lng": -80.1010296,
-        "category": "community"
-      },
-      {
         "id": "rss_1792855065094_9vo1",
         "title": {
           "en": "Cirque du Soleil’s ECHO 1/26/27 – 3/14/27",
@@ -1950,32 +1924,6 @@
         "category": "community"
       },
       {
-        "id": "rss_1796307785322_lnw0",
-        "title": {
-          "en": "Trump International Beach Resort Miami – New Year’s Eve Celebration 12/31/26",
-          "es": "Trump International Beach Resort Miami – Celebración de Noche de Año Nuevo 12/31/26",
-          "pt": "Trump International Beach Resort Miami – Celebração de Ano Novo 12/31/26",
-          "fr": "Trump International Beach Resort Miami – Célébration du Réveillon 12/31/26"
-        },
-        "date": "2026-12-31",
-        "venue": "Trump International Beach Resort Miami",
-        "address": "18001 Collins Ave, Sunny Isles Beach, Florida, 33160",
-        "url": "https://www.soulofmiami.org/2026/12/02/trump-international-beach-resort-miami-new-years-eve-celebration-12-31-26/",
-        "free": false,
-        "price": "$80",
-        "image": "https://www.soulofmiami.org/wp-content/uploads/2026/12/https3A2F2Fcdn-350x175.jpeg",
-        "description": {
-          "en": "Ring in 2027 at Trump International Beach Resort Miami",
-          "es": "Recibe el 2027 en Trump International Beach Resort Miami",
-          "pt": "Receba 2027 no Trump International Beach Resort Miami",
-          "fr": "Accueillez 2027 au Trump International Beach Resort Miami"
-        },
-        "source": "Soul of Miami",
-        "lat": 25.9432161,
-        "lng": -80.1205584,
-        "category": "community"
-      },
-      {
         "id": "rss_1796500109308_kxrh",
         "title": {
           "en": "La Feria de Sevilla en Miami 3/6/27",
@@ -1999,32 +1947,6 @@
         "source": "Soul of Miami",
         "lat": 25.732893,
         "lng": -80.319927,
-        "category": "community"
-      },
-      {
-        "id": "rss_1796586479634_16dp",
-        "title": {
-          "en": "A Bar Betty New Year’s Eve Celebration 12/31/26",
-          "es": "Celebración de Año Nuevo en Bar Betty 12/31/26",
-          "pt": "Celebração de Ano Novo no Bar Betty 12/31/26",
-          "fr": "Célébration du Nouvel An au Bar Betty 12/31/26"
-        },
-        "date": "2026-12-31",
-        "venue": "Bar Betty at Sunness Supper Club",
-        "address": "2465 East Sunrise Boulevard, Fort Lauderdale, Florida, 33304",
-        "url": "https://www.soulofmiami.org/2026/12/06/a-bar-betty-new-years-eve-celebration-12-31-26/",
-        "free": false,
-        "price": "$199",
-        "image": "https://www.soulofmiami.org/wp-content/uploads/2026/12/DSC00088-350x234.jpg",
-        "description": {
-          "en": "plus tax and gratuity Ring in 2027 where memories are made",
-          "es": "más impuestos y propina. Recibe 2027 donde se crean recuerdos",
-          "pt": "mais impostos e gorjeta. Receba 2027 onde memórias são criadas",
-          "fr": "plus taxes et gratuité. Accueillez 2027 où les souvenirs se font"
-        },
-        "source": "Soul of Miami",
-        "lat": 26.1380999,
-        "lng": -80.1135489,
         "category": "community"
       },
       {
@@ -2522,84 +2444,6 @@
         "category": "community"
       },
       {
-        "id": "tm_1797964871802_q7dz",
-        "title": {
-          "en": "John Oliver",
-          "es": "John Oliver",
-          "pt": "John Oliver",
-          "fr": "John Oliver"
-        },
-        "date": "2026-12-31",
-        "venue": "Au-Rene Theater at the Broward Center",
-        "address": "201 SW 5th Avenue, Ft Lauderdale, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fjohn-oliver-ft-lauderdale-florida-12-31-2026%2Fevent%2F0D006503C3867B92&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/a/298/d6ce65e1-6739-4fa6-a7af-4c9b5334d298_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "John Oliver is an Emmy and Writer's Guild award-winning writer, comedian and host of the HBO show, Last Week Tonight with John Oliver. On his occasional breaks from television, Oliver returns to his first love of stand-up, performing to sold-out venues around the world. From 2006 to 2013, Oliver was a correspondent on the multi-award winning The Daily Show with Jon Stewart, guest-hosting the show ",
-          "es": "John Oliver es un escritor ganador de un Emmy y un Premio de la Escritores Guild, comediante y anfitrión del programa de HBO, Last Week Tonight con John Oliver. En sus ocasionales descansos de la televisión, Oliver regresa a su primer amor del stand-up, presentándose en lugares agotados alrededor del mundo. De 2006 a 2013, Oliver fue corresponsal en el multi-premiado The Daily Show con Jon Stewart, siendo anfitrión invitado del programa",
-          "pt": "John Oliver é um escritor premiado com Emmy e Writer's Guild, comediante e apresentador do programa da HBO, Last Week Tonight com John Oliver. Em seus ocasionais intervalos da televisão, Oliver retorna ao seu primeiro amor do stand-up, apresentando-se em locais esgotados em todo o mundo. De 2006 a 2013, Oliver foi correspondente no multi-premiado The Daily Show com Jon Stewart, apresentando como convidado do programa",
-          "fr": "John Oliver est un écrivain primé aux Emmy et à la Writer's Guild, comédien et animateur de l'émission HBO, Last Week Tonight avec John Oliver. Lors de ses pauses occasionnelles à la télévision, Oliver revient à son premier amour du stand-up, se produisant dans des salles combles du monde entier. De 2006 à 2013, Oliver a été correspondant sur le multi-récompensé The Daily Show avec Jon Stewart, animant occasionnellement l'émission"
-        },
-        "source": "Ticketmaster",
-        "category": "comedy",
-        "lat": 26.1193,
-        "lng": -80.149426
-      },
-      {
-        "id": "tm_1797964871802_d95f",
-        "title": {
-          "en": "Murray the Magician",
-          "es": "Murray el Mago",
-          "pt": "Murray, o Mágico",
-          "fr": "Murray le Magicien"
-        },
-        "date": "2026-12-31",
-        "venue": "The Studio at Mizner Park",
-        "address": "201 W Plaza Real, Boca Raton, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fmurray-the-magician-boca-raton-florida-12-31-2026%2Fevent%2F0D00652EAAA47891&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/a/54c/3646d1d6-c6b9-4b31-b799-2b6e7606654c_1395321_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "Murray SawChuck, Hairlarious Deceptions - Mind-Blowing Magic - Hilarious Comedy Direct from the bright lights of Las Vegas Strip, Murray SawChuck Hall of Fame Magician brings his wildly entertaining show to YOU! Known for his unforgettable personality and gravity-defying hair, Murray blends jaw-dropping magic with fast-paced comedy that keeps audiences laughing and guessing the entire time. You ma",
-          "es": "Murray SawChuck, Engaños Hilarantes - Magia Alucinante - Comedia Hilarante Directo de las brillantes luces de Las Vegas Strip, el Mago del Salón de la Fama Murray SawChuck trae su espectáculo salvajemente entretenido a TI. Conocido por su personalidad inolvidable y su cabello que desafía la gravedad, Murray mezcla magia impresionante con comedia rápida que mantiene a la audiencia riendo y adivinando todo el tiempo. Puedes",
-          "pt": "Murray SawChuck, Enganos Hilarantes - Magia de Tirar o Fôlego - Comédia Hilariante Direto das luzes brilhantes da Las Vegas Strip, o Mago do Hall da Fama Murray SawChuck traz seu espetáculo selvagemente entretido para VOCÊ! Conhecido por sua personalidade inesquecível e cabelo que desafia a gravidade, Murray mistura magia impressionante com comédia de ritmo acelerado que mantém o público rindo e adivinhando o tempo todo. Você pode",
-          "fr": "Murray SawChuck, Tromperies Hilarantes - Magie Vertigineuse - Comédie Hilarante Directement des lumières brillantes de la bande de Las Vegas, le Magicien du Hall of Fame Murray SawChuck apporte son spectacle sauvagement divertissant à VOUS! Connu pour sa personnalité inoubliable et ses cheveux qui défient la gravité, Murray mélange la magie époustouflante avec une comédie au rythme rapide qui garde le public riant et devinant tout le temps. Vous pouvez"
-        },
-        "source": "Ticketmaster",
-        "category": "arts",
-        "lat": 26.35289,
-        "lng": -80.08569
-      },
-      {
-        "id": "rss_1798050962704_27y6",
-        "title": {
-          "en": "John Oliver New Years Eve Stand-Up 12/31/26",
-          "es": "John Oliver Espectáculo de Stand-Up Noche de Año Nuevo 12/31/26",
-          "pt": "John Oliver Show de Stand-Up Noite de Ano Novo 12/31/26",
-          "fr": "John Oliver Spectacle d'Humour Réveillon du Jour de l'An 12/31/26"
-        },
-        "date": "2026-12-31",
-        "venue": "Au-Rene Theater at the Broward Center for the Performing Arts",
-        "address": "201 SW 5th Avenue, Fort Lauderdale, Florida, 33312",
-        "url": "https://www.soulofmiami.org/2026/12/22/john-oliver-new-years-eve-stand-up-12-31-26/",
-        "free": false,
-        "price": "",
-        "image": "",
-        "description": {
-          "en": "in the New Year with an evening of stand-up",
-          "es": "Recibe el Año Nuevo con una noche de stand-up",
-          "pt": "Receba o Ano Novo com uma noite de stand-up",
-          "fr": "Accueillez la nouvelle année avec une soirée d'humour"
-        },
-        "source": "Soul of Miami",
-        "lat": 26.120307,
-        "lng": -80.148573,
-        "category": "comedy"
-      },
-      {
         "id": "rss_1798050962704_jlm9",
         "title": {
           "en": "Pasta-Making Experience at Luma 1/9/27",
@@ -2649,58 +2493,6 @@
         "source": "Soul of Miami",
         "lat": 25.6918574,
         "lng": -80.1579612,
-        "category": "community"
-      },
-      {
-        "id": "tm_1798050963235_z3z9",
-        "title": {
-          "en": "Florida Atlantic University vs. Charlotte",
-          "es": "Universidad del Atlántico de Florida vs. Charlotte",
-          "pt": "Universidade do Atlântico da Flórida vs. Charlotte",
-          "fr": "Université de l'Atlantique de Floride vs. Charlotte"
-        },
-        "date": "2026-12-31",
-        "venue": "Abessinio Court at Eleanor R. Baldwin Arena",
-        "address": "777 Glades Road, Boca Raton, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fflorida-atlantic-university-vs-charlotte-boca-raton-florida-12-31-2026%2Fevent%2F0D00655B9ABA40AE&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/a/f3f/791b563d-7658-4267-b6c3-f66a90638f3f_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "Sports · Basketball · Starts 18:00 · Abessinio Court at Eleanor R. Baldwin Arena",
-          "es": "Deportes · Baloncesto · Comienza 18:00 · Abessinio Court en Eleanor R. Baldwin Arena",
-          "pt": "Esportes · Basquete · Começa 18:00 · Abessinio Court em Eleanor R. Baldwin Arena",
-          "fr": "Sports · Basket-ball · Commence 18:00 · Abessinio Court à Eleanor R. Baldwin Arena"
-        },
-        "source": "Ticketmaster",
-        "category": "sports",
-        "lat": 26.365668,
-        "lng": -80.106093
-      },
-      {
-        "id": "rss_1798136043171_k7pt",
-        "title": {
-          "en": "New Years Eve Five Course Dinner at Mayami Wynwood 12/31/2026",
-          "es": "Cena de cinco platos de Año Nuevo en Mayami Wynwood 31/12/2026",
-          "pt": "Jantar de cinco pratos de Ano Novo em Mayami Wynwood 31/12/2026",
-          "fr": "Dîner de cinq plats du Réveillon au Mayami Wynwood 31/12/2026"
-        },
-        "date": "2026-12-31",
-        "venue": "MAYAMI Wynwood",
-        "address": "127 NW 23rd Street, Miami, Florida, 33127",
-        "url": "https://www.soulofmiami.org/2026/12/23/new-years-eve-five-course-dinner-at-mayami-wynwood-12-31-2026/",
-        "free": false,
-        "price": "$125",
-        "image": "https://www.soulofmiami.org/wp-content/uploads/2026/12/Untitled-design-46-350x273.png",
-        "description": {
-          "en": "per person at 6 PM and 145 per person at 9 PM Ring in",
-          "es": "por persona a las 6 PM y 145 por persona a las 9 PM Celebra la entrada del",
-          "pt": "por pessoa às 18h e 145 por pessoa às 21h Celebre a chegada do",
-          "fr": "par personne à 18h et 145 par personne à 21h Célébrez l'arrivée du"
-        },
-        "source": "Soul of Miami",
-        "lat": 25.7993382,
-        "lng": -80.1976922,
         "category": "community"
       },
       {
@@ -2806,158 +2598,6 @@
         "category": "community"
       },
       {
-        "id": "tm_1798136043772_md4x",
-        "title": {
-          "en": "Steve Marshall",
-          "es": "Steve Marshall",
-          "pt": "Steve Marshall",
-          "fr": "Steve Marshall"
-        },
-        "date": "2026-12-31",
-        "venue": "Boca Black Box",
-        "address": "8221 Glades Rd #10, Boca Raton, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fevent%2FZ7r9jZ1AA7zup&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/c/f51/ee785ed6-f806-4195-98f4-69f67e09df51_106201_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "Starts 18:30 · Boca Black Box",
-          "es": "Comienza a las 18:30 · Boca Black Box",
-          "pt": "Começa às 18:30 · Boca Black Box",
-          "fr": "Commence à 18:30 · Boca Black Box"
-        },
-        "source": "Ticketmaster",
-        "lat": 26.381201,
-        "lng": -80.1707,
-        "category": "music"
-      },
-      {
-        "id": "tm_1798136043772_6gtp",
-        "title": {
-          "en": "NYE Night Beneath The Sea",
-          "es": "Noche de Año Nuevo Bajo el Mar",
-          "pt": "Noite de Ano Novo Sob o Mar",
-          "fr": "Réveillon Sous la Mer"
-        },
-        "date": "2026-12-31",
-        "venue": "Gulfstream Park Racing and Casino",
-        "address": "901 S Federal Highway, Hallandale Beach, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fnye-night-beneath-the-sea-hallandale-beach-florida-12-31-2026%2Fevent%2F0D00656C87FC42B4&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/a/a9d/ddc06e6a-89d6-4767-b307-15aa7c5d7a9d_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "Miscellaneous · Food & Drink · Starts 19:00 · Gulfstream Park Racing and Casino",
-          "es": "Diversos · Comida y Bebida · Comienza 19:00 · Gulfstream Park Racing and Casino",
-          "pt": "Diversos · Comida e Bebida · Começa 19:00 · Gulfstream Park Racing and Casino",
-          "fr": "Divers · Nourriture et Boissons · Commence 19:00 · Gulfstream Park Racing and Casino"
-        },
-        "source": "Ticketmaster",
-        "lat": 25.981481,
-        "lng": -80.140399,
-        "category": "music"
-      },
-      {
-        "id": "tm_1798136043772_p8o2",
-        "title": {
-          "en": "Lettuce",
-          "es": "Lettuce",
-          "pt": "Lettuce",
-          "fr": "Lettuce"
-        },
-        "date": "2026-12-31",
-        "venue": "Miami Beach Bandshell",
-        "address": "7275 Collins Avenue, Miami Beach FL 33141, Miami Beach, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fevent%2FZ7r9jZ1AAZbk3&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/a/764/56c7b410-0fdb-4daa-8e96-365bcde5c764_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "Music · Other · Starts 20:30 · Miami Beach Bandshell",
-          "es": "Música · Otros · Comienza 20:30 · Miami Beach Bandshell",
-          "pt": "Música · Outros · Começa 20:30 · Miami Beach Bandshell",
-          "fr": "Musique · Autres · Commence 20:30 · Miami Beach Bandshell"
-        },
-        "source": "Ticketmaster",
-        "category": "music",
-        "lat": 25.8619,
-        "lng": -80.1259
-      },
-      {
-        "id": "tm_1798136043772_f9j1",
-        "title": {
-          "en": "Dom Dolla",
-          "es": "Dom Dolla",
-          "pt": "Dom Dolla",
-          "fr": "Dom Dolla"
-        },
-        "date": "2026-12-31",
-        "venue": "Factory Town",
-        "address": "4800 NW 37th Ave, Miami, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fevent%2FZ7r9jZ1AAAvbz&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/a/740/82d56c88-dce7-49f2-882b-672b2f476740_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "Music · Other · Starts 21:00 · Factory Town",
-          "es": "Música · Otros · Comienza 21:00 · Factory Town",
-          "pt": "Música · Outros · Começa 21:00 · Factory Town",
-          "fr": "Musique · Autres · Commence 21:00 · Factory Town"
-        },
-        "source": "Ticketmaster",
-        "category": "music",
-        "lat": 25.811899,
-        "lng": -80.238998
-      },
-      {
-        "id": "rss_1798222512365_rmcv",
-        "title": {
-          "en": "An Elegant New Year’s Eve Celebration at Lenox Room 12/31/26",
-          "es": "Una elegante celebración de Año Nuevo en Lenox Room 31/12/26",
-          "pt": "Uma elegante celebração de Ano Novo na Lenox Room 31/12/26",
-          "fr": "Une élégante célébration du Nouvel An à Lenox Room 31/12/26"
-        },
-        "date": "2026-12-31",
-        "venue": "Soul of Miami",
-        "address": "",
-        "url": "https://www.soulofmiami.org/2026/12/24/an-elegant-new-years-eve-celebration-at-lenox-room-12-31-26/",
-        "free": false,
-        "price": "$175",
-        "image": "https://www.soulofmiami.org/wp-content/uploads/2026/12/lenox-room-nye-350x438.png",
-        "description": {
-          "en": "New Year’s Eve Celebration The evening will feature a DJ, festive",
-          "es": "Celebración de Año Nuevo. La velada contará con un DJ y decoraciones festivas.",
-          "pt": "Celebração de Ano Novo. A noite contará com DJ e decorações festivas.",
-          "fr": "Célébration du Nouvel An. La soirée sera animée par un DJ et des décorations festives."
-        },
-        "source": "Soul of Miami",
-        "category": "music"
-      },
-      {
-        "id": "rss_1798222512365_yam5",
-        "title": {
-          "en": "Damon Wayans Jr on New Years Eve 12/31/26",
-          "es": "Damon Wayans Jr en Nochevieja 31/12/26",
-          "pt": "Damon Wayans Jr na Noite de Ano Novo 31/12/26",
-          "fr": "Damon Wayans Jr le réveillon du Nouvel An 31/12/26"
-        },
-        "date": "2026-12-31",
-        "venue": "Miami Improv",
-        "address": "3450 NW 83 Avenue, Suite 224, Doral, Florida, 33122",
-        "url": "https://www.soulofmiami.org/2026/12/24/damon-wayans-jr-on-new-years-eve-12-31-26/",
-        "free": false,
-        "price": "",
-        "image": "",
-        "description": {
-          "en": "Wayans Jr. opens his New Year’s Eve run at Miami Improv in Doral on Thursday,",
-          "es": "Wayans Jr. abre su temporada de Año Nuevo en Miami Improv en Doral el jueves.",
-          "pt": "Wayans Jr. abre sua temporada de Ano Novo no Miami Improv em Doral na quinta-feira.",
-          "fr": "Wayans Jr. ouvre sa série du Nouvel An au Miami Improv à Doral jeudi."
-        },
-        "source": "Soul of Miami",
-        "category": "comedy"
-      },
-      {
         "id": "rss_1798222512365_1b17",
         "title": {
           "en": "Mood RNB Miami Wynwood Grand Opening 1/16/27",
@@ -3008,32 +2648,6 @@
         "lat": 26.1350689,
         "lng": -80.1047217,
         "category": "arts"
-      },
-      {
-        "id": "tm_1798222513211_dgyt",
-        "title": {
-          "en": "Fontainebleau Presents: DAVID GUETTA - NEW YEAR'S EVE 2027",
-          "es": "Fontainebleau Presenta: DAVID GUETTA - VÍSPERA DE AÑO NUEVO 2027",
-          "pt": "Fontainebleau Apresenta: DAVID GUETTA - VÉSPERA DE ANO NOVO 2027",
-          "fr": "Fontainebleau Présente: DAVID GUETTA - RÉVEILLON 2027"
-        },
-        "date": "2026-12-31",
-        "venue": "Fontainebleau Miami Beach",
-        "address": "4441 Collins Ave, Miami Beach, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Ffontainebleau-presents-david-guetta-fontainebleau-miami-beach-tickets%2F14413824&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/a/8ab/2e13526f-6233-48d1-9e2d-9ee6f96bc8ab_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "Music · Dance/Electronic · Starts 21:00 · Fontainebleau Miami Beach",
-          "es": "Música · Danza/Electrónica · Comienza 21:00 · Fontainebleau Miami Beach",
-          "pt": "Música · Dança/Eletrônica · Começa 21:00 · Fontainebleau Miami Beach",
-          "fr": "Musique · Danse/Électronique · Début 21:00 · Fontainebleau Miami Beach"
-        },
-        "source": "Ticketmaster",
-        "category": "music",
-        "lat": 25.817864,
-        "lng": -80.12208
       },
       {
         "id": "rss_1798305306265_11o6",
@@ -3134,84 +2748,6 @@
         "lat": 26.0517276,
         "lng": -80.2112423,
         "category": "comedy"
-      },
-      {
-        "id": "tm_1798393454324_gzbw",
-        "title": {
-          "en": "The Great Gatsby Party - Miami",
-          "es": "La Gran Fiesta de Gatsby - Miami",
-          "pt": "A Grande Festa de Gatsby - Miami",
-          "fr": "La Grande Fête de Gatsby - Miami"
-        },
-        "date": "2026-12-31",
-        "venue": "Alfred I DuPont Building",
-        "address": "169 East Flagler Street, Miami, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fon.fgtix.com%2Ftrk%2F1bEJ&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/a/df7/71b4e033-de75-4efa-9e5f-a02e821f3df7_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "Music · Other · Starts 22:00 · Alfred I DuPont Building",
-          "es": "Música · Otro · Comienza 22:00 · Edificio Alfred I DuPont",
-          "pt": "Música · Outro · Começa 22:00 · Edifício Alfred I DuPont",
-          "fr": "Musique · Autre · Commence 22:00 · Bâtiment Alfred I DuPont"
-        },
-        "source": "Ticketmaster",
-        "category": "music",
-        "lat": 25.77473,
-        "lng": -80.190648
-      },
-      {
-        "id": "tm_1798393454324_0gxs",
-        "title": {
-          "en": "POPCAAN NEW YEARS EVE CONCERT",
-          "es": "CONCIERTO DE AÑO NUEVO DE POPCAAN",
-          "pt": "SHOW DE ANO NOVO DE POPCAAN",
-          "fr": "CONCERT DU RÉVEILLON DE POPCAAN"
-        },
-        "date": "2026-12-31",
-        "venue": "Amerant Bank Arena",
-        "address": "1 Panther Parkway, Sunrise, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fevent%2FZ7r9jZ1AAAJuJ&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/c/060/c5c08e7a-9912-456c-a060-2758be94e060_105881_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "Music · Other · Starts 22:00 · Amerant Bank Arena",
-          "es": "Música · Otro · Comienza 22:00 · Amerant Bank Arena",
-          "pt": "Música · Outro · Começa 22:00 · Amerant Bank Arena",
-          "fr": "Musique · Autre · Commence 22:00 · Amerant Bank Arena"
-        },
-        "source": "Ticketmaster",
-        "category": "music",
-        "lat": 26.238701,
-        "lng": -80.370499
-      },
-      {
-        "id": "tm_1798393454324_zgzk",
-        "title": {
-          "en": "Adriatique",
-          "es": "Adriatique",
-          "pt": "Adriatique",
-          "fr": "Adriatique"
-        },
-        "date": "2026-12-31",
-        "venue": "LIV Nightclub Miami",
-        "address": "4441 Collins Ave, Miami Beach, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fadriatique-liv-nightclub-miami-tickets%2F14349084&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/a/4b5/696a122c-7b50-41c6-9717-30fb930f34b5_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "This event is 21 and over. Any ticket holder unable to present valid identification indicating that they are at least 21 years of age will not be admitted to this event, and will not be eligible for a refund. · Starts 23:30 · LIV Nightclub Miami",
-          "es": "Este evento es solo para mayores de 21 años. Cualquier titular de entrada que no pueda presentar una identificación válida que indique que tiene al menos 21 años no será admitido en este evento y no será elegible para un reembolso. · Comienza 23:30 · LIV Nightclub Miami",
-          "pt": "Este evento é apenas para maiores de 21 anos. Qualquer titular de ingresso que não puder apresentar uma identificação válida indicando que tem pelo menos 21 anos não será admitido neste evento e não será elegível para reembolso. · Começa 23:30 · LIV Nightclub Miami",
-          "fr": "Cet événement est réservé aux 21 ans et plus. Tout titulaire de billet incapable de présenter une pièce d'identité valide indiquant qu'il a au moins 21 ans ne sera pas admis à cet événement et ne sera pas admissible à un remboursement. · Commence 23:30 · LIV Nightclub Miami"
-        },
-        "source": "Ticketmaster",
-        "category": "music",
-        "lat": 25.817805,
-        "lng": -80.122143
       },
       {
         "id": "tm_1798393454324_vgye",
@@ -3342,80 +2878,6 @@
         "category": "music",
         "lat": 25.94960232,
         "lng": -80.13458177
-      },
-      {
-        "id": "rss_1798494934960_mrwn",
-        "title": {
-          "en": "The Midnight Countdown This Past Year in Trivia GeoRace at South Beach 12/31/26, 1/1/27, 1/2/27, 1/3/27",
-          "es": "The Midnight Countdown Este Año Pasado en Trivia GeoRace en South Beach 31/12/26, 1/1/27, 2/1/27, 3/1/27",
-          "pt": "The Midnight Countdown Este Ano Passado em Trivia GeoRace em South Beach 31/12/26, 1/1/27, 2/1/27, 3/1/27",
-          "fr": "The Midnight Countdown Cette Année Passée en Trivia GeoRace à South Beach 31/12/26, 1/1/27, 2/1/27, 3/1/27"
-        },
-        "date": "2026-12-31",
-        "venue": "South Beach 12th Street and Ocean Drive, Miami Beach, Florida, 33139",
-        "address": "",
-        "url": "https://www.soulofmiami.org/2026/12/28/the-midnight-countdown-this-past-year-in-trivia-georace-at-south-beach-12-31-26-1-1-27-1-2-27-1-3-27/",
-        "free": true,
-        "price": "",
-        "image": "https://www.soulofmiami.org/wp-content/uploads/2026/12/social-soul-350x184.jpg",
-        "description": {
-          "en": "Join The Midnight Countdown: This Past Year in Trivia,",
-          "es": "Únete a The Midnight Countdown: Este Año Pasado en Trivia",
-          "pt": "Junte-se ao The Midnight Countdown: Este Ano Passado em Trivia",
-          "fr": "Rejoignez The Midnight Countdown : Cette Année Passée en Trivia"
-        },
-        "source": "Soul of Miami",
-        "category": "community"
-      },
-      {
-        "id": "rss_1798494934960_dxfj",
-        "title": {
-          "en": "New Years Eve Sneaker Ball at Grails Miami in Wynwood 12/31/26",
-          "es": "New Years Eve Sneaker Ball en Grails Miami en Wynwood 12/31/26",
-          "pt": "New Years Eve Sneaker Ball no Grails Miami em Wynwood 12/31/26",
-          "fr": "New Years Eve Sneaker Ball au Grails Miami à Wynwood 12/31/26"
-        },
-        "date": "2026-12-31",
-        "venue": "Grails Miami",
-        "address": "2800 N Miami Ave, Miami, Florida, 33127",
-        "url": "https://www.soulofmiami.org/2026/12/28/new-years-eve-sneaker-ball-at-grails-miami-in-wynwood-12-31-26/",
-        "free": true,
-        "price": "",
-        "image": "https://www.soulofmiami.org/wp-content/uploads/2026/12/grails-new-years-eve-2027-wynwood-350x197.jpg",
-        "description": {
-          "en": "Ring in 2027 with a live deejay and the countdown to midnight, indoors",
-          "es": "Recibe el 2027 con un disc jockey en vivo y la cuenta regresiva hacia la medianoche, en el interior",
-          "pt": "Receba 2027 com um DJ ao vivo e a contagem regressiva para a meia-noite, em um ambiente fechado",
-          "fr": "Accueillez 2027 avec un disc-jockey en direct et le compte à rebours jusqu'à minuit, à l'intérieur"
-        },
-        "source": "Soul of Miami",
-        "lat": 25.8031676,
-        "lng": -80.1953196,
-        "category": "music"
-      },
-      {
-        "id": "rss_1798494934960_2bzx",
-        "title": {
-          "en": "New Years Eve Party in Wynwood with Five Latin Midnights at Spanglish 12/31/26",
-          "es": "Fiesta de Año Nuevo en Wynwood con Five Latin Midnights en Spanglish 12/31/26",
-          "pt": "Festa de Ano Novo em Wynwood com Five Latin Midnights no Spanglish 12/31/26",
-          "fr": "Fête du Nouvel An à Wynwood avec Five Latin Midnights à Spanglish 12/31/26"
-        },
-        "date": "2026-12-31",
-        "venue": "Soul of Miami",
-        "address": "",
-        "url": "https://www.soulofmiami.org/2026/12/28/new-years-eve-party-in-wynwood-with-five-latin-midnights-at-spanglish-12-31-26/",
-        "free": false,
-        "price": "",
-        "image": "https://www.soulofmiami.org/wp-content/uploads/2026/12/spanglish-new-years-eve-2027-wynwood-350x233.jpg",
-        "description": {
-          "en": "tickets 55 plus tax. Reserved tables 110",
-          "es": "Entradas 55 más impuesto. Mesas reservadas 110",
-          "pt": "Ingressos 55 mais taxa. Mesas reservadas 110",
-          "fr": "Billets 55 plus taxes. Tables réservées 110"
-        },
-        "source": "Soul of Miami",
-        "category": "community"
       },
       {
         "id": "rss_1798494934960_fosh",
@@ -3780,32 +3242,6 @@
         "lng": -80.19169187791115
       },
       {
-        "id": "tm_1798572799331_gpeu",
-        "title": {
-          "en": "New Year's Eve 2027",
-          "es": "Noche de Año Nuevo 2027",
-          "pt": "Véspera de Ano Novo 2027",
-          "fr": "Réveillon 2027"
-        },
-        "date": "2026-12-31",
-        "venue": "Gekko Lounge",
-        "address": "8 SE 8th St, Miami, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.universe.com%2Fevents%2Fnew-years-eve-2027-tickets-XN1TFD%3Fref%3Dticketmaster&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/c/ab4/6367448e-7474-4650-bd2d-02a8f7166ab4_106161_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "Music · Starts 23:00 · Gekko Lounge",
-          "es": "Música · Comienza 23:00 · Gekko Lounge",
-          "pt": "Música · Começa 23:00 · Gekko Lounge",
-          "fr": "Musique · Débute 23:00 · Gekko Lounge"
-        },
-        "source": "Ticketmaster",
-        "category": "music",
-        "lat": 25.76618328,
-        "lng": -80.19276967
-      },
-      {
         "id": "tm_1798572799331_9b43",
         "title": {
           "en": "Jim Florentine",
@@ -3882,32 +3318,6 @@
         "lat": 26.13364,
         "lng": -80.135769,
         "category": "music"
-      },
-      {
-        "id": "rss_1798673464720_q9ka",
-        "title": {
-          "en": "Ten Palms at Gulfstream Park’s New Year Eve Night Beneath The Sea 12/31/26",
-          "es": "Ten Palms en Gulfstream Park Noche de Año Nuevo Bajo el Mar 12/31/26",
-          "pt": "Ten Palms no Gulfstream Park Noite de Ano Novo Sob o Mar 12/31/26",
-          "fr": "Ten Palms à Gulfstream Park Soirée du Réveillon Sous la Mer 12/31/26"
-        },
-        "date": "2026-12-31",
-        "venue": "Gulfstream Park",
-        "address": "901 S Federal Highway, Hallandale Beach, Florida, 33009",
-        "url": "https://www.soulofmiami.org/2026/12/30/ten-palms-at-gulfstream-parks-new-year-eve-night-beneath-the-sea-12-31-26/",
-        "free": false,
-        "price": "$150",
-        "image": "https://www.soulofmiami.org/wp-content/uploads/2026/12/GSP-GEN-PIC-350x233.jpg",
-        "description": {
-          "en": "Ring in 2027 at Ten Palms at Gulfstream Park with",
-          "es": "Celebra la llegada de 2027 en Ten Palms en Gulfstream Park con",
-          "pt": "Celebre a chegada de 2027 no Ten Palms no Gulfstream Park com",
-          "fr": "Célébrez l'arrivée de 2027 aux Ten Palms à Gulfstream Park avec"
-        },
-        "source": "Soul of Miami",
-        "lat": 25.9969757,
-        "lng": -80.1427544,
-        "category": "community"
       },
       {
         "id": "rss_1798673464720_lfiy",
@@ -4092,32 +3502,6 @@
         "lng": -80.117058
       },
       {
-        "id": "tm_1798745223813_c4kq",
-        "title": {
-          "en": "Grahame Lesh & Friends featuring The Wolfpack",
-          "es": "Grahame Lesh & Friends presentando The Wolfpack",
-          "pt": "Grahame Lesh & Friends apresentando The Wolfpack",
-          "fr": "Grahame Lesh & Friends présentant The Wolfpack"
-        },
-        "date": "2026-12-31",
-        "venue": "Wells Hall at The Parker",
-        "address": "707 NE 8th Street, Ft Lauderdale, FL",
-        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fgrahame-lesh-friends-featuring-the-wolfpack-ft-lauderdale-florida-12-31-2026%2Fevent%2F0D006506C0B0796D&utm_medium=affiliate",
-        "free": false,
-        "price": "",
-        "image": "https://s1.ticketm.net/dam/a/244/505153a7-e9f1-4f75-bbac-201f6dfc9244_RETINA_PORTRAIT_16_9.jpg",
-        "description": {
-          "en": "Based in the musical hotbed of Marin County, California, Grahame Lesh is a guitar player and singer-songwriter for Midnight North, Phil Lesh & Friends, & the Terrapin Family Band. A mainstay in the scene that flowered from Terrapin Crossroads in San Rafael, Grahame has joined such luminaries as The Mother Hips, Twiddle, Amy Helm, The North Mississippi All Stars, Neal Casal, Jackie Greene, Eric Kra",
-          "es": "Basado en el epicentro musical del Condado de Marin, California, Grahame Lesh es guitarrista y cantautor de Midnight North, Phil Lesh & Friends y la Terrapin Family Band. Un pilar de la escena que floreció en Terrapin Crossroads en San Rafael, Grahame se ha unido a luminarias como The Mother Hips, Twiddle, Amy Helm, The North Mississippi All Stars, Neal Casal, Jackie Greene, Eric Kra",
-          "pt": "Baseado no epicentro musical do Condado de Marin, Califórnia, Grahame Lesh é guitarrista e compositor para Midnight North, Phil Lesh & Friends e Terrapin Family Band. Um pilar da cena que floresceu em Terrapin Crossroads em San Rafael, Grahame se uniu a luminares como The Mother Hips, Twiddle, Amy Helm, The North Mississippi All Stars, Neal Casal, Jackie Greene, Eric Kra",
-          "fr": "Basé dans le centre musical du comté de Marin, Californie, Grahame Lesh est guitariste et auteur-compositeur pour Midnight North, Phil Lesh & Friends et Terrapin Family Band. Un pilier de la scène qui a fleuri à Terrapin Crossroads à San Rafael, Grahame s'est joint à des luminaires tels que The Mother Hips, Twiddle, Amy Helm, The North Mississippi All Stars, Neal Casal, Jackie Greene, Eric Kra"
-        },
-        "source": "Ticketmaster",
-        "category": "music",
-        "lat": 26.134246,
-        "lng": -80.136172
-      },
-      {
         "id": "tm_1798745223813_bmfr",
         "title": {
           "en": "Slavas Snowshow",
@@ -4220,6 +3604,498 @@
         "category": "music",
         "lat": 26.0884017,
         "lng": -80.2461624
+      },
+      {
+        "id": "rss_1798831407286_pnz1",
+        "title": {
+          "en": "Hello Kitty Cafe Truck to Pop Up at CityPlace Doral 1/23/27",
+          "es": "Camión Café Hello Kitty en CityPlace Doral 1/23/27",
+          "pt": "Caminhão Café Hello Kitty no CityPlace Doral 1/23/27",
+          "fr": "Camion Café Hello Kitty au CityPlace Doral 1/23/27"
+        },
+        "date": "2027-01-23",
+        "venue": "CityPlace Doral",
+        "address": "8300 NW 36th Street, Doral, Florida, 33166",
+        "url": "https://www.soulofmiami.org/2026/12/31/hello-kitty-cafe-truck-to-pop-up-at-cityplace-doral-1-23-27/",
+        "free": true,
+        "price": "",
+        "image": "https://www.soulofmiami.org/wp-content/uploads/2026/12/Hello-Kitty-Cafe-Truck-at-CityPlace-Doral-350x437.png",
+        "description": {
+          "en": "Due to popular demand, for the fourth year in a row, Sanrio’s Hello",
+          "es": "Debido a la gran demanda, por cuarto año consecutivo, Sanrio trae su",
+          "pt": "Devido à grande procura, pelo quarto ano consecutivo, a Sanrio traz seu",
+          "fr": "En raison de la forte demande, pour la quatrième année consécutive, Sanrio apporte son"
+        },
+        "source": "Soul of Miami",
+        "lat": 25.8097162,
+        "lng": -80.3309109,
+        "category": "community"
+      },
+      {
+        "id": "rss_1798831407286_r3el",
+        "title": {
+          "en": "Judy Collins at the Broward Center 1/9/27",
+          "es": "Judy Collins en el Broward Center 1/9/27",
+          "pt": "Judy Collins no Broward Center 1/9/27",
+          "fr": "Judy Collins au Broward Center 1/9/27"
+        },
+        "date": "2027-01-09",
+        "venue": "Amaturo Theater at Broward Center",
+        "address": "201 SW 5th Ave, Fort Lauderdale, Florida, 33312",
+        "url": "https://www.soulofmiami.org/2026/12/31/judy-collins-at-the-broward-center-1-9-27/",
+        "free": false,
+        "price": "",
+        "image": "",
+        "description": {
+          "en": "Collins brings her Sweet Judy Blue Eyes farewell tour to the Amaturo Theater at",
+          "es": "Collins trae su gira de despedida Sweet Judy Blue Eyes al Teatro Amaturo en",
+          "pt": "Collins traz sua turnê de despedida Sweet Judy Blue Eyes ao Teatro Amaturo em",
+          "fr": "Collins apporte sa tournée d'adieu Sweet Judy Blue Eyes au Théâtre Amaturo à"
+        },
+        "source": "Soul of Miami",
+        "lat": 26.120308,
+        "lng": -80.148574,
+        "category": "music"
+      },
+      {
+        "id": "rss_1798831407286_4a2u",
+        "title": {
+          "en": "Arf Deco Dog Walk | Art Deco Weekend 2027 1/17/27",
+          "es": "Paseo de Perros Arf Deco | Fin de Semana Art Deco 2027 1/17/27",
+          "pt": "Passeio de Cães Arf Deco | Fim de Semana Art Deco 2027 1/17/27",
+          "fr": "Promenade Canine Arf Deco | Fin de Semaine Art Deco 2027 1/17/27"
+        },
+        "date": "2027-01-17",
+        "venue": "Outside Park Central",
+        "address": "640 Ocean Drive, Miami Beach, Florida, 33139",
+        "url": "https://www.soulofmiami.org/2026/12/31/arf-deco-dog-walk-art-deco-weekend-2027-1-17-27/",
+        "free": true,
+        "price": "",
+        "image": "",
+        "description": {
+          "en": "with RSVP! Grab a leash and join the beloved Arf Deco Dog Walk,",
+          "es": "¡con RSVP! Toma una correa y únete al querido Paseo de Perros Arf Deco,",
+          "pt": "com RSVP! Pegue uma coleira e junte-se ao amado Passeio de Cães Arf Deco,",
+          "fr": "avec RSVP ! Prenez une laisse et rejoignez la bien-aimée Promenade Canine Arf Deco,"
+        },
+        "source": "Soul of Miami",
+        "lat": 25.7763719,
+        "lng": -80.1318326,
+        "category": "community"
+      },
+      {
+        "id": "rss_1798831407286_5f4j",
+        "title": {
+          "en": "Classic Car Show | Art Deco Weekend 2027 1/16/27-1/17/27",
+          "es": "Exposición de Autos Clásicos | Fin de Semana Art Deco 2027 1/16/27-1/17/27",
+          "pt": "Exposição de Carros Clássicos | Fim de Semana Art Deco 2027 1/16/27-1/17/27",
+          "fr": "Exposition de Voitures Classiques | Fin de Semaine Art Deco 2027 1/16/27-1/17/27"
+        },
+        "date": "2027-01-16",
+        "venue": "Ocean Drive Ocean Drive between 11th and 14th Streets, Miami Beach, Florida, 33139",
+        "address": "",
+        "url": "https://www.soulofmiami.org/2026/12/31/classic-car-show-art-deco-weekend-2027-1-16-27-1-17-27/",
+        "free": true,
+        "price": "",
+        "image": "https://www.soulofmiami.org/wp-content/uploads/2026/12/Classic-Car-Show-700px-350x438.jpg",
+        "description": {
+          "en": "Step back in time at the Classic Car Show during the",
+          "es": "Retrocede en el tiempo en la Exposición de Autos Clásicos durante el",
+          "pt": "Volte no tempo na Exposição de Carros Clássicos durante o",
+          "fr": "Remontez le temps à l'Exposition de Voitures Classiques lors du"
+        },
+        "source": "Soul of Miami",
+        "category": "community"
+      },
+      {
+        "id": "tm_1798831407757_ysa0",
+        "title": {
+          "en": "Ne-Yo",
+          "es": "Ne-Yo",
+          "pt": "Ne-Yo",
+          "fr": "Ne-Yo"
+        },
+        "date": "2027-01-03",
+        "venue": "LIV Nightclub Miami",
+        "address": "4441 Collins Ave, Miami Beach, FL",
+        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fne-yo-liv-nightclub-miami-tickets%2F15157833&utm_medium=affiliate",
+        "free": false,
+        "price": "",
+        "image": "https://s1.ticketm.net/dam/a/f66/e301520c-1e45-4a9e-97e0-5028cdeb6f66_RETINA_PORTRAIT_16_9.jpg",
+        "description": {
+          "en": "This event is 21 and over. Any ticket holder unable to present valid identification indicating that they are at least 21 years of age will not be admitted to this event, and will not be eligible for a refund. · Starts 23:30 · LIV Nightclub Miami",
+          "es": "Este evento es solo para mayores de 21 años. Cualquier titular de entrada que no pueda presentar identificación válida indicando que tiene al menos 21 años no será admitido a este evento y no será elegible para reembolso. · Comienza 23:30 · LIV Nightclub Miami",
+          "pt": "Este evento é apenas para maiores de 21 anos. Qualquer portador de ingresso que não puder apresentar identificação válida indicando que tem pelo menos 21 anos não será admitido neste evento e não será elegível para reembolso. · Começa 23:30 · LIV Nightclub Miami",
+          "fr": "Cet événement est réservé aux 21 ans et plus. Tout titulaire de billet incapable de présenter une pièce d'identité valide indiquant qu'il a au moins 21 ans ne sera pas admis à cet événement et ne sera pas admissible à un remboursement. · Commence 23:30 · LIV Nightclub Miami"
+        },
+        "source": "Ticketmaster",
+        "category": "music",
+        "lat": 25.817805,
+        "lng": -80.122143
+      },
+      {
+        "id": "tm_1798831407757_b4po",
+        "title": {
+          "en": "Friday Night Live - Improv Comedy Miami Show",
+          "es": "Friday Night Live - Show de Comedia Improvisada Miami",
+          "pt": "Friday Night Live - Show de Comédia Improvisada Miami",
+          "fr": "Friday Night Live - Spectacle de Comédie Improvisée Miami"
+        },
+        "date": "2027-01-08",
+        "venue": "Just the Funny",
+        "address": "3119 Coral Way, Miami, FL",
+        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Ffriday-night-live-just-the-funny-tickets%2F15140913&utm_medium=affiliate",
+        "free": false,
+        "price": "$29",
+        "image": "https://s1.ticketm.net/dam/c/50a/fa9caa1f-73a1-411e-b507-ec56fa59650a_106061_RETINA_PORTRAIT_16_9.jpg",
+        "description": {
+          "en": "Friday Night Live! - Improv Comedy in Miami Show It's JTF's special combination of shortform and longform improv! Enjoy as our award winning cast brings you fantastic improv that's perfect for your Friday night...LIVE! Our shows are often described as fast-paced improvised comedy. Think of it as Whose Line is It Anyway meets SNL with a lot of fun audience interaction along the way. Come be a part ",
+          "es": "¡Friday Night Live! - Comedia Improvisada en Miami Show Es la combinación especial de improvisación corta y larga de JTF. Disfruta mientras nuestro elenco galardonado te trae una improvisación fantástica que es perfecta para tu noche de viernes... ¡EN VIVO! Nuestros shows a menudo se describen como comedia improvisada de ritmo rápido. Piénsalo como Whose Line is It Anyway meets SNL con mucha interacción divertida con la audiencia en el camino. Ven a ser parte",
+          "pt": "Friday Night Live! - Comédia Improvisada no Show de Miami É a combinação especial de improvisação de curta e longa duração da JTF. Aproveite enquanto nosso elenco premiado traz para você uma improvisação fantástica que é perfeita para sua noite de sexta-feira... AO VIVO! Nossos shows são frequentemente descritos como comédia improvisada acelerada. Pense nisso como Whose Line is It Anyway encontra SNL com muita interação divertida do público pelo caminho. Venha fazer parte",
+          "fr": "Friday Night Live! - Comédie d'Improvisation au Spectacle de Miami C'est la combinaison spéciale de la troupe courte et longue de JTF! Profitez de la distribution primée qui vous apporte une improvisation fantastique parfaite pour votre vendredi soir... EN DIRECT! Nos spectacles sont souvent décrits comme de la comédie improvisée au rythme rapide. Pensez-y comme Whose Line is It Anyway rencontre SNL avec beaucoup d'interaction amusante du public en chemin. Venez en faire partie"
+        },
+        "source": "Ticketmaster",
+        "category": "comedy",
+        "lat": 25.750417,
+        "lng": -80.244412
+      },
+      {
+        "id": "tm_1798831407757_nhcl",
+        "title": {
+          "en": "Matilda Jr",
+          "es": "Matilda Jr",
+          "pt": "Matilda Jr",
+          "fr": "Matilda Jr"
+        },
+        "date": "2027-01-09",
+        "venue": "Aventura Arts & Cultural Center",
+        "address": "3385 NE 188th Street, Aventura, FL",
+        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fmatilda-jr-aventura-florida-01-09-2027%2Fevent%2F0D006591EFEFCF88&utm_medium=affiliate",
+        "free": false,
+        "price": "",
+        "image": "https://s1.ticketm.net/dam/e/17a/e92328dd-57fe-41bd-8d91-e6a859c6917a_RETINA_PORTRAIT_16_9.jpg",
+        "description": {
+          "en": "Matilda Jr. is a high-energy, family-friendly musical based on Roald Dahl's beloved story. Matilda is an extraordinary young girl with a brilliant mind, a vivid imagination, and the courage to stand up for what is right. Filled with memorable songs, dynamic choreography, humor, and heart, Matilda Jr. celebrates resilience, friendship, and the power of finding your voice. Join LCA's talented young ",
+          "es": "Matilda Jr. es un musical de alto nivel de energía y apropiado para familias basado en la querida historia de Roald Dahl. Matilda es una joven extraordinaria con una mente brillante, una imaginación vívida y el coraje de defender lo que es correcto. Lleno de canciones memorables, coreografía dinámica, humor y corazón, Matilda Jr. celebra la resiliencia, la amistad y el poder de encontrar tu voz. Únete a los talentosos jóvenes de LCA",
+          "pt": "Matilda Jr. é um musical de alta energia e adequado para famílias baseado na amada história de Roald Dahl. Matilda é uma jovem extraordinária com uma mente brilhante, uma imaginação vívida e a coragem de defender o que é certo. Cheio de músicas memoráveis, coreografia dinâmica, humor e coração, Matilda Jr. celebra a resiliência, a amizade e o poder de encontrar sua voz. Junte-se aos jovens talentosos do LCA",
+          "fr": "Matilda Jr. est une comédie musicale pleine d'énergie et adaptée aux familles basée sur l'histoire bien-aimée de Roald Dahl. Matilda est une jeune fille extraordinaire avec un esprit brillant, une imagination vivante et le courage de défendre ce qui est juste. Rempli de chansons mémorables, de chorégraphies dynamiques, d'humour et de cœur, Matilda Jr. célèbre la résilience, l'amitié et le pouvoir de trouver votre voix. Rejoignez les jeunes talentueux de LCA"
+        },
+        "source": "Ticketmaster",
+        "category": "arts",
+        "lat": 25.94960232,
+        "lng": -80.13458177
+      },
+      {
+        "id": "tm_1798831407757_qbyv",
+        "title": {
+          "en": "Miami Hurricanes Men's Basketball vs. Syracuse Orange",
+          "es": "Miami Hurricanes Baloncesto Masculino vs. Syracuse Orange",
+          "pt": "Miami Hurricanes Basquete Masculino vs. Syracuse Orange",
+          "fr": "Miami Hurricanes Basket-ball Masculin vs. Syracuse Orange"
+        },
+        "date": "2027-01-09",
+        "venue": "Watsco Center at the University of Miami",
+        "address": "1245 Dauer Dr, Coral Gables, FL",
+        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fmiami-hurricanes-mens-basketball-vs-syracuse-coral-gables-florida-01-09-2027%2Fevent%2F0D0065478FBF4A30&utm_medium=affiliate",
+        "free": false,
+        "price": "",
+        "image": "https://s1.ticketm.net/dam/a/f63/7413cf43-4e17-412d-b3d2-e88a96294f63_RETINA_PORTRAIT_16_9.jpg",
+        "description": {
+          "en": "Sports · Basketball · Starts 15:00 · Watsco Center at the University of Miami",
+          "es": "Deportes · Baloncesto · Comienza 15:00 · Watsco Center en la Universidad de Miami",
+          "pt": "Esportes · Basquete · Começa 15:00 · Watsco Center na Universidade de Miami",
+          "fr": "Sports · Basket-ball · Commence 15:00 · Watsco Center à l'Université de Miami"
+        },
+        "source": "Ticketmaster",
+        "category": "sports",
+        "lat": 25.7150805,
+        "lng": -80.2791777
+      },
+      {
+        "id": "tm_1798831407757_q9do",
+        "title": {
+          "en": "JOSH JOHNSON'S COMEDY BAND CAMP",
+          "es": "CAMPAMENTO DE BANDA DE COMEDIA DE JOSH JOHNSON",
+          "pt": "ACAMPAMENTO DE BANDA DE COMÉDIA DE JOSH JOHNSON",
+          "fr": "CAMP DE GROUPE DE COMÉDIE DE JOSH JOHNSON"
+        },
+        "date": "2027-01-09",
+        "venue": "Au-Rene Theater at the Broward Center",
+        "address": "201 SW 5th Avenue, Ft Lauderdale, FL",
+        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fjosh-johnsons-comedy-band-camp-ft-lauderdale-florida-01-09-2027%2Fevent%2F0D006518B13F76FE&utm_medium=affiliate",
+        "free": false,
+        "price": "",
+        "image": "https://s1.ticketm.net/dam/a/a1f/6aec4b02-7063-4485-bcc9-242f0eef6a1f_RETINA_PORTRAIT_16_9.jpg",
+        "description": {
+          "en": "Josh Johnson's Comedy Band Camp is a stand up and live music experience that brings together all the community of being in one big band and all the nostalgia of summer camp. This is the camp experience Josh never had so he made it for you. Part of the Truist Comedy Series. This event contains adult language or content. · Starts 17:00 · Au-Rene Theater at the Broward Center",
+          "es": "Josh Johnson's Comedy Band Camp es una experiencia de stand up y música en vivo que reúne toda la comunidad de estar en una gran banda y toda la nostalgia del campamento de verano. Este es el campamento que Josh nunca tuvo, así que lo hizo para ti. Parte de la Serie de Comedia Truist. Este evento contiene lenguaje o contenido para adultos. · Comienza 17:00 · Au-Rene Theater en el Broward Center",
+          "pt": "Josh Johnson's Comedy Band Camp é uma experiência de stand up e música ao vivo que reúne toda a comunidade de estar em uma grande banda e toda a nostalgia do acampamento de verão. Este é o acampamento que Josh nunca teve, então ele fez para você. Parte da Série de Comédia Truist. Este evento contém linguagem ou conteúdo para adultos. · Começa 17:00 · Au-Rene Theater no Broward Center",
+          "fr": "Josh Johnson's Comedy Band Camp est une expérience de stand up et de musique en direct qui rassemble toute la communauté d'être dans un grand groupe et toute la nostalgie du camp d'été. C'est le camp que Josh n'a jamais eu, donc il l'a créé pour vous. Partie de la Série de Comédie Truist. Cet événement contient un langage ou un contenu pour adultes. · Commence 17:00 · Au-Rene Theater au Broward Center"
+        },
+        "source": "Ticketmaster",
+        "category": "comedy",
+        "lat": 26.1193,
+        "lng": -80.149426
+      },
+      {
+        "id": "tm_1798831407757_suic",
+        "title": {
+          "en": "\"Till Death do us Part\" Tour A Grunge Love Story",
+          "es": "\"Till Death do us Part\" Tour Una Historia de Amor Grunge",
+          "pt": "\"Till Death do us Part\" Tour Uma História de Amor Grunge",
+          "fr": "\"Till Death do us Part\" Tour Une Histoire d'Amour Grunge"
+        },
+        "date": "2027-01-09",
+        "venue": "Revolution Live",
+        "address": "100 SW 3rd Ave, Ft Lauderdale, FL",
+        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Ftill-death-do-us-part-tour-ft-lauderdale-florida-01-09-2027%2Fevent%2F0D00654DED2ED22D&utm_medium=affiliate",
+        "free": false,
+        "price": "",
+        "image": "https://s1.ticketm.net/dam/a/efd/aee82c2d-2093-4210-ab0f-2a20f9b40efd_RETINA_PORTRAIT_16_9.jpg",
+        "description": {
+          "en": "\"Till Death do us Part\" Tour A Grunge Love Story featuring Nirvanna will becoming to Revolution Live on Saturday, January 9th with special guests Miss World - A Tribute to Hole. This event is All Ages. Doors open at 7pm. Show starts at 8pm. All support acts are subject to change without notice. · Starts 19:00 · Revolution Live",
+          "es": "\"Till Death do us Part\" Tour Una Historia de Amor Grunge con Nirvanna llegará a Revolution Live el sábado 9 de enero con invitados especiales Miss World - Un Tributo a Hole. Este evento es para Todas las Edades. Las puertas abren a las 7 p.m. El show comienza a las 8 p.m. Todos los actos de apoyo están sujetos a cambios sin previo aviso. · Comienza 19:00 · Revolution Live",
+          "pt": "\"Till Death do us Part\" Tour Uma História de Amor Grunge com Nirvanna virá para Revolution Live no sábado, 9 de janeiro com convidados especiais Miss World - Uma Tributo a Hole. Este evento é para Todas as Idades. As portas abrem às 19h. O show começa às 20h. Todos os atos de apoio estão sujeitos a mudanças sem aviso prévio. · Começa 19:00 · Revolution Live",
+          "fr": "\"Till Death do us Part\" Tour Une Histoire d'Amour Grunge mettant en vedette Nirvanna viendra à Revolution Live le samedi 9 janvier avec des invités spéciaux Miss World - Un Hommage à Hole. Cet événement est Tous Âges. Les portes ouvrent à 19h. Le spectacle commence à 20h. Tous les actes de soutien peuvent être modifiés sans préavis. · Commence 19:00 · Revolution Live"
+        },
+        "source": "Ticketmaster",
+        "category": "music",
+        "lat": 26.121094,
+        "lng": -80.146162
+      },
+      {
+        "id": "tm_1798831407757_jar3",
+        "title": {
+          "en": "The Magic of Motown",
+          "es": "La Magia de Motown",
+          "pt": "A Magia de Motown",
+          "fr": "La Magie de Motown"
+        },
+        "date": "2027-01-09",
+        "venue": "Rose & Alfred Miniaci Performing Arts Center",
+        "address": "3100 Ray Ferrero Jr. Blvd., Ft Lauderdale, FL",
+        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fthe-magic-of-motown-ft-lauderdale-florida-01-09-2027%2Fevent%2F0D006578D9BB8572&utm_medium=affiliate",
+        "free": false,
+        "price": "",
+        "image": "https://s1.ticketm.net/dam/a/60d/92a4823d-e3a9-4fe3-a3e4-ea79f819660d_RETINA_PORTRAIT_16_9.jpg",
+        "description": {
+          "en": "THIS EVENT IS AT THE ROSE AND ALFRED MINIACI PERFORMING ARTS CENTER ON THE NOVA SOUTHEASTERN UNIVERSITY CAMPUS. Get ready, Davie... the music that defined a generation is coming your way. This electrifying, critically acclaimed production has wowed audiences across the country, earning its reputation as \"the #1 Motown show in the nation.\" From the first note to the final encore, you'll be swept in",
+          "es": "ESTE EVENTO SE REALIZA EN EL ROSE AND ALFRED MINIACI PERFORMING ARTS CENTER EN EL CAMPUS DE LA UNIVERSIDAD NOVA SOUTHEASTERN. Prepárate, Davie... la música que definió una generación está llegando. Esta producción electrizante y aclamada por la crítica ha cautivado audiencias en todo el país, ganándose la reputación de \"el #1 show de Motown de la nación\". Desde la primera nota hasta el último bis, serás arrastrado por",
+          "pt": "ESTE EVENTO OCORRE NO ROSE AND ALFRED MINIACI PERFORMING ARTS CENTER NO CAMPUS DA UNIVERSIDADE NOVA SOUTHEASTERN. Prepare-se, Davie... a música que definiu uma geração está chegando. Esta produção eletrificante e aclamada pela crítica encantou audiências em todo o país, ganhando sua reputação como \"o #1 show de Motown da nação\". Desde a primeira nota até o último bis, você será arrastado por",
+          "fr": "CET ÉVÉNEMENT SE DÉROULE AU ROSE AND ALFRED MINIACI PERFORMING ARTS CENTER SUR LE CAMPUS DE L'UNIVERSITÉ NOVA SOUTHEASTERN. Préparez-vous, Davie... la musique qui a défini une génération arrive. Cette production électrisante et acclamée par la critique a émerveillé les audiences à travers le pays, gagnant sa réputation de \"#1 spectacle Motown de la nation\". De la première note jusqu'à l'ultime bis, vous serez emporté par"
+        },
+        "source": "Ticketmaster",
+        "category": "music",
+        "lat": 26.0884017,
+        "lng": -80.2461624
+      },
+      {
+        "id": "tm_1798831407757_r4r7",
+        "title": {
+          "en": "Judy Collins - Sweet Judy Blue Eyes: Farewell Tour",
+          "es": "Judy Collins - Sweet Judy Blue Eyes: Gira de Despedida",
+          "pt": "Judy Collins - Sweet Judy Blue Eyes: Turnê de Despedida",
+          "fr": "Judy Collins - Sweet Judy Blue Eyes: Tournée d'Adieu"
+        },
+        "date": "2027-01-09",
+        "venue": "Amaturo Theater at Broward Center",
+        "address": "201 SW 5th Avenue, Ft Lauderdale, FL",
+        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fjudy-collins-sweet-judy-blue-eyes-ft-lauderdale-florida-01-09-2027%2Fevent%2F0D0064968C0175B8&utm_medium=affiliate",
+        "free": false,
+        "price": "",
+        "image": "https://s1.ticketm.net/dam/a/86d/25fcd7f9-2ce2-4818-9cc0-6d239af0986d_RETINA_PORTRAIT_16_9.jpg",
+        "description": {
+          "en": "In 2026, Collins bids adieu to the road with her \"SWEET JUDY BLUE EYES\" Farewell Tour, launching July 4, 2026 and running through 2027-an expansive final run across North America and beyond that gives audiences one last chance to experience her timeless voice and storytelling live. The tour follows a remarkable recent chapter: six new albums released since 2015, the artistic renaissance of Spellbo",
+          "es": "En 2026, Collins se despide del camino con su gira de despedida \"SWEET JUDY BLUE EYES\", lanzándose el 4 de julio de 2026 y extendiéndose hasta 2027, una gira final expansiva por América del Norte y más allá que da a las audiencias una última oportunidad de experimentar su voz atemporal e historias en vivo. La gira sigue un capítulo reciente notable: seis álbumes nuevos lanzados desde 2015, el renacimiento artístico de Spellbo",
+          "pt": "Em 2026, Collins se despede da estrada com sua Turnê de Despedida \"SWEET JUDY BLUE EYES\", lançada em 4 de julho de 2026 e funcionando até 2027, uma extensa volta final pela América do Norte e além que oferece ao público uma última chance de vivenciar sua voz atemporal e narrativas ao vivo. A turnê segue um capítulo recente notável: seis novos álbuns lançados desde 2015, o renascimento artístico de Spellbo",
+          "fr": "En 2026, Collins dit adieu à la route avec sa Tournée d'Adieu \"SWEET JUDY BLUE EYES\", lancée le 4 juillet 2026 et se poursuivant jusqu'en 2027, une vaste tournée finale en Amérique du Nord et au-delà qui offre au public une dernière chance d'expérimenter sa voix intemporelle et ses histoires en direct. La tournée suit un chapitre récent remarquable: six nouveaux albums sortis depuis 2015, la renaissance artistique de Spellbo"
+        },
+        "source": "Ticketmaster",
+        "category": "music",
+        "lat": 26.1193,
+        "lng": -80.149426
+      },
+      {
+        "id": "tm_1798831407757_fu6l",
+        "title": {
+          "en": "Love in the Club - 2000s R&B + Hip Hop Dance Party in Miami",
+          "es": "Love in the Club - Fiesta de R&B e Hip Hop de los 2000s en Miami",
+          "pt": "Love in the Club - Festa de R&B e Hip Hop dos anos 2000 em Miami",
+          "fr": "Love in the Club - Soirée de Danse R&B et Hip Hop des années 2000 à Miami"
+        },
+        "date": "2027-01-09",
+        "venue": "Lincoln's Beard",
+        "address": "7360 SW 41st St. , Miami, FL",
+        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Flove-in-the-club-lincolns-beard-tickets%2F14429864&utm_medium=affiliate",
+        "free": false,
+        "price": "$23",
+        "image": "https://s1.ticketm.net/dam/c/80b/f3cd8d24-c3ae-4fa0-b4bc-1ba99f9b380b_106091_RETINA_PORTRAIT_16_9.jpg",
+        "description": {
+          "en": "LOVE IN THE CLUB is the ultimate 2000s R&B and hip hop dance party! Bringing back the club the way it was always meant to be. 🎤All the 2000s R&B and hip hop you still know every word to 🙌Phones down, hands up, and dancing like nobody's watching 🎟️Ticket prices go up closer to the night, so grab yours early Expect to hear throwbacks from... Usher, Beyoncé, Rihanna, Nelly, Missy Elliott, Destiny'",
+          "es": "LOVE IN THE CLUB es la fiesta de baile definitiva de R&B e hip hop de los 2000s. Trayendo de vuelta el club como siempre debería haber sido. Toda la música de R&B e hip hop de los 2000s que aún sabes cada palabra. Teléfonos abajo, manos arriba, y bailando como si nadie estuviera mirando. Los precios de las entradas suben más cerca de la noche, así que consigue la tuya temprano. Espera escuchar éxitos de... Usher, Beyoncé, Rihanna, Nelly, Missy Elliott, Destiny's",
+          "pt": "LOVE IN THE CLUB é a festa de dança final de R&B e hip hop dos anos 2000! Trazendo de volta o clube como sempre deveria ser. Toda a música de R&B e hip hop dos anos 2000 que você ainda sabe cada palavra. Telefones desligados, mãos para cima, e dançando como se ninguém estivesse assistindo. Os preços dos ingressos aumentam mais próximo à noite, então pegue o seu cedo. Espere ouvir sucessos de... Usher, Beyoncé, Rihanna, Nelly, Missy Elliott, Destiny's",
+          "fr": "LOVE IN THE CLUB est la fête de danse ultime de R&B et hip hop des années 2000! Ramenant le club tel qu'il devrait toujours être. Toute la musique R&B et hip hop des années 2000 dont vous connaissez encore chaque parole. Téléphones baissés, mains levées, et dansant comme si personne ne regardait. Les prix des billets augmentent plus près de la nuit, alors procurez-vous le vôtre tôt. Attendez-vous à entendre des succès de... Usher, Beyoncé, Rihanna, Nelly, Missy Elliott, Destiny's"
+        },
+        "source": "Ticketmaster",
+        "category": "music",
+        "lat": 25.7321134,
+        "lng": -80.3143626
+      },
+      {
+        "id": "tm_1798831407757_6r3f",
+        "title": {
+          "en": "NIGHTLIFE IN FLORIDA \"DANCING WITH THE STARS\"",
+          "es": "VIDA NOCTURNA EN FLORIDA \"BAILANDO CON LAS ESTRELLAS\"",
+          "pt": "VIDA NOTURNA NA FLÓRIDA \"DANÇANDO COM AS ESTRELAS\"",
+          "fr": "VIE NOCTURNE EN FLORIDE \"DANSER AVEC LES STARS\""
+        },
+        "date": "2027-01-09",
+        "venue": "Hard Rock Event Center at Seminole Hard Rock Hotel & Casino Hollywood, FL",
+        "address": "1 Seminole Way, Hollywood, FL",
+        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fnightlife-in-florida-dancing-with-hard-rock-event-center-at-tickets%2F14434324&utm_medium=affiliate",
+        "free": false,
+        "price": "$74",
+        "image": "https://s1.ticketm.net/dam/c/548/5fefbd1c-973b-4b0e-9b2e-d78e4ce37548_106111_RETINA_PORTRAIT_16_9.jpg",
+        "description": {
+          "en": "An unforgettable night of Vietnamese music and entertainment starring Khang Việt, Tuấn Hưng, MC Thủy Tiên, Hồ Thái Ngọc, DJ Việt Anh, and Oanh Tạ from Vietnam, alongside VNE Band and dancers. Experience powerful vocals, high-energy performances, and electrifying DJ beats in a celebration of Vietnamese talent and culture. · Starts 22:00 · Hard Rock Event Center at Seminole Hard Rock Hotel & Casino ",
+          "es": "Una noche inolvidable de música y entretenimiento vietnamita protagonizada por Khang Việt, Tuấn Hưng, MC Thủy Tiên, Hồ Thái Ngọc, DJ Việt Anh y Oanh Tạ de Vietnam, junto con VNE Band y bailarines. Experimenta vocales poderosos, actuaciones de alta energía y ritmos de DJ electrizantes en una celebración del talento y la cultura vietnamita. · Comienza 22:00 · Hard Rock Event Center en Seminole Hard Rock Hotel & Casino",
+          "pt": "Uma noite inesquecível de música e entretenimento vietnamita estrelada por Khang Việt, Tuấn Hưng, MC Thủy Tiên, Hồ Thái Ngọc, DJ Việt Anh e Oanh Tạ do Vietnã, ao lado de VNE Band e dançarinos. Experimente vocais poderosos, performances de alta energia e batidas de DJ eletrificantes em uma celebração do talento e cultura vietnamita. · Começa 22:00 · Hard Rock Event Center no Seminole Hard Rock Hotel & Casino",
+          "fr": "Une soirée inoubliable de musique et de divertissement vietnamiens mettant en vedette Khang Việt, Tuấn Hưng, MC Thủy Tiên, Hồ Thái Ngọc, DJ Việt Anh et Oanh Tạ du Vietnam, aux côtés du groupe VNE Band et de danseurs. Découvrez des voix puissantes, des performances haute énergie et des rythmes DJ électrisants dans une célébration du talent et de la culture vietnamiens. · Commence 22:00 · Hard Rock Event Center au Seminole Hard Rock Hotel & Casino"
+        },
+        "source": "Ticketmaster",
+        "category": "music",
+        "lat": 26.052053,
+        "lng": -80.211265
+      },
+      {
+        "id": "tm_1798831407758_1150",
+        "title": {
+          "en": "Levi",
+          "es": "Levi",
+          "pt": "Levi",
+          "fr": "Levi"
+        },
+        "date": "2027-01-09",
+        "venue": "LIV Nightclub Miami",
+        "address": "4441 Collins Ave, Miami Beach, FL",
+        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Flevi-liv-nightclub-miami-tickets%2F15060103&utm_medium=affiliate",
+        "free": false,
+        "price": "",
+        "image": "https://s1.ticketm.net/dam/c/df8/81eadad8-4449-412e-a2b1-3d8bbb78edf8_106181_RETINA_PORTRAIT_16_9.jpg",
+        "description": {
+          "en": "This event is 21 and over. Any ticket holder unable to present valid identification indicating that they are at least 21 years of age will not be admitted to this event, and will not be eligible for a refund. · Starts 23:30 · LIV Nightclub Miami",
+          "es": "Este evento es solo para mayores de 21 años. Cualquier titular de entrada que no pueda presentar identificación válida que indique que tiene al menos 21 años de edad no será admitido a este evento y no será elegible para un reembolso. · Comienza 23:30 · LIV Nightclub Miami",
+          "pt": "Este evento é apenas para maiores de 21 anos. Qualquer titular de ingresso que não consiga apresentar identificação válida indicando que tem pelo menos 21 anos de idade não será admitido neste evento e não será elegível para reembolso. · Começa 23:30 · LIV Nightclub Miami",
+          "fr": "Cet événement est réservé aux 21 ans et plus. Tout titulaire de billet qui ne peut pas présenter une pièce d'identité valide indiquant qu'il a au moins 21 ans ne sera pas admis à cet événement et ne sera pas admissible à un remboursement. · Commence 23:30 · LIV Nightclub Miami"
+        },
+        "source": "Ticketmaster",
+        "category": "music",
+        "lat": 25.817805,
+        "lng": -80.122143
+      },
+      {
+        "id": "tm_1798831407758_0nd5",
+        "title": {
+          "en": "Florida Atlantic University Vs. Memphis",
+          "es": "Universidad Atlántica de Florida Vs. Memphis",
+          "pt": "Universidade Atlântica da Flórida Vs. Memphis",
+          "fr": "Université Atlantique de Floride Vs. Memphis"
+        },
+        "date": "2027-01-10",
+        "venue": "Abessinio Court at Eleanor R. Baldwin Arena",
+        "address": "777 Glades Road, Boca Raton, FL",
+        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fflorida-atlantic-university-vs-memphis-boca-raton-florida-01-10-2027%2Fevent%2F0D00655B9DE943F1&utm_medium=affiliate",
+        "free": false,
+        "price": "",
+        "image": "https://s1.ticketm.net/dam/a/f3f/791b563d-7658-4267-b6c3-f66a90638f3f_RETINA_PORTRAIT_16_9.jpg",
+        "description": {
+          "en": "Sports · Basketball · Starts 13:00 · Abessinio Court at Eleanor R. Baldwin Arena",
+          "es": "Deportes · Baloncesto · Comienza 13:00 · Cancha Abessinio en el Arena Eleanor R. Baldwin",
+          "pt": "Esportes · Basquete · Começa 13:00 · Quadra Abessinio na Arena Eleanor R. Baldwin",
+          "fr": "Sports · Basketball · Commence 13:00 · Cour Abessinio à l'Arène Eleanor R. Baldwin"
+        },
+        "source": "Ticketmaster",
+        "category": "sports",
+        "lat": 26.365668,
+        "lng": -80.106093
+      },
+      {
+        "id": "tm_1798831407758_i4md",
+        "title": {
+          "en": "Miami Heat vs. New Orleans Pelicans",
+          "es": "Miami Heat Vs. New Orleans Pelicans",
+          "pt": "Miami Heat Vs. New Orleans Pelicans",
+          "fr": "Miami Heat Vs. New Orleans Pelicans"
+        },
+        "date": "2027-01-10",
+        "venue": "Kaseya Center",
+        "address": "601 Biscayne Blvd, Miami, FL",
+        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fmiami-heat-vs-new-orleans-pelicans-miami-florida-01-10-2027%2Fevent%2F0D00650C8D3F38C7&utm_medium=affiliate",
+        "free": false,
+        "price": "",
+        "image": "https://s1.ticketm.net/dam/a/599/f9331497-7667-4f9d-9d26-d144cb25a599_1339911_RETINA_PORTRAIT_16_9.jpg",
+        "description": {
+          "en": "Sports · Basketball · Starts 18:00 · Kaseya Center",
+          "es": "Deportes · Baloncesto · Comienza 18:00 · Centro Kaseya",
+          "pt": "Esportes · Basquete · Começa 18:00 · Centro Kaseya",
+          "fr": "Sports · Basketball · Commence 18:00 · Centre Kaseya"
+        },
+        "source": "Ticketmaster",
+        "category": "sports",
+        "lat": 25.781232,
+        "lng": -80.187805
+      },
+      {
+        "id": "tm_1798831407758_l3hb",
+        "title": {
+          "en": "The Kingston Trio",
+          "es": "The Kingston Trio",
+          "pt": "The Kingston Trio",
+          "fr": "The Kingston Trio"
+        },
+        "date": "2027-01-10",
+        "venue": "Aventura Arts & Cultural Center",
+        "address": "3385 NE 188th Street, Aventura, FL",
+        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fthe-kingston-trio-aventura-florida-01-10-2027%2Fevent%2F0D0064B0BD0B9CAB&utm_medium=affiliate",
+        "free": false,
+        "price": "",
+        "image": "https://s1.ticketm.net/dam/e/e89/cf89bd84-c4f8-4c45-ab73-72d41d22ee89_RETINA_PORTRAIT_16_9.jpg",
+        "description": {
+          "en": "Fans of legendary folk icons The Kingston Trio can rediscover the songs that helped define American folk music, including \"Tom Dooley,\" \"Where Have All the Flowers Gone,\" \"Scotch and Soda,\" \"M.T.A.\" and many more. Today's Kingston Trio carries the music forward with deep, authentic ties to the originals. Mike Marvin, Tim Gorelangton, and Paul Robinson each bring a personal connection to the Trio's",
+          "es": "Los fanáticos de los iconos legendarios del folk The Kingston Trio pueden redescubrir las canciones que ayudaron a definir la música folk estadounidense, incluyendo \"Tom Dooley\", \"Where Have All the Flowers Gone\", \"Scotch and Soda\", \"M.T.A.\" y muchas más. El actual Kingston Trio continúa la música con conexiones profundas y auténticas con los originales. Mike Marvin, Tim Gorelangton y Paul Robinson cada uno aporta una conexión personal al Trío",
+          "pt": "Fãs dos lendários ícones do folk The Kingston Trio podem redescobrir as músicas que ajudaram a definir a música folk americana, incluindo \"Tom Dooley\", \"Where Have All the Flowers Gone\", \"Scotch and Soda\", \"M.T.A.\" e muito mais. O Kingston Trio de hoje leva a música adiante com conexões profundas e autênticas com os originais. Mike Marvin, Tim Gorelangton e Paul Robinson cada um traz uma conexão pessoal ao Trio",
+          "fr": "Les fans des légendes du folk The Kingston Trio peuvent redécouvrir les chansons qui ont contribué à définir la musique folk américaine, notamment \"Tom Dooley\", \"Where Have All the Flowers Gone\", \"Scotch and Soda\", \"M.T.A.\" et bien d'autres. Le Kingston Trio d'aujourd'hui porte la musique en avant avec des liens profonds et authentiques avec les originaux. Mike Marvin, Tim Gorelangton et Paul Robinson apportent chacun une connexion personnelle au Trio"
+        },
+        "source": "Ticketmaster",
+        "category": "music",
+        "lat": 25.94960232,
+        "lng": -80.13458177
+      },
+      {
+        "id": "tm_1798831407758_oihw",
+        "title": {
+          "en": "Leo Kottke",
+          "es": "Leo Kottke",
+          "pt": "Leo Kottke",
+          "fr": "Leo Kottke"
+        },
+        "date": "2027-01-10",
+        "venue": "Amaturo Theater at Broward Center",
+        "address": "201 SW 5th Avenue, Ft Lauderdale, FL",
+        "url": "https://ticketmaster.evyy.net/c/None/264167/4272?u=https%3A%2F%2Fwww.ticketmaster.com%2Fleo-kottke-ft-lauderdale-florida-01-10-2027%2Fevent%2F0D006332E5BA4873&utm_medium=affiliate",
+        "free": false,
+        "price": "",
+        "image": "https://s1.ticketm.net/dam/a/13d/625cfa9d-67e1-44c9-9af5-5ea7b66dc13d_1194791_RETINA_PORTRAIT_16_9.jpg",
+        "description": {
+          "en": "To become a member of the Broward Center and receive access to great seats and presales, visit BrowardCenter.org/Entourage today. For group discounts visit BrowardCenter.org/group-sales. Plan your visit before you go to the show for info on parking using the ParkMobile app, dining experiences including the Nicklaus Children?s Health System Intermezzo Lounge and our food and drink options in the Ho",
+          "es": "Para convertirse en miembro del Centro Broward y recibir acceso a excelentes asientos y preventa, visite BrowardCenter.org/Entourage hoy. Para descuentos de grupo visite BrowardCenter.org/group-sales. Planifique su visita antes de ir al espectáculo para obtener información sobre estacionamiento usando la aplicación ParkMobile, experiencias gastronómicas incluyendo el Salón Intermezzo del Nicklaus Children's Health System y nuestras opciones de comida y bebida",
+          "pt": "Para se tornar membro do Centro Broward e receber acesso a ótimos assentos e pré-vendas, visite BrowardCenter.org/Entourage hoje. Para descontos em grupo visite BrowardCenter.org/group-sales. Planeje sua visita antes do show para informações sobre estacionamento usando o aplicativo ParkMobile, experiências gastronômicas incluindo o Salão Intermezzo do Nicklaus Children's Health System e nossas opções de comida e bebida",
+          "fr": "Pour devenir membre du Centre Broward et avoir accès à d'excellents sièges et préventes, visitez BrowardCenter.org/Entourage aujourd'hui. Pour les tarifs de groupe, visitez BrowardCenter.org/group-sales. Planifiez votre visite avant d'aller au spectacle pour obtenir des informations sur le stationnement en utilisant l'application ParkMobile, les expériences culinaires incluant le Salon Intermezzo du Nicklaus Children's Health System et nos options de nourriture et boisson"
+        },
+        "source": "Ticketmaster",
+        "category": "music",
+        "lat": 26.1193,
+        "lng": -80.149426
       }
     ]
   },
@@ -5123,29 +4999,7 @@
     ]
   },
   "advisories": {
-    "fetchedAt": "2026-12-31T19:27:34.348Z",
-    "items": [
-      {
-        "id": "nws_urn-oid-2.49.0.1.840.0.5857707cf77bc1544b37568e50a9b75bf0dd5fe8.001.1",
-        "type": "weather",
-        "severity": "moderate",
-        "title": {
-          "en": "Rip Current Statement",
-          "es": "Aviso de Corrientes de Resaca",
-          "pt": "Aviso de Correntes de Retorno",
-          "fr": "Avis de Courants de Baïn"
-        },
-        "detail": {
-          "en": "* WHAT...Dangerous rip currents expected.\n\n* WHERE...Coastal Palm Beach County, Coastal Broward County and\nCoastal Miami Dade County.\n\n* WHEN...Through Friday afternoon.\n\n* IMPACTS...Rip currents can sweep even the best swimmers away\nfrom shore into deeper water.",
-          "es": "* QUÉ...Se esperan corrientes de resaca peligrosas.\n\n* DÓNDE...Costas del Condado de Palm Beach, Costas del Condado de Broward y Costas del Condado de Miami Dade.\n\n* CUÁNDO...Hasta el viernes por la tarde.\n\n* IMPACTOS...Las corrientes de resaca pueden arrastrar incluso a los mejores nadadores lejos de la orilla hacia aguas más profundas.",
-          "pt": "* O QUÊ...Correntes de retorno perigosas esperadas.\n\n* ONDE...Litoral do Condado de Palm Beach, Litoral do Condado de Broward e Litoral do Condado de Miami Dade.\n\n* QUANDO...Até sexta-feira à tarde.\n\n* IMPACTOS...Correntes de retorno podem arrastar até mesmo os melhores nadadores para longe da costa em águas mais profundas.",
-          "fr": "* QUOI...Des courants de retour dangereux attendus.\n\n* OÙ...Littoral du Comté de Palm Beach, Littoral du Comté de Broward et Littoral du Comté de Miami Dade.\n\n* QUAND...Jusqu'à vendredi après-midi.\n\n* IMPACTS...Les courants de retour peuvent entraîner même les meilleurs nageurs loin du rivage vers des eaux plus profondes."
-        },
-        "source": "National Weather Service",
-        "sourceUrl": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.5857707cf77bc1544b37568e50a9b75bf0dd5fe8.001.1",
-        "effectiveAt": "2026-12-31T00:21:00-05:00",
-        "expiresAt": "2027-01-01T07:00:00.000Z"
-      }
-    ]
+    "fetchedAt": "2027-01-01T19:24:46.982Z",
+    "items": []
   }
 }
